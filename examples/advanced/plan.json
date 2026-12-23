@@ -1,0 +1,1402 @@
+{
+  "schema": "production-plan/1",
+  "project": {
+    "name": "Fennel kettle campaign, 60 seconds and cut-downs",
+    "brand": "Fennel",
+    "product": "Fennel kettle"
+  },
+  "kind": "campaign",
+  "duration_seconds": 60,
+  "deliverables": [
+    {
+      "name": "film",
+      "aspect": "16:9",
+      "duration_seconds": 60,
+      "platform": "web"
+    },
+    {
+      "name": "feed",
+      "aspect": "4:5",
+      "duration_seconds": 15,
+      "platform": "paid social"
+    },
+    {
+      "name": "vertical",
+      "aspect": "9:16",
+      "duration_seconds": 15,
+      "platform": "paid social"
+    }
+  ],
+  "max_loaded": 4,
+  "installed_source": "assumption: the list in installed.txt",
+  "skills": [
+    {
+      "name": "cinematic-art-direction",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "creative-video-director",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-storyboarding",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "visual-hook-engineering",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "motion-graphics",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "kinetic-typography",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-camera-movement",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "product-visualisation",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "blender-python",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "photorealistic-materials",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-lighting",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "particle-simulation",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "volumetric-effects",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "seamless-transitions",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "music-supervision",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "audio-beat-analysis",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-sound-design",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "audio-mastering",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-colour-grading",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "ffmpeg-production",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "visual-quality-assurance",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "premium-design-critique",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "blender-cycles-rendering",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "realistic-reflections",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "cinematic-logo-reveals",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "procedural-sound-generation",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "commercial-music-editing",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "brand-identity-consistency",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "visual-storytelling",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "commercial-copywriting",
+      "installed": true,
+      "selected_by": "rule"
+    },
+    {
+      "name": "social-media-advertising",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "multi-aspect-ratio-production",
+      "installed": false,
+      "selected_by": "rule"
+    },
+    {
+      "name": "render-optimisation",
+      "installed": false,
+      "selected_by": "rule"
+    }
+  ],
+  "required_tools": {
+    "blender": [
+      "blender-cycles-rendering",
+      "blender-python",
+      "cinematic-lighting",
+      "photorealistic-materials",
+      "product-visualisation",
+      "realistic-reflections"
+    ],
+    "browser": [
+      "kinetic-typography"
+    ],
+    "ffmpeg": [
+      "audio-mastering",
+      "ffmpeg-production",
+      "multi-aspect-ratio-production",
+      "seamless-transitions",
+      "social-media-advertising",
+      "visual-hook-engineering",
+      "visual-quality-assurance"
+    ],
+    "node": [
+      "kinetic-typography",
+      "motion-graphics"
+    ],
+    "python": [
+      "audio-beat-analysis",
+      "audio-mastering",
+      "blender-cycles-rendering",
+      "blender-python",
+      "brand-identity-consistency",
+      "cinematic-art-direction",
+      "cinematic-camera-movement",
+      "cinematic-colour-grading",
+      "cinematic-lighting",
+      "cinematic-logo-reveals",
+      "cinematic-sound-design",
+      "cinematic-storyboarding",
+      "commercial-copywriting",
+      "commercial-music-editing",
+      "creative-video-director",
+      "ffmpeg-production",
+      "kinetic-typography",
+      "motion-graphics",
+      "multi-aspect-ratio-production",
+      "music-supervision",
+      "particle-simulation",
+      "photorealistic-materials",
+      "premium-design-critique",
+      "procedural-sound-generation",
+      "product-visualisation",
+      "realistic-reflections",
+      "render-optimisation",
+      "seamless-transitions",
+      "social-media-advertising",
+      "visual-hook-engineering",
+      "visual-quality-assurance",
+      "visual-storytelling",
+      "volumetric-effects"
+    ]
+  },
+  "phases": [
+    {
+      "id": "strategy",
+      "name": "Strategy",
+      "batches": [
+        [
+          "creative-video-director",
+          "product-visualisation",
+          "social-media-advertising",
+          "commercial-copywriting"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Understand the project",
+          "lead": "creative-video-director",
+          "support": [],
+          "inputs": [
+            "client request",
+            "deadline",
+            "budget"
+          ],
+          "outputs": [
+            "production brief"
+          ],
+          "exit_check": "The brief validates against brief.schema.json and names one objective, one audience and one approver"
+        },
+        {
+          "step": 2,
+          "title": "Inspect the product",
+          "lead": "creative-video-director",
+          "support": [
+            "product-visualisation"
+          ],
+          "inputs": [
+            "production brief",
+            "product, build or 3D model"
+          ],
+          "outputs": [
+            "product notes",
+            "asset inventory"
+          ],
+          "exit_check": "Every claimed feature has been seen working, or is marked unverified"
+        },
+        {
+          "step": 3,
+          "title": "Research the target audience",
+          "lead": "creative-video-director",
+          "support": [
+            "social-media-advertising"
+          ],
+          "inputs": [
+            "production brief",
+            "platform list"
+          ],
+          "outputs": [
+            "audience note with viewing context"
+          ],
+          "exit_check": "The note states who watches, where, and whether sound is on"
+        },
+        {
+          "step": 4,
+          "title": "Identify the strongest selling points",
+          "lead": "commercial-copywriting",
+          "support": [
+            "creative-video-director"
+          ],
+          "inputs": [
+            "product notes",
+            "audience note"
+          ],
+          "outputs": [
+            "ranked selling points with proof"
+          ],
+          "exit_check": "One lead proposition; each point has evidence"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Brief has one objective, one audience, one approver",
+          "evidence": "creative-video-director"
+        },
+        {
+          "check": "Every claimed product feature is verified or marked unverified",
+          "evidence": "by hand"
+        },
+        {
+          "check": "Lead selling point has evidence",
+          "evidence": "commercial-copywriting"
+        }
+      ]
+    },
+    {
+      "id": "concept",
+      "name": "Concept, copy and boards",
+      "batches": [
+        [
+          "creative-video-director",
+          "visual-storytelling",
+          "visual-hook-engineering",
+          "premium-design-critique"
+        ],
+        [
+          "cinematic-art-direction",
+          "brand-identity-consistency",
+          "commercial-copywriting",
+          "social-media-advertising"
+        ],
+        [
+          "cinematic-storyboarding",
+          "cinematic-camera-movement",
+          "multi-aspect-ratio-production",
+          "render-optimisation"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 5,
+          "title": "Develop creative concepts",
+          "lead": "creative-video-director",
+          "support": [
+            "visual-storytelling",
+            "visual-hook-engineering"
+          ],
+          "inputs": [
+            "selling points"
+          ],
+          "outputs": [
+            "at least three concepts"
+          ],
+          "exit_check": "The concepts differ in mechanism, not only in wording"
+        },
+        {
+          "step": 6,
+          "title": "Evaluate creative concepts",
+          "lead": "creative-video-director",
+          "support": [
+            "visual-storytelling",
+            "premium-design-critique"
+          ],
+          "inputs": [
+            "concepts",
+            "weighted criteria"
+          ],
+          "outputs": [
+            "scored concept table",
+            "approved concept"
+          ],
+          "exit_check": "The winner survives a change of weights and a person has approved it"
+        },
+        {
+          "step": 7,
+          "title": "Establish visual direction",
+          "lead": "cinematic-art-direction",
+          "support": [
+            "brand-identity-consistency"
+          ],
+          "inputs": [
+            "approved concept",
+            "brand assets"
+          ],
+          "outputs": [
+            "art-direction spec or brand tokens"
+          ],
+          "exit_check": "Palette, type, lens and light rules are written and checkable"
+        },
+        {
+          "step": 8,
+          "title": "Write advertising copy",
+          "lead": "commercial-copywriting",
+          "support": [
+            "brand-identity-consistency",
+            "social-media-advertising"
+          ],
+          "inputs": [
+            "approved concept",
+            "selling points"
+          ],
+          "outputs": [
+            "voice-over script",
+            "on-screen text",
+            "call to action"
+          ],
+          "exit_check": "Every line fits its time window and every claim is registered"
+        },
+        {
+          "step": 9,
+          "title": "Create a storyboard",
+          "lead": "cinematic-storyboarding",
+          "support": [
+            "visual-storytelling",
+            "visual-hook-engineering"
+          ],
+          "inputs": [
+            "approved concept",
+            "copy"
+          ],
+          "outputs": [
+            "storyboard sheets"
+          ],
+          "exit_check": "A person who has not read the concept can follow the sheets"
+        },
+        {
+          "step": 10,
+          "title": "Produce a shot list",
+          "lead": "cinematic-storyboarding",
+          "support": [
+            "cinematic-camera-movement",
+            "multi-aspect-ratio-production",
+            "render-optimisation"
+          ],
+          "inputs": [
+            "storyboard"
+          ],
+          "outputs": [
+            "shot list with durations in frames"
+          ],
+          "exit_check": "Frame durations sum to the runtime and every shot has a technique and owner"
+        }
+      ],
+      "gate": [
+        {
+          "check": "A person approved one concept",
+          "evidence": "creative-video-director"
+        },
+        {
+          "check": "Shot frame durations sum to the runtime",
+          "evidence": "cinematic-storyboarding"
+        },
+        {
+          "check": "Every line of copy fits its time window",
+          "evidence": "commercial-copywriting"
+        },
+        {
+          "check": "Look rules are written and checkable",
+          "evidence": "by hand (cinematic-art-direction is not installed)"
+        }
+      ]
+    },
+    {
+      "id": "preproduction",
+      "name": "Pre-production",
+      "batches": [
+        [
+          "cinematic-art-direction",
+          "product-visualisation",
+          "music-supervision",
+          "cinematic-sound-design"
+        ],
+        [
+          "brand-identity-consistency",
+          "blender-python",
+          "render-optimisation"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 11,
+          "title": "Research production assets",
+          "lead": "cinematic-art-direction",
+          "support": [
+            "product-visualisation"
+          ],
+          "inputs": [
+            "shot list"
+          ],
+          "outputs": [
+            "asset list with source for each"
+          ],
+          "exit_check": "Every asset in the shot list has a source or a build task"
+        },
+        {
+          "step": 12,
+          "title": "Verify asset licensing",
+          "lead": "music-supervision",
+          "support": [
+            "cinematic-sound-design",
+            "brand-identity-consistency"
+          ],
+          "inputs": [
+            "asset list"
+          ],
+          "outputs": [
+            "licence ledger"
+          ],
+          "exit_check": "No asset without recorded licence, term, territory and proof"
+        },
+        {
+          "step": 13,
+          "title": "Prepare the production environment",
+          "lead": "cinematic-production-director",
+          "support": [
+            "blender-python",
+            "render-optimisation"
+          ],
+          "inputs": [
+            "production plan"
+          ],
+          "outputs": [
+            "doctor report",
+            "project folders"
+          ],
+          "exit_check": "doctor shows every required tool for the selected skills; one test render succeeds"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Every asset has a licence entry",
+          "evidence": "music-supervision"
+        },
+        {
+          "check": "doctor reports no missing required tool",
+          "evidence": "collection.py doctor --plan plan/plan.json"
+        },
+        {
+          "check": "One test render succeeds at delivery size",
+          "evidence": "by hand"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music and timing",
+      "batches": [
+        [
+          "music-supervision",
+          "commercial-music-editing",
+          "procedural-sound-generation",
+          "audio-beat-analysis"
+        ],
+        [
+          "cinematic-storyboarding"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 14,
+          "title": "Source or produce music",
+          "lead": "music-supervision",
+          "support": [
+            "commercial-music-editing",
+            "procedural-sound-generation"
+          ],
+          "inputs": [
+            "brief",
+            "shot list timing"
+          ],
+          "outputs": [
+            "licensed or generated track at the right length"
+          ],
+          "exit_check": "Track length matches the runtime and its ledger entry allows this use"
+        },
+        {
+          "step": 15,
+          "title": "Analyse musical timing",
+          "lead": "audio-beat-analysis",
+          "support": [
+            "commercial-music-editing",
+            "cinematic-storyboarding"
+          ],
+          "inputs": [
+            "music track",
+            "shot list"
+          ],
+          "outputs": [
+            "beat timeline",
+            "beat-snapped shot list"
+          ],
+          "exit_check": "Downbeats checked by ear at three places; cuts moved are reported"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Track licence covers this use, territory and term",
+          "evidence": "music-supervision"
+        },
+        {
+          "check": "Track length equals the runtime",
+          "evidence": "by hand (commercial-music-editing is not installed)"
+        },
+        {
+          "check": "Downbeats checked by ear at three places",
+          "evidence": "audio-beat-analysis"
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "name": "Assets and light",
+      "batches": [
+        [
+          "product-visualisation",
+          "blender-python",
+          "photorealistic-materials",
+          "realistic-reflections"
+        ],
+        [
+          "cinematic-lighting",
+          "volumetric-effects"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 16,
+          "title": "Create 3D assets",
+          "lead": "product-visualisation",
+          "support": [
+            "blender-python"
+          ],
+          "inputs": [
+            "asset list",
+            "reference dimensions"
+          ],
+          "outputs": [
+            "models at real scale"
+          ],
+          "exit_check": "Mesh checks pass and scale matches the reference"
+        },
+        {
+          "step": 17,
+          "title": "Develop materials",
+          "lead": "photorealistic-materials",
+          "support": [
+            "realistic-reflections"
+          ],
+          "inputs": [
+            "models",
+            "art-direction spec"
+          ],
+          "outputs": [
+            "materials and textures"
+          ],
+          "exit_check": "A test render under neutral light matches the reference"
+        },
+        {
+          "step": 18,
+          "title": "Establish lighting",
+          "lead": "cinematic-lighting",
+          "support": [
+            "realistic-reflections",
+            "volumetric-effects"
+          ],
+          "inputs": [
+            "materials",
+            "art-direction spec"
+          ],
+          "outputs": [
+            "light rig per shot"
+          ],
+          "exit_check": "Metered key-to-fill ratio and no unintended clipping"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Model scale and mesh checks pass",
+          "evidence": "by hand"
+        },
+        {
+          "check": "Materials match references under neutral light",
+          "evidence": "by hand (photorealistic-materials is not installed)"
+        },
+        {
+          "check": "Lighting ratio metered, no unintended clipping",
+          "evidence": "cinematic-lighting"
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "name": "Animation and graphics",
+      "batches": [
+        [
+          "cinematic-camera-movement",
+          "blender-python",
+          "product-visualisation",
+          "particle-simulation"
+        ],
+        [
+          "volumetric-effects",
+          "motion-graphics",
+          "kinetic-typography",
+          "cinematic-logo-reveals"
+        ],
+        [
+          "brand-identity-consistency",
+          "seamless-transitions"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 19,
+          "title": "Animate cameras",
+          "lead": "cinematic-camera-movement",
+          "support": [],
+          "inputs": [
+            "shot list",
+            "beat timeline"
+          ],
+          "outputs": [
+            "camera animation"
+          ],
+          "exit_check": "Screen speed within limits and the subject stays in frame"
+        },
+        {
+          "step": 20,
+          "title": "Animate objects",
+          "lead": "blender-python",
+          "support": [
+            "product-visualisation"
+          ],
+          "inputs": [
+            "shot list",
+            "models or layers"
+          ],
+          "outputs": [
+            "object animation"
+          ],
+          "exit_check": "Contacts and arrivals land on their planned frames"
+        },
+        {
+          "step": 21,
+          "title": "Create visual effects",
+          "lead": "particle-simulation",
+          "support": [
+            "volumetric-effects"
+          ],
+          "inputs": [
+            "shot list",
+            "plates"
+          ],
+          "outputs": [
+            "effect elements or passes"
+          ],
+          "exit_check": "Effects are seeded, repeatable and keep the product and text readable"
+        },
+        {
+          "step": 23,
+          "title": "Develop motion graphics",
+          "lead": "motion-graphics",
+          "support": [
+            "kinetic-typography",
+            "cinematic-logo-reveals",
+            "brand-identity-consistency"
+          ],
+          "inputs": [
+            "copy",
+            "art-direction spec",
+            "beat timeline"
+          ],
+          "outputs": [
+            "graphics renders"
+          ],
+          "exit_check": "Text is inside safe areas and holds meet reading time"
+        },
+        {
+          "step": 24,
+          "title": "Create transitions",
+          "lead": "seamless-transitions",
+          "support": [],
+          "inputs": [
+            "adjacent shots",
+            "beat timeline"
+          ],
+          "outputs": [
+            "joined sequence"
+          ],
+          "exit_check": "Each transition has a reason; lengths and offsets verified"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Arrivals and contacts land on planned frames",
+          "evidence": "by hand"
+        },
+        {
+          "check": "Text meets reading time and safe areas",
+          "evidence": "motion-graphics"
+        },
+        {
+          "check": "Camera speed within limits",
+          "evidence": "by hand (cinematic-camera-movement is not installed)"
+        }
+      ]
+    },
+    {
+      "id": "finishing",
+      "name": "Sound and picture finishing",
+      "batches": [
+        [
+          "cinematic-sound-design",
+          "procedural-sound-generation",
+          "cinematic-colour-grading",
+          "brand-identity-consistency"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 25,
+          "title": "Produce sound design",
+          "lead": "cinematic-sound-design",
+          "support": [
+            "procedural-sound-generation"
+          ],
+          "inputs": [
+            "locked picture or shot list"
+          ],
+          "outputs": [
+            "effects stems"
+          ],
+          "exit_check": "Sync within one frame and no masked key effect"
+        },
+        {
+          "step": 27,
+          "title": "Apply colour grading",
+          "lead": "cinematic-colour-grading",
+          "support": [
+            "brand-identity-consistency"
+          ],
+          "inputs": [
+            "composited shots",
+            "art-direction spec"
+          ],
+          "outputs": [
+            "graded frames"
+          ],
+          "exit_check": "Shots match on scopes and brand colours are within tolerance"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Effects sync within one frame",
+          "evidence": "by hand (cinematic-sound-design is not installed)"
+        },
+        {
+          "check": "Shots match on scopes",
+          "evidence": "by hand (cinematic-colour-grading is not installed)"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Preview and review",
+      "batches": [
+        [
+          "render-optimisation",
+          "blender-cycles-rendering",
+          "ffmpeg-production",
+          "cinematic-storyboarding"
+        ],
+        [
+          "visual-quality-assurance",
+          "premium-design-critique",
+          "visual-hook-engineering",
+          "visual-storytelling"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 28,
+          "title": "Render previews",
+          "lead": "render-optimisation",
+          "support": [
+            "blender-cycles-rendering",
+            "ffmpeg-production",
+            "cinematic-storyboarding"
+          ],
+          "inputs": [
+            "shots",
+            "audio"
+          ],
+          "outputs": [
+            "preview edit"
+          ],
+          "exit_check": "A full-length preview plays with the right duration"
+        },
+        {
+          "step": 29,
+          "title": "Inspect rendered frames",
+          "lead": "visual-quality-assurance",
+          "support": [
+            "premium-design-critique",
+            "blender-cycles-rendering",
+            "render-optimisation"
+          ],
+          "inputs": [
+            "preview edit"
+          ],
+          "outputs": [
+            "defect list"
+          ],
+          "exit_check": "No black, frozen, missing or flickering frames unexplained"
+        },
+        {
+          "step": 30,
+          "title": "Evaluate the creative quality",
+          "lead": "premium-design-critique",
+          "support": [
+            "visual-hook-engineering",
+            "visual-storytelling"
+          ],
+          "inputs": [
+            "preview edit",
+            "brief"
+          ],
+          "outputs": [
+            "scored critique"
+          ],
+          "exit_check": "Scores meet the bar set in the brief; the opening reads muted"
+        },
+        {
+          "step": 31,
+          "title": "Refine weak scenes",
+          "lead": "premium-design-critique",
+          "support": [
+            "visual-hook-engineering"
+          ],
+          "inputs": [
+            "scored critique"
+          ],
+          "outputs": [
+            "revised shots"
+          ],
+          "exit_check": "Every fix is re-measured against the version criticised"
+        }
+      ],
+      "gate": [
+        {
+          "check": "No unexplained black, frozen, missing or flickering frames",
+          "evidence": "visual-quality-assurance"
+        },
+        {
+          "check": "Opening reads with sound off",
+          "evidence": "by hand (visual-hook-engineering is not installed)"
+        },
+        {
+          "check": "Every critique item fixed or accepted in writing",
+          "evidence": "by hand (premium-design-critique is not installed)"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "name": "Final render and delivery",
+      "batches": [
+        [
+          "blender-cycles-rendering",
+          "render-optimisation",
+          "multi-aspect-ratio-production",
+          "motion-graphics"
+        ],
+        [
+          "audio-mastering",
+          "commercial-music-editing",
+          "ffmpeg-production",
+          "social-media-advertising"
+        ],
+        [
+          "visual-quality-assurance",
+          "brand-identity-consistency"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 32,
+          "title": "Perform final rendering",
+          "lead": "blender-cycles-rendering",
+          "support": [
+            "render-optimisation",
+            "multi-aspect-ratio-production",
+            "motion-graphics"
+          ],
+          "inputs": [
+            "approved preview"
+          ],
+          "outputs": [
+            "final frames"
+          ],
+          "exit_check": "Every frame present at final size and settings"
+        },
+        {
+          "step": 33,
+          "title": "Master the audio",
+          "lead": "audio-mastering",
+          "support": [
+            "commercial-music-editing"
+          ],
+          "inputs": [
+            "stems"
+          ],
+          "outputs": [
+            "mastered mix"
+          ],
+          "exit_check": "Integrated loudness and true peak within the delivery target"
+        },
+        {
+          "step": 34,
+          "title": "Encode deliverables",
+          "lead": "ffmpeg-production",
+          "support": [
+            "social-media-advertising",
+            "multi-aspect-ratio-production"
+          ],
+          "inputs": [
+            "final frames",
+            "mastered mix"
+          ],
+          "outputs": [
+            "deliverable files"
+          ],
+          "exit_check": "Each file verified against its specification"
+        },
+        {
+          "step": 35,
+          "title": "Perform final quality assurance",
+          "lead": "visual-quality-assurance",
+          "support": [
+            "audio-mastering",
+            "social-media-advertising",
+            "brand-identity-consistency"
+          ],
+          "inputs": [
+            "deliverable files",
+            "specifications"
+          ],
+          "outputs": [
+            "signed QA report"
+          ],
+          "exit_check": "All automated checks pass and a person has watched every file with sound"
+        },
+        {
+          "step": 36,
+          "title": "Deliver editable source files and finished videos",
+          "lead": "cinematic-production-director",
+          "support": [
+            "ffmpeg-production",
+            "social-media-advertising"
+          ],
+          "inputs": [
+            "deliverables",
+            "sources",
+            "ledger"
+          ],
+          "outputs": [
+            "delivery package with manifest"
+          ],
+          "exit_check": "delivery_manifest.py verify passes on the handed-over folder"
+        }
+      ],
+      "gate": [
+        {
+          "check": "Loudness and true peak within target after encoding",
+          "evidence": "audio-mastering"
+        },
+        {
+          "check": "Each file passes its delivery specification",
+          "evidence": "ffmpeg-production"
+        },
+        {
+          "check": "A person watched every file from start to end with sound",
+          "evidence": "by hand"
+        },
+        {
+          "check": "Delivery manifest verifies",
+          "evidence": "delivery_manifest.py verify"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "skill": "cinematic-art-direction",
+      "leads": [
+        7,
+        11
+      ],
+      "steps": [
+        7,
+        11
+      ],
+      "lost": "A checked look specification with measured contrast and palette coverage",
+      "fallback": "Write one page of palette, light and lens rules by hand and check every shot against it",
+      "install": "npx skills add cbevss/claude-cinematic-art-direction --agent claude-code --global --yes"
+    },
+    {
+      "skill": "cinematic-camera-movement",
+      "leads": [
+        19
+      ],
+      "steps": [
+        10,
+        19
+      ],
+      "lost": "Camera tracks with speed and judder limits checked",
+      "fallback": "Keyframe a single eased move per shot and review it at full frame rate",
+      "install": "npx skills add cbevss/claude-cinematic-camera-movement --agent claude-code --global --yes"
+    },
+    {
+      "skill": "photorealistic-materials",
+      "leads": [
+        17
+      ],
+      "steps": [
+        17
+      ],
+      "lost": "Plausible PBR ranges and export mappings",
+      "fallback": "Use Principled BSDF with metallic 0 or 1 only and roughness between 0.1 and 0.8",
+      "install": "npx skills add cbevss/claude-photorealistic-materials --agent claude-code --global --yes"
+    },
+    {
+      "skill": "cinematic-sound-design",
+      "leads": [
+        25
+      ],
+      "steps": [
+        12,
+        25
+      ],
+      "lost": "Frame-accurate effects placement and stem rendering",
+      "fallback": "Place a few effects by hand on the edit timeline",
+      "install": "npx skills add cbevss/claude-cinematic-sound-design --agent claude-code --global --yes"
+    },
+    {
+      "skill": "cinematic-colour-grading",
+      "leads": [
+        27
+      ],
+      "steps": [
+        27
+      ],
+      "lost": "Scene-referred grading, LUT validation and scopes",
+      "fallback": "Keep the render untouched apart from one checked contrast adjustment",
+      "install": "npx skills add cbevss/claude-cinematic-colour-grading --agent claude-code --global --yes"
+    },
+    {
+      "skill": "premium-design-critique",
+      "leads": [
+        30,
+        31
+      ],
+      "steps": [
+        6,
+        29,
+        30,
+        31
+      ],
+      "lost": "Measured contrast, alignment and hierarchy with a rubric",
+      "fallback": "Review stills at phone size against a written checklist",
+      "install": "npx skills add cbevss/claude-premium-design-critique --agent claude-code --global --yes"
+    },
+    {
+      "skill": "blender-python",
+      "leads": [
+        20
+      ],
+      "steps": [
+        13,
+        16,
+        20
+      ],
+      "lost": "Reliable headless scripting patterns and API probing",
+      "fallback": "Run scripts with -b and --python-exit-code 1 and check names against the API docs",
+      "install": "npx skills add cbevss/claude-blender-python --agent claude-code --global --yes"
+    },
+    {
+      "skill": "particle-simulation",
+      "leads": [
+        21
+      ],
+      "steps": [
+        21
+      ],
+      "lost": "Seeded, art-directed particle motion",
+      "fallback": "Use a few hand-placed sprites, or drop the effect",
+      "install": "npx skills add cbevss/claude-particle-simulation --agent claude-code --global --yes"
+    },
+    {
+      "skill": "seamless-transitions",
+      "leads": [
+        24
+      ],
+      "steps": [
+        24
+      ],
+      "lost": "Correct xfade offsets and motion-matched transitions",
+      "fallback": "Use straight cuts on beats",
+      "install": "npx skills add cbevss/claude-seamless-transitions --agent claude-code --global --yes"
+    },
+    {
+      "skill": "render-optimisation",
+      "leads": [
+        28
+      ],
+      "steps": [
+        10,
+        13,
+        28,
+        29,
+        32
+      ],
+      "lost": "Measured time estimates and resumable rendering",
+      "fallback": "Time three sample frames and multiply before committing",
+      "install": "npx skills add cbevss/claude-render-optimisation --agent claude-code --global --yes"
+    },
+    {
+      "skill": "visual-hook-engineering",
+      "leads": [],
+      "steps": [
+        5,
+        9,
+        30,
+        31
+      ],
+      "lost": "Measured salience and motion in the opening, and a test plan",
+      "fallback": "Watch the first two seconds muted on a phone and name what a viewer would see",
+      "install": "npx skills add cbevss/claude-visual-hook-engineering --agent claude-code --global --yes"
+    },
+    {
+      "skill": "commercial-music-editing",
+      "leads": [],
+      "steps": [
+        14,
+        15,
+        33
+      ],
+      "lost": "Exact-length edits that end on a final hit",
+      "fallback": "Cut on downbeats by hand and fade out over the last bar",
+      "install": "npx skills add cbevss/claude-commercial-music-editing --agent claude-code --global --yes"
+    },
+    {
+      "skill": "volumetric-effects",
+      "leads": [],
+      "steps": [
+        18,
+        21
+      ],
+      "lost": "Volume settings with known noise and render cost",
+      "fallback": "Use a soft gradient plate or a mist pass in the composite",
+      "install": "npx skills add cbevss/claude-volumetric-effects --agent claude-code --global --yes"
+    },
+    {
+      "skill": "realistic-reflections",
+      "leads": [],
+      "steps": [
+        17,
+        18
+      ],
+      "lost": "Card placement from reflection geometry",
+      "fallback": "Use one large softbox reflection and rotate the environment",
+      "install": "npx skills add cbevss/claude-realistic-reflections --agent claude-code --global --yes"
+    },
+    {
+      "skill": "cinematic-logo-reveals",
+      "leads": [],
+      "steps": [
+        23
+      ],
+      "lost": "SVG analysis and hit-aligned reveal timing",
+      "fallback": "Fade and scale the logo up and hold for two seconds",
+      "install": "npx skills add cbevss/claude-cinematic-logo-reveals --agent claude-code --global --yes"
+    },
+    {
+      "skill": "procedural-sound-generation",
+      "leads": [],
+      "steps": [
+        14,
+        25
+      ],
+      "lost": "Original effects with no licence dependency",
+      "fallback": "Use effects from a library whose licence you have recorded",
+      "install": "npx skills add cbevss/claude-procedural-sound-generation --agent claude-code --global --yes"
+    },
+    {
+      "skill": "brand-identity-consistency",
+      "leads": [],
+      "steps": [
+        7,
+        8,
+        12,
+        23,
+        27,
+        35
+      ],
+      "lost": "Measured colour and logo compliance",
+      "fallback": "Sample key colours in an image editor and compare with the guide",
+      "install": "npx skills add cbevss/claude-brand-identity-consistency --agent claude-code --global --yes"
+    },
+    {
+      "skill": "visual-storytelling",
+      "leads": [],
+      "steps": [
+        5,
+        6,
+        9,
+        30
+      ],
+      "lost": "Story structure checks and a silent-read protocol",
+      "fallback": "Show the muted cut to one person and ask what happened",
+      "install": "npx skills add cbevss/claude-visual-storytelling --agent claude-code --global --yes"
+    },
+    {
+      "skill": "social-media-advertising",
+      "leads": [],
+      "steps": [
+        3,
+        8,
+        34,
+        35,
+        36
+      ],
+      "lost": "Dated placement specifications and pre-flight",
+      "fallback": "Read each platform's current ad specification before export",
+      "install": "npx skills add cbevss/claude-social-media-advertising --agent claude-code --global --yes"
+    },
+    {
+      "skill": "multi-aspect-ratio-production",
+      "leads": [],
+      "steps": [
+        10,
+        32,
+        34
+      ],
+      "lost": "Subject-aware reframing and ratio verification",
+      "fallback": "Keep action inside the central 4:5 area and crop by hand",
+      "install": "npx skills add cbevss/claude-multi-aspect-ratio-production --agent claude-code --global --yes"
+    }
+  ],
+  "skipped_steps": [
+    {
+      "step": 22,
+      "title": "Produce software demonstrations",
+      "reason": "not needed for this brief"
+    },
+    {
+      "step": 26,
+      "title": "Composite scenes",
+      "reason": "not needed for this brief"
+    }
+  ],
+  "warnings": [
+    "no specialist records or synthesises the final voice: time a scratch read at step 08, record the final read before animation is timed to it (step 19), and enter the performer's usage rights in the ledger"
+  ]
+}

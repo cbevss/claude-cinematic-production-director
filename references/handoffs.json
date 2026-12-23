@@ -1,0 +1,549 @@
+{
+ "schema": "director-handoffs/1",
+ "handoffs": [
+  {
+   "from": "audio-beat-analysis",
+   "to": "cinematic-storyboarding",
+   "artefact": "beat-timeline/1 JSON",
+   "kind": "file",
+   "how": "beat_sync.py snap shotlist.json timeline.json",
+   "checked": "run"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "cinematic-trailer-editing",
+   "artefact": "beat-timeline/1 JSON",
+   "kind": "file",
+   "how": "beatsheet.py --preset teaser-15 --timeline timeline.json --out beats.json",
+   "checked": "run"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "cinematic-sound-design",
+   "artefact": "downbeat labels as Audacity text",
+   "kind": "file",
+   "how": "export_markers.py timeline.json --fps 25 --format audacity --out marks.txt, then spotting.py --input marks.txt --fps 25 --out spotting",
+   "checked": "run"
+  },
+  {
+   "from": "cinematic-art-direction",
+   "to": "brand-identity-consistency",
+   "artefact": "colour design tokens (DTCG)",
+   "kind": "file",
+   "how": "export_spec.py --format tokens, then tokens.py validate; brand rules must still be added",
+   "checked": "run"
+  },
+  {
+   "from": "software-demo-production",
+   "to": "social-media-retention",
+   "artefact": "SRT captions",
+   "kind": "file",
+   "how": "check_script.py demo.json --srt demo.srt, then caption_check.py timing demo.srt",
+   "checked": "run"
+  },
+  {
+   "from": "commercial-music-editing",
+   "to": "audio-mastering",
+   "artefact": "edited music WAV",
+   "kind": "media",
+   "how": "cutdown.py make ... --out cut.wav, then master.py cut.wav master.wav --preset online-video",
+   "checked": "run"
+  },
+  {
+   "from": "procedural-sound-generation",
+   "to": "cinematic-sound-design",
+   "artefact": "effect WAV files",
+   "kind": "media",
+   "how": "sfx.py set, then name the files in the mix_layers.py cue sheet",
+   "checked": "run"
+  },
+  {
+   "from": "cinematic-sound-design",
+   "to": "audio-mastering",
+   "artefact": "effects stem WAV",
+   "kind": "media",
+   "how": "mix_layers.py, then master.py mix/sfx_stem.wav master.wav",
+   "checked": "run"
+  },
+  {
+   "from": "audio-mastering",
+   "to": "ffmpeg-production",
+   "artefact": "mastered WAV",
+   "kind": "media",
+   "how": "encode.py --audio master.wav",
+   "checked": "run"
+  },
+  {
+   "from": "procedural-vfx",
+   "to": "cinematic-colour-grading",
+   "artefact": "PNG frame sequence",
+   "kind": "media",
+   "how": "render_recipe.py, then apply_grade.py apply on render/beauty",
+   "checked": "run"
+  },
+  {
+   "from": "cinematic-colour-grading",
+   "to": "ffmpeg-production",
+   "artefact": "graded PNG frame sequence",
+   "kind": "media",
+   "how": "encode.py --input graded/frame_%04d.png --input-fps 25",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "visual-quality-assurance",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "qa_report.py video.mp4 --spec spec.json",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "motion-graphics",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "make_preview.py gif video.mp4 preview.gif",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "social-media-advertising",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "conform.py video.mp4 --placement ID",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "visual-hook-engineering",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "analyse_opening.py video.mp4",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "social-media-retention",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "pacing_analyser.py video.mp4",
+   "checked": "run"
+  },
+  {
+   "from": "ffmpeg-production",
+   "to": "brand-identity-consistency",
+   "artefact": "encoded video",
+   "kind": "media",
+   "how": "palette_check.py video.mp4 --tokens brand.tokens.json",
+   "checked": "run"
+  },
+  {
+   "from": "blender-cycles-rendering",
+   "to": "video-compositing",
+   "artefact": "multilayer EXR passes",
+   "kind": "media",
+   "how": "configure_passes.py, then exr_passes.py",
+   "checked": "format"
+  },
+  {
+   "from": "blender-procedural-modelling",
+   "to": "product-visualisation",
+   "artefact": "glTF/GLB model",
+   "kind": "media",
+   "how": "export GLB from Blender, then gltf_inspect.py",
+   "checked": "format"
+  },
+  {
+   "from": "procedural-texture-generation",
+   "to": "photorealistic-materials",
+   "artefact": "PBR texture maps",
+   "kind": "media",
+   "how": "make_texture_set.py, then check_textures.py",
+   "checked": "run"
+  },
+  {
+   "from": "music-supervision",
+   "to": "audio-beat-analysis",
+   "artefact": "the chosen audio file",
+   "kind": "media",
+   "how": "analyse_audio.py track.wav",
+   "checked": "format"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "audio-reactive-animation",
+   "artefact": "the same audio file",
+   "kind": "media",
+   "how": "extract_envelopes.py track.wav; the timeline JSON is not read",
+   "checked": "run"
+  },
+  {
+   "from": "seamless-transitions",
+   "to": "visual-quality-assurance",
+   "artefact": "joined video",
+   "kind": "media",
+   "how": "qa_scan.py video.mp4",
+   "checked": "format"
+  },
+  {
+   "from": "creative-video-director",
+   "to": "premium-product-commercials",
+   "artefact": "approved concept and runtime",
+   "kind": "manual",
+   "how": "beatsheet.py takes its own brief file",
+   "checked": "read"
+  },
+  {
+   "from": "creative-video-director",
+   "to": "cinematic-storyboarding",
+   "artefact": "treatment and beat budget",
+   "kind": "manual",
+   "how": "type the beats into the shot list",
+   "checked": "read"
+  },
+  {
+   "from": "premium-product-commercials",
+   "to": "cinematic-storyboarding",
+   "artefact": "beat sheet",
+   "kind": "manual",
+   "how": "copy beat names and frame durations into the shot list",
+   "checked": "read"
+  },
+  {
+   "from": "visual-storytelling",
+   "to": "cinematic-storyboarding",
+   "artefact": "story beats",
+   "kind": "manual",
+   "how": "one or more shots per story beat",
+   "checked": "read"
+  },
+  {
+   "from": "visual-hook-engineering",
+   "to": "cinematic-storyboarding",
+   "artefact": "chosen hook",
+   "kind": "manual",
+   "how": "write it as shot 1",
+   "checked": "read"
+  },
+  {
+   "from": "commercial-copywriting",
+   "to": "kinetic-typography",
+   "artefact": "approved lines and timings",
+   "kind": "manual",
+   "how": "kinetic scripts take their own word-timing JSON",
+   "checked": "read"
+  },
+  {
+   "from": "commercial-copywriting",
+   "to": "cinematic-storyboarding",
+   "artefact": "supers and voice-over",
+   "kind": "manual",
+   "how": "fill text_on_screen and audio.vo",
+   "checked": "read"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "kinetic-typography",
+   "artefact": "beat times",
+   "kind": "manual",
+   "how": "caption_frames.py --beats needs a list of numbers, not the timeline objects",
+   "checked": "read"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "commercial-music-editing",
+   "artefact": "tempo and downbeats",
+   "kind": "manual",
+   "how": "run cutdown.py analyse; its map format differs from beat-timeline/1",
+   "checked": "read"
+  },
+  {
+   "from": "audio-beat-analysis",
+   "to": "speed-ramping",
+   "artefact": "beat times",
+   "kind": "manual",
+   "how": "put them in the beat_ramp.py plan file",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-storyboarding",
+   "to": "cinematic-sound-design",
+   "artefact": "shot list events",
+   "kind": "manual",
+   "how": "write a CSV with shot,in,out,description,events for spotting.py",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-art-direction",
+   "to": "cinematic-lighting",
+   "artefact": "lighting mood and ratios",
+   "kind": "manual",
+   "how": "choose a rig preset and ratio",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-art-direction",
+   "to": "photorealistic-materials",
+   "artefact": "material direction",
+   "kind": "manual",
+   "how": "choose materials and values",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-art-direction",
+   "to": "cinematic-colour-grading",
+   "artefact": "look and contrast intent",
+   "kind": "manual",
+   "how": "build a grade preset",
+   "checked": "read"
+  },
+  {
+   "from": "brand-identity-consistency",
+   "to": "motion-graphics",
+   "artefact": "colour, type and motion tokens",
+   "kind": "manual",
+   "how": "export_tokens.py writes CSS and a Remotion theme; import it in the composition",
+   "checked": "read"
+  },
+  {
+   "from": "music-supervision",
+   "to": "commercial-music-editing",
+   "artefact": "licensed track and edit permissions",
+   "kind": "manual",
+   "how": "check the licence allows editing",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-storyboarding",
+   "to": "cinematic-camera-movement",
+   "artefact": "movement per shot",
+   "kind": "manual",
+   "how": "write a move specification",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-camera-movement",
+   "to": "blender-camera-rigging",
+   "artefact": "move design",
+   "kind": "manual",
+   "how": "write a rig specification",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-camera-movement",
+   "to": "cinematic-motion-blur",
+   "artefact": "screen speed",
+   "kind": "manual",
+   "how": "compare with the shutter calculator",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-depth-of-field",
+   "to": "blender-camera-rigging",
+   "artefact": "focus targets and aperture",
+   "kind": "manual",
+   "how": "set in the rig",
+   "checked": "read"
+  },
+  {
+   "from": "blender-python",
+   "to": "blender-geometry-nodes",
+   "artefact": "script conventions",
+   "kind": "manual",
+   "how": "same headless patterns",
+   "checked": "read"
+  },
+  {
+   "from": "blender-python",
+   "to": "blender-physics-simulation",
+   "artefact": "script conventions",
+   "kind": "manual",
+   "how": "same headless patterns",
+   "checked": "read"
+  },
+  {
+   "from": "blender-procedural-modelling",
+   "to": "exploded-view-animation",
+   "artefact": "named parts in a .blend",
+   "kind": "manual",
+   "how": "extract part bounds",
+   "checked": "read"
+  },
+  {
+   "from": "blender-procedural-modelling",
+   "to": "mechanical-animation",
+   "artefact": "separate parts with correct origins",
+   "kind": "manual",
+   "how": "set pivots",
+   "checked": "read"
+  },
+  {
+   "from": "product-visualisation",
+   "to": "realistic-reflections",
+   "artefact": ".blend scene",
+   "kind": "manual",
+   "how": "add light cards",
+   "checked": "read"
+  },
+  {
+   "from": "product-visualisation",
+   "to": "cinematic-lighting",
+   "artefact": ".blend scene",
+   "kind": "manual",
+   "how": "apply a rig",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-lighting",
+   "to": "blender-cycles-rendering",
+   "artefact": "lit .blend scene",
+   "kind": "manual",
+   "how": "apply a render preset",
+   "checked": "read"
+  },
+  {
+   "from": "blender-cycles-rendering",
+   "to": "render-optimisation",
+   "artefact": ".blend file and sample timings",
+   "kind": "manual",
+   "how": "estimate and chunk",
+   "checked": "read"
+  },
+  {
+   "from": "particle-simulation",
+   "to": "video-compositing",
+   "artefact": "rendered passes",
+   "kind": "manual",
+   "how": "add as layers",
+   "checked": "read"
+  },
+  {
+   "from": "volumetric-effects",
+   "to": "video-compositing",
+   "artefact": "volume pass",
+   "kind": "manual",
+   "how": "add over the beauty render",
+   "checked": "read"
+  },
+  {
+   "from": "fluid-simulation",
+   "to": "blender-cycles-rendering",
+   "artefact": "baked cache",
+   "kind": "manual",
+   "how": "render",
+   "checked": "read"
+  },
+  {
+   "from": "destruction-simulation",
+   "to": "cinematic-sound-design",
+   "artefact": "impact frames",
+   "kind": "manual",
+   "how": "spot the hits",
+   "checked": "read"
+  },
+  {
+   "from": "holographic-effects",
+   "to": "video-compositing",
+   "artefact": "additive element",
+   "kind": "manual",
+   "how": "composite additively",
+   "checked": "read"
+  },
+  {
+   "from": "electrical-energy-effects",
+   "to": "video-compositing",
+   "artefact": "emissive element",
+   "kind": "manual",
+   "how": "composite additively",
+   "checked": "read"
+  },
+  {
+   "from": "advanced-glsl-shaders",
+   "to": "ffmpeg-production",
+   "artefact": "rendered frames",
+   "kind": "manual",
+   "how": "encode",
+   "checked": "read"
+  },
+  {
+   "from": "shader-development",
+   "to": "advanced-glsl-shaders",
+   "artefact": "shader harness conventions",
+   "kind": "manual",
+   "how": "move up when one pass is not enough",
+   "checked": "read"
+  },
+  {
+   "from": "advanced-animation-easing",
+   "to": "motion-graphics",
+   "artefact": "curve values",
+   "kind": "manual",
+   "how": "paste into the composition",
+   "checked": "read"
+  },
+  {
+   "from": "ui-motion-design",
+   "to": "motion-graphics",
+   "artefact": "UI shot compositions",
+   "kind": "manual",
+   "how": "assemble in one Remotion project",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-logo-reveals",
+   "to": "cinematic-sound-design",
+   "artefact": "hit frame",
+   "kind": "manual",
+   "how": "place the sting",
+   "checked": "read"
+  },
+  {
+   "from": "3d-typography",
+   "to": "cinematic-lighting",
+   "artefact": "title .blend",
+   "kind": "manual",
+   "how": "light it",
+   "checked": "read"
+  },
+  {
+   "from": "match-cut-transitions",
+   "to": "cinematic-trailer-editing",
+   "artefact": "cut frames",
+   "kind": "manual",
+   "how": "use them in the cut list",
+   "checked": "read"
+  },
+  {
+   "from": "cinematic-trailer-editing",
+   "to": "ffmpeg-production",
+   "artefact": "review render and EDL",
+   "kind": "manual",
+   "how": "conform in an editor, then encode",
+   "checked": "read"
+  },
+  {
+   "from": "multi-aspect-ratio-production",
+   "to": "social-media-advertising",
+   "artefact": "per-ratio files",
+   "kind": "manual",
+   "how": "list them in the delivery manifest",
+   "checked": "read"
+  },
+  {
+   "from": "premium-design-critique",
+   "to": "cinematic-storyboarding",
+   "artefact": "revision list",
+   "kind": "manual",
+   "how": "revise the shot list",
+   "checked": "read"
+  },
+  {
+   "from": "visual-quality-assurance",
+   "to": "render-optimisation",
+   "artefact": "bad frame numbers",
+   "kind": "manual",
+   "how": "re-render only those",
+   "checked": "read"
+  }
+ ]
+}

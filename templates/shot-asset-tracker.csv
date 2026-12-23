@@ -1,0 +1,4 @@
+shot,step,description,technique,skill,asset,asset_source,licence_entry,frames,status,owner,qa_note
+1,10,Opening image,motion_graphics,motion-graphics,headline_art,built in project,not needed,50,planned,,
+2,16,Product reveal,3d,blender-procedural-modelling,product_model,built in project,not needed,100,planned,,
+3,14,Music bed,audio,music-supervision,music_track,library download,ledger id,150,planned,,

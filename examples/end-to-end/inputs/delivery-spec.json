@@ -1,0 +1,9 @@
+{
+  "name": "Quillon web review copy",
+  "container": {"extension": ".mp4", "faststart": true},
+  "video": {"codec": "h264", "width": 640, "height": 360, "pix_fmt": "yuv420p", "frame_rate": "25", "constant_frame_rate": true,
+    "color_primaries": "bt709", "color_transfer": "bt709", "color_space": "bt709", "color_range": "tv", "sample_aspect_ratio": "1:1"},
+  "audio": {"required": true, "codec": "aac", "sample_rate": 48000, "channels": 2},
+  "duration": {"target_s": 6, "tolerance_frames": 0},
+  "av_duration_diff_max_s": 0.1
+}

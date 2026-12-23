@@ -1,0 +1,11 @@
+{
+  "schema": "production-brief/1",
+  "project": {"name": "Larkspur list app, 15 seconds", "brand": "Larkspur", "product": "Larkspur lists"},
+  "kind": "app-advert",
+  "duration_seconds": 15,
+  "deliverables": [{"name": "web master", "aspect": "16:9", "duration_seconds": 15, "platform": "web"}],
+  "product": {"type": "software"},
+  "picture": {"modes": ["2d"]},
+  "audio": {"music": "license", "sfx": "none", "voiceover": false},
+  "copy": {"write": true}
+}

@@ -1,0 +1,3719 @@
+{
+ "schema": "director-catalogue/1",
+ "hub": "https://github.com/cbevss/claude-cinematic-production-director",
+ "categories": [
+  {
+   "id": "creative-direction",
+   "letter": "A",
+   "name": "Creative Direction"
+  },
+  {
+   "id": "motion-design",
+   "letter": "B",
+   "name": "Motion Design"
+  },
+  {
+   "id": "3d-production",
+   "letter": "C",
+   "name": "3D Production"
+  },
+  {
+   "id": "transitions-and-demos",
+   "letter": "D",
+   "name": "Transitions and Software Demonstrations"
+  },
+  {
+   "id": "music-and-audio",
+   "letter": "E",
+   "name": "Music and Audio"
+  },
+  {
+   "id": "post-production",
+   "letter": "F",
+   "name": "Post-Production"
+  },
+  {
+   "id": "advanced-blender",
+   "letter": "G",
+   "name": "Advanced Blender Development"
+  },
+  {
+   "id": "advanced-cinematography",
+   "letter": "H",
+   "name": "Advanced Cinematography"
+  },
+  {
+   "id": "advanced-vfx",
+   "letter": "I",
+   "name": "Advanced Visual Effects"
+  },
+  {
+   "id": "advanced-editing",
+   "letter": "J",
+   "name": "Advanced Editing"
+  },
+  {
+   "id": "marketing-and-branding",
+   "letter": "K",
+   "name": "Marketing and Branding"
+  }
+ ],
+ "skills": [
+  {
+   "number": 1,
+   "name": "cinematic-art-direction",
+   "command": "/cinematic-art-direction",
+   "repository": "https://github.com/cbevss/claude-cinematic-art-direction",
+   "category": "creative-direction",
+   "purpose": "Turns a brief into a look bible and a validated art-direction spec",
+   "delivers": [
+    "art-direction spec with palette and lens language",
+    "look bible pages and PDF",
+    "reference analysis"
+   ],
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "tools": {
+    "blender": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Turns a brief into a look bible and a validated art-direction spec: palette with roles and contrast checks, lighting mood, lens and composition language, materials, texture and reference analysis. Use before rendering, or when a film looks generic, inconsistent or muddy, colours clash, or moodboards need structure. Not for shot planning (cinematic-storyboarding), brand rules (brand-identity-consistency) or grading (cinematic-colour-grading).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+, with NumPy and Pillow 10.1+ for image tools. The two Blender scripts need Blender 5.x (tested 5.3.1).",
+   "scripts": [
+    "scripts/artcolor.py",
+    "scripts/build_lookbook.py",
+    "scripts/contact_sheet.py",
+    "scripts/drift_sheet.py",
+    "scripts/export_spec.py",
+    "scripts/extract_palette.py",
+    "scripts/frame_stats.py",
+    "scripts/lenses.py",
+    "scripts/styleframe_blender.py",
+    "scripts/validate_spec.py",
+    "scripts/view_drift_blender.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    7,
+    11
+   ],
+   "primary_steps": [
+    7,
+    11
+   ],
+   "hands_to": [
+    {
+     "skill": "brand-identity-consistency",
+     "artefact": "colour design tokens (DTCG)",
+     "kind": "file"
+    },
+    {
+     "skill": "cinematic-lighting",
+     "artefact": "lighting mood and ratios",
+     "kind": "manual"
+    },
+    {
+     "skill": "photorealistic-materials",
+     "artefact": "material direction",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-colour-grading",
+     "artefact": "look and contrast intent",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "A checked look specification with measured contrast and palette coverage",
+   "fallback": "Write one page of palette, light and lens rules by hand and check every shot against it"
+  },
+  {
+   "number": 2,
+   "name": "creative-video-director",
+   "command": "/creative-video-director",
+   "repository": "https://github.com/cbevss/claude-creative-video-director",
+   "category": "creative-direction",
+   "purpose": "Directs one video from brief to treatment with scored concepts and a frame-exact runtime budget",
+   "delivers": [
+    "validated brief",
+    "scored concepts",
+    "treatment",
+    "runtime budget"
+   ],
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "tools": {},
+   "version": "1.0.0",
+   "description": "Directs one video from brief to treatment: brief intake and validation, distinct concepts, weighted scoring, format choice, emotional arc, frame-exact beat budgets, shot intent. Use for a video or advert idea, a vague brief, choosing between concepts, a treatment, or a flat or aimless film. Not for shot lists (cinematic-storyboarding), ad copy (commercial-copywriting), look (cinematic-art-direction) or pipelines (cinematic-production-director).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10 or newer; PyYAML for YAML input (JSON works without it) and Pillow 10.1 or newer for PNG boards.",
+   "scripts": [
+    "scripts/brief_check.py",
+    "scripts/cvd_common.py",
+    "scripts/render_board.py",
+    "scripts/runtime_budget.py",
+    "scripts/score_concepts.py",
+    "scripts/treatment.py"
+   ],
+   "python_packages": [
+    "pillow",
+    "pyyaml"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "primary_steps": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "hands_to": [
+    {
+     "skill": "premium-product-commercials",
+     "artefact": "approved concept and runtime",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "treatment and beat budget",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Brief validation, weighted concept scoring and frame-exact beat budgets",
+   "fallback": "Fill in the production brief template and compare at least three concepts in a table"
+  },
+  {
+   "number": 3,
+   "name": "premium-product-commercials",
+   "command": "/premium-product-commercials",
+   "repository": "https://github.com/cbevss/claude-premium-product-commercials",
+   "category": "creative-direction",
+   "purpose": "Plans product and software commercials with proven beat structures and hero-shot grammar",
+   "delivers": [
+    "beat sheets for 6 to 60 seconds",
+    "feature-to-shot map",
+    "timing animatic",
+    "premium-cue score"
+   ],
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Plan premium product and software commercials: 6, 15, 30 and 60 second beat sheets, hero reveal, problem to solution, feature montage and day in the life structures, hero-shot grammar, feature-to-shot mapping and premium-cue scoring. Use when an ad or launch film feels cheap, rushed, listy or shapeless, or needs cutdowns. Not for copy (commercial-copywriting), paid-social specs (social-media-advertising) or 3D shots (product-visualisation).",
+   "compatibility": "Scripts need Python 3.10 or newer (tested on 3.13). Image rendering needs Pillow 10.1 or newer; the animatic also needs FFmpeg and ffprobe (tested with 9.1). Planning guidance needs nothing installed.",
+   "scripts": [
+    "scripts/animatic.py",
+    "scripts/beatsheet.py",
+    "scripts/direct_sheet.py",
+    "scripts/map_features.py",
+    "scripts/ppc_core.py",
+    "scripts/premium_score.py",
+    "scripts/render_sheet.py",
+    "scripts/validate_sheet.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    1,
+    4,
+    5,
+    9
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "beat sheet",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "creative-video-director",
+     "artefact": "approved concept and runtime",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Tested commercial structures and frame-accurate beat sheets",
+   "fallback": "Use hook, problem, reveal, proof, payoff, call to action and time each in frames by hand"
+  },
+  {
+   "number": 4,
+   "name": "cinematic-storyboarding",
+   "command": "/cinematic-storyboarding",
+   "repository": "https://github.com/cbevss/claude-cinematic-storyboarding",
+   "category": "creative-direction",
+   "purpose": "Builds shot lists and storyboards with validation, sheet rendering and timecode arithmetic",
+   "delivers": [
+    "shot list JSON and CSV",
+    "storyboard sheets",
+    "beat-snapped cuts",
+    "continuity and feasibility checks"
+   ],
+   "capabilities": [
+    "planning",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Shot lists and storyboards: JSON/CSV schema and validator, sheet renderer (PNG/SVG), frame and drop-frame timecode maths, beat-to-cut snapping, continuity, text-hold and feasibility checks. Use to plan an advert or film shot by shot, fix timings that do not add up, or cut to music. Not for choosing the concept (creative-video-director), beat detection (audio-beat-analysis) or designing camera moves (cinematic-camera-movement).",
+   "compatibility": "Python 3.10 or newer; standard library only, except PNG sheets, which need Pillow 10.1 or newer. FFmpeg is optional and used by one test.",
+   "scripts": [
+    "scripts/beat_sync.py",
+    "scripts/feasibility.py",
+    "scripts/lint_shotlist.py",
+    "scripts/shotlist.py",
+    "scripts/storyboard_sheet.py",
+    "scripts/timecode.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    9,
+    10,
+    15,
+    28
+   ],
+   "primary_steps": [
+    9,
+    10
+   ],
+   "hands_to": [
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "shot list events",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-camera-movement",
+     "artefact": "movement per shot",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "beat-timeline/1 JSON",
+     "kind": "file"
+    },
+    {
+     "skill": "creative-video-director",
+     "artefact": "treatment and beat budget",
+     "kind": "manual"
+    },
+    {
+     "skill": "premium-product-commercials",
+     "artefact": "beat sheet",
+     "kind": "manual"
+    },
+    {
+     "skill": "visual-storytelling",
+     "artefact": "story beats",
+     "kind": "manual"
+    },
+    {
+     "skill": "visual-hook-engineering",
+     "artefact": "chosen hook",
+     "kind": "manual"
+    },
+    {
+     "skill": "commercial-copywriting",
+     "artefact": "supers and voice-over",
+     "kind": "manual"
+    },
+    {
+     "skill": "premium-design-critique",
+     "artefact": "revision list",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Validated shot lists, rendered storyboard sheets and cut snapping",
+   "fallback": "Keep a spreadsheet with one row per shot, duration in frames, and sum it before building"
+  },
+  {
+   "number": 5,
+   "name": "visual-hook-engineering",
+   "command": "/visual-hook-engineering",
+   "repository": "https://github.com/cbevss/claude-visual-hook-engineering",
+   "category": "creative-direction",
+   "purpose": "Designs and measures the first seconds of a video",
+   "delivers": [
+    "hook variants",
+    "opening analysis",
+    "scorecard",
+    "test plan and readout"
+   ],
+   "capabilities": [
+    "direction",
+    "qa"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Designs and measures the first seconds of a video: hook types, motion and contrast salience, curiosity gap, sound-off first frame, hook variants, scorecard and A/B test readout. Use for weak openings, low 3-second or hook rate, people scrolling past, or comparing intros. Not for whole-video pacing (social-media-retention), ad specs (social-media-advertising) or writing the line (commercial-copywriting).",
+   "compatibility": "Scripts need Python 3.10+, numpy, opencv-python-headless and Pillow 10.1+, plus FFmpeg and ffprobe on PATH (6.0 or newer).",
+   "scripts": [
+    "scripts/analyse_opening.py",
+    "scripts/analyse_results.py",
+    "scripts/hooklib.py",
+    "scripts/make_test_clips.py",
+    "scripts/render.py",
+    "scripts/scorecard.py",
+    "scripts/splice_variants.py",
+    "scripts/variant_matrix.py",
+    "scripts/videoio.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    5,
+    9,
+    30,
+    31
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "chosen hook",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Measured salience and motion in the opening, and a test plan",
+   "fallback": "Watch the first two seconds muted on a phone and name what a viewer would see"
+  },
+  {
+   "number": 6,
+   "name": "motion-graphics",
+   "command": "/motion-graphics",
+   "repository": "https://github.com/cbevss/claude-motion-graphics",
+   "category": "motion-design",
+   "purpose": "Builds 2D motion graphics in code with Remotion or GSAP",
+   "delivers": [
+    "lower thirds, callouts and counters",
+    "stagger schedules",
+    "safe-area layouts",
+    "render checks"
+   ],
+   "capabilities": [
+    "2d",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Build 2D motion graphics in code with Remotion or GSAP: lower thirds, callouts, stat counters, grid reveals, stagger and overlap timing, safe areas, alpha overlays. Use for flickering, mistimed or cluttered animated video, or graphics outside title safe. Not for animated type as the subject (kinetic-typography), easing maths (advanced-animation-easing), product UI (ui-motion-design) or 3D (product-visualisation).",
+   "compatibility": "Python 3.10+ for the planners; Node.js with Remotion 4.0 or GSAP 3.12+ for rendering; FFmpeg for checks and capture. GSAP capture uses playwright-core and an installed Chrome or Edge.",
+   "scripts": [
+    "scripts/capture_timeline.mjs",
+    "scripts/check_render.py",
+    "scripts/choreography.py",
+    "scripts/layout.py",
+    "scripts/make_preview.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    23,
+    32
+   ],
+   "primary_steps": [
+    23
+   ],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "brand-identity-consistency",
+     "artefact": "colour, type and motion tokens",
+     "kind": "manual"
+    },
+    {
+     "skill": "advanced-animation-easing",
+     "artefact": "curve values",
+     "kind": "manual"
+    },
+    {
+     "skill": "ui-motion-design",
+     "artefact": "UI shot compositions",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Frame-exact 2D graphics templates and render checks",
+   "fallback": "Draw stills with Pillow or HTML and animate with plain keyframes"
+  },
+  {
+   "number": 7,
+   "name": "kinetic-typography",
+   "command": "/kinetic-typography",
+   "repository": "https://github.com/cbevss/claude-kinetic-typography",
+   "category": "motion-design",
+   "purpose": "Animates type that stays readable, with reading-time budgets",
+   "delivers": [
+    "word and grapheme splitting",
+    "reading-time checks",
+    "caption frame plans",
+    "animation templates"
+   ],
+   "capabilities": [
+    "2d",
+    "copy"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "required"
+   },
+   "version": "1.0.0",
+   "description": "Animate type that stays readable: word, line and grapheme splitting, reading-time budgets, voice-over and beat-synced captions, entrances, tracking and variable-font motion in Remotion or GSAP. Use for supers that flash past, broken emoji or scripts, caption timing, jittery text. Not for 3D text (3d-typography), shape motion graphics (motion-graphics), writing copy (commercial-copywriting) or logo animation (cinematic-logo-reveals).",
+   "compatibility": "Scripts need Python 3.10 or newer. Video templates need Node.js with Remotion 4 or GSAP 3.13 or newer and a Chrome browser; preview GIFs need FFmpeg.",
+   "scripts": [
+    "scripts/build_grapheme_tables.py",
+    "scripts/caption_frames.py",
+    "scripts/grapheme_tables.py",
+    "scripts/graphemes.py",
+    "scripts/make_preview.py",
+    "scripts/reading_time.py",
+    "scripts/split_text.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "commercial-copywriting",
+     "artefact": "approved lines and timings",
+     "kind": "manual"
+    },
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "beat times",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Safe text splitting and reading-time budgets",
+   "fallback": "Hold each line for at least the word count divided by three, in seconds, plus the entrance"
+  },
+  {
+   "number": 8,
+   "name": "cinematic-camera-movement",
+   "command": "/cinematic-camera-movement",
+   "repository": "https://github.com/cbevss/claude-cinematic-camera-movement",
+   "category": "motion-design",
+   "purpose": "Designs camera moves as measurable tracks for Three.js and Blender",
+   "delivers": [
+    "camera-track files",
+    "screen-speed and roll checks",
+    "handheld shake",
+    "move calculators"
+   ],
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Designs and builds camera moves in code: push-in, pull-out, dolly, truck, crane, orbit, parallax, dolly zoom, whip pan, handheld, with eased constant-speed paths, look-at and settle, in Three.js and Blender. Use for robotic, floaty, jittery, strobing or unmotivated camera motion, or pan speed and judder limits. Not for Blender constraint rigs (blender-camera-rigging), focus (cinematic-depth-of-field) or blur (cinematic-motion-blur).",
+   "compatibility": "Planners and checks need Python 3 (tested on 3.13), standard library only. Rendering needs Node.js with three and playwright-core plus Chrome, or Blender (tested on 5.3.1). Previews need Pillow or matplotlib.",
+   "scripts": [
+    "scripts/blender_render_track.py",
+    "scripts/camera-path.mjs",
+    "scripts/camera_math.py",
+    "scripts/check_track.py",
+    "scripts/compare_cameras.py",
+    "scripts/handheld.py",
+    "scripts/make_move.py",
+    "scripts/make_preview.py",
+    "scripts/move_calc.py",
+    "scripts/plot_track.py",
+    "scripts/render_threejs.mjs"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "pillow"
+   ],
+   "steps": [
+    10,
+    19
+   ],
+   "primary_steps": [
+    19
+   ],
+   "hands_to": [
+    {
+     "skill": "blender-camera-rigging",
+     "artefact": "move design",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-motion-blur",
+     "artefact": "screen speed",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "movement per shot",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Camera tracks with speed and judder limits checked",
+   "fallback": "Keyframe a single eased move per shot and review it at full frame rate"
+  },
+  {
+   "number": 9,
+   "name": "advanced-animation-easing",
+   "command": "/advanced-animation-easing",
+   "repository": "https://github.com/cbevss/claude-advanced-animation-easing",
+   "category": "motion-design",
+   "purpose": "Solves easing and springs as maths and converts them between tools",
+   "delivers": [
+    "cubic-bezier and spring solvers",
+    "CSS, GSAP, Motion, Remotion and F-curve conversion",
+    "curve plots"
+   ],
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Designs easing and spring motion as maths: cubic-bezier solving, spring settle time and overshoot, anticipation, follow-through, frame-rate independence, and exact translation between CSS, GSAP, Motion, Remotion and Blender F-curves. Use when motion feels floaty, stiff or robotic, a spring needs tuning, or the same curve differs between tools. Not for choreographing compositions (motion-graphics), retiming footage (speed-ramping) or gears (mechanical-animation).",
+   "compatibility": "Scripts need Python 3.10 or newer; easing.mjs needs Node 18 or newer. Plots need matplotlib and Pillow. blender_curves.py runs inside Blender (tested on 5.3.1).",
+   "scripts": [
+    "scripts/blender_curves.py",
+    "scripts/convert.py",
+    "scripts/easing.mjs",
+    "scripts/easing.py",
+    "scripts/plot_curves.py",
+    "scripts/spring.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "pillow"
+   ],
+   "steps": [
+    19,
+    20,
+    23
+   ],
+   "primary_steps": [
+    20
+   ],
+   "hands_to": [
+    {
+     "skill": "motion-graphics",
+     "artefact": "curve values",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Exact curve conversion and spring settle times",
+   "fallback": "Use an ease-out for entrances and ease-in for exits and reuse the same values"
+  },
+  {
+   "number": 10,
+   "name": "product-visualisation",
+   "command": "/product-visualisation",
+   "repository": "https://github.com/cbevss/claude-product-visualisation",
+   "category": "motion-design",
+   "purpose": "Turns a 3D model into product shots in Blender or Three.js",
+   "delivers": [
+    "glTF checks and fixes",
+    "hero stills",
+    "turntables",
+    "device screen mapping"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Turn a 3D model into product shots in Blender or Three.js: glTF/GLB checks, scale and pivot fixes, hero angles, framing, turntables, studio sweeps, UI on device screens, web viewers. Use when a model imports huge, tiny or off-centre, screen colours look wrong, or framing must match across aspect ratios. Not for materials (photorealistic-materials), lighting design (cinematic-lighting) or modelling (blender-procedural-modelling).",
+   "compatibility": "Scripts need Python 3.10+. Rendering needs Blender 5.x (tested 5.3.1); the web viewer needs Node.js with three 0.188.0 and, for capture, playwright-core and Google Chrome. Pillow is needed for contact sheets and screen checks.",
+   "scripts": [
+    "scripts/contact_sheet.py",
+    "scripts/framing.py",
+    "scripts/gltf_inspect.py",
+    "scripts/product_shot.py",
+    "scripts/screen_check.py",
+    "scripts/screen_map.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    2,
+    11,
+    16,
+    20
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "realistic-reflections",
+     "artefact": ".blend scene",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-lighting",
+     "artefact": ".blend scene",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "blender-procedural-modelling",
+     "artefact": "glTF/GLB model",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Model inspection, framing maths and product render setup",
+   "fallback": "Import the model in Blender, normalise scale and origin, and render one hero angle"
+  },
+  {
+   "number": 11,
+   "name": "blender-python",
+   "command": "/blender-python",
+   "repository": "https://github.com/cbevss/claude-blender-python",
+   "category": "3d-production",
+   "purpose": "Writes and fixes headless Blender automation",
+   "delivers": [
+    "bpy scripts",
+    "batch renders with logs and exit codes",
+    "API probes",
+    "4.x to 5.x porting"
+   ],
+   "capabilities": [
+    "3d",
+    "tools"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Writes and fixes headless Blender bpy automation: data API vs operators, temp_override, depsgraph, drivers, handlers, args after --, batch jobs with logs and exit codes, 4.x to 5.x porting. Use for poll() context errors, AttributeError after upgrading, silent exit 0 failures, or scripts that only work in the UI. Not for Cycles sampling (blender-cycles-rendering) or geometry nodes (blender-geometry-nodes).",
+   "compatibility": "Scripts need Blender 4.2 LTS or newer (tested on 5.3.1 only) and, for the host-side tools, Python 3.10+; frame_sheet.py also needs Pillow.",
+   "scripts": [
+    "scripts/api_probe.py",
+    "scripts/batch_render.py",
+    "scripts/bootstrap_scene.py",
+    "scripts/bpy_cli.py",
+    "scripts/bpy_helpers.py",
+    "scripts/frame_sheet.py",
+    "scripts/run_script.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    13,
+    16,
+    20
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "blender-geometry-nodes",
+     "artefact": "script conventions",
+     "kind": "manual"
+    },
+    {
+     "skill": "blender-physics-simulation",
+     "artefact": "script conventions",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Reliable headless scripting patterns and API probing",
+   "fallback": "Run scripts with -b and --python-exit-code 1 and check names against the API docs"
+  },
+  {
+   "number": 12,
+   "name": "photorealistic-materials",
+   "command": "/photorealistic-materials",
+   "repository": "https://github.com/cbevss/claude-photorealistic-materials",
+   "category": "3d-production",
+   "purpose": "Authors physically based materials for Blender, glTF and Three.js",
+   "delivers": [
+    "material library",
+    "texture set checks",
+    "glTF patches",
+    "material ball renders"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Authors physically based materials in Blender Principled BSDF, glTF and Three.js MeshPhysicalMaterial: metal, anodised, brushed, glass, plastic, rubber, screens, texture sets and colour spaces. Use when a render looks like CG plastic, metal or glass looks wrong, a glTF export changes the look, or PBR values need checking. Not for generating maps (procedural-texture-generation), reflections (realistic-reflections) or lights (cinematic-lighting).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+; Blender 5.3 for the Blender tools; numpy and Pillow for texture checks and sheets; Node.js, three and Chrome for the Three.js render (tested on Node 26).",
+   "scripts": [
+    "scripts/build_materials.py",
+    "scripts/check_textures.py",
+    "scripts/contact_sheet.py",
+    "scripts/export_mappings.py",
+    "scripts/load_texture_set.py",
+    "scripts/materials_core.py",
+    "scripts/measure_optics.py",
+    "scripts/patch_gltf.py",
+    "scripts/render_material_balls.py",
+    "scripts/texture_sets.py",
+    "scripts/validate_materials.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    17
+   ],
+   "primary_steps": [
+    17
+   ],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "procedural-texture-generation",
+     "artefact": "PBR texture maps",
+     "kind": "media"
+    },
+    {
+     "skill": "cinematic-art-direction",
+     "artefact": "material direction",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Plausible PBR ranges and export mappings",
+   "fallback": "Use Principled BSDF with metallic 0 or 1 only and roughness between 0.1 and 0.8"
+  },
+  {
+   "number": 13,
+   "name": "cinematic-lighting",
+   "command": "/cinematic-lighting",
+   "repository": "https://github.com/cbevss/claude-cinematic-lighting",
+   "category": "3d-production",
+   "purpose": "Lights 3D scenes with measured ratios and product rigs",
+   "delivers": [
+    "light rigs",
+    "metering in stops",
+    "HDRI environments",
+    "light linking"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Light 3D scenes from Python: three-point, product softbox and rim rigs, key-to-fill ratios, HDRI rotation, sky, volumetric shafts, Kelvin and gels, light linking, metering. Use for flat, harsh or unmotivated lighting, blown highlights, a product with no shape, or building a Blender light setup. Not for reflection cards (realistic-reflections), fog volumes (volumetric-effects), render samples (blender-cycles-rendering) or grading (cinematic-colour-grading).",
+   "compatibility": "Calculators and planners need Python 3.10+ (standard library). Rig, meter and linking scripts need Blender (tested 5.3.1). The contact sheet needs Pillow.",
+   "scripts": [
+    "scripts/bpyrig.py",
+    "scripts/build_light_rig.py",
+    "scripts/compare_rigs.py",
+    "scripts/contact_sheet.py",
+    "scripts/demo_subject.py",
+    "scripts/light_calc.py",
+    "scripts/light_link.py",
+    "scripts/lightcore.py",
+    "scripts/make_environment.py",
+    "scripts/meter_scene.py",
+    "scripts/read_frame.py",
+    "scripts/rigplan.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    18
+   ],
+   "primary_steps": [
+    18
+   ],
+   "hands_to": [
+    {
+     "skill": "blender-cycles-rendering",
+     "artefact": "lit .blend scene",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "cinematic-art-direction",
+     "artefact": "lighting mood and ratios",
+     "kind": "manual"
+    },
+    {
+     "skill": "product-visualisation",
+     "artefact": ".blend scene",
+     "kind": "manual"
+    },
+    {
+     "skill": "3d-typography",
+     "artefact": "title .blend",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Rig placement and metering",
+   "fallback": "Key at 45 degrees, fill about 2 stops under, rim from behind"
+  },
+  {
+   "number": 14,
+   "name": "procedural-vfx",
+   "command": "/procedural-vfx",
+   "repository": "https://github.com/cbevss/claude-procedural-vfx",
+   "category": "3d-production",
+   "purpose": "Builds procedural effects in NumPy and Three.js",
+   "delivers": [
+    "dissolves, shockwaves, trails and glows",
+    "effect recipes",
+    "alpha-safe passes"
+   ],
+   "capabilities": [
+    "2d",
+    "vfx"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Builds procedural effects in NumPy and Three.js: noise and flow fields, SDF masks, dissolves, reveals, trails, shockwaves, ripples, glow and bloom, layered recipes and alpha-safe passes. Use for an effect without stock footage, or for dark fringes, lost glow, banding, seams or a mushy burn edge. Not for particles (particle-simulation), smoke (volumetric-effects), lightning (electrical-energy-effects) or raymarching (advanced-glsl-shaders).",
+   "compatibility": "Python 3.10+ with NumPy and opencv-python-headless (tested 3.13.14, 2.5.5, 5.1.0); Pillow for previews. Three.js examples need Node.js 22+, three 0.188.0, playwright-core and an installed Chrome.",
+   "scripts": [
+    "scripts/dissolve.py",
+    "scripts/echo.py",
+    "scripts/export_passes.py",
+    "scripts/flow_streaks.py",
+    "scripts/glow_stack.py",
+    "scripts/make_preview.py",
+    "scripts/render_recipe.py",
+    "scripts/shockwave.py",
+    "scripts/vfx_core.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    21,
+    26
+   ],
+   "primary_steps": [
+    21
+   ],
+   "hands_to": [
+    {
+     "skill": "cinematic-colour-grading",
+     "artefact": "PNG frame sequence",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Layered effect recipes rendered without stock footage",
+   "fallback": "Use an opacity or mask wipe and a single glow layer"
+  },
+  {
+   "number": 15,
+   "name": "particle-simulation",
+   "command": "/particle-simulation",
+   "repository": "https://github.com/cbevss/claude-particle-simulation",
+   "category": "3d-production",
+   "purpose": "Designs deterministic particle systems",
+   "delivers": [
+    "particle presets",
+    "simulated caches",
+    "rendered sequences",
+    "Three.js and Blender code"
+   ],
+   "capabilities": [
+    "vfx"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Design and simulate particle systems: sparks, dust, confetti, embers, curl noise, drag, collisions; NumPy, three.js instancing and points, Blender particles and simulation zones. Use when particles look like noise, explode, jitter, clump, differ per render or need an exact frame. Not for smoke or liquid (fluid-simulation), fracture (destruction-simulation), cloth (blender-physics-simulation) or non-particle effects (procedural-vfx).",
+   "compatibility": "Python 3.11+ with NumPy and Pillow for the simulator and renderer (tested 3.13); Node.js and three 0.188 for the web code; Blender 5.3 for the Blender scripts. The guidance needs nothing.",
+   "scripts": [
+    "scripts/blender_particles.py",
+    "scripts/blender_sim_zone.py",
+    "scripts/curl_noise.mjs",
+    "scripts/curl_noise.py",
+    "scripts/particle_budget.py",
+    "scripts/particle_core.mjs",
+    "scripts/particle_math.py",
+    "scripts/particle_render.py",
+    "scripts/particle_sim.py",
+    "scripts/points_layers.mjs"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "video-compositing",
+     "artefact": "rendered passes",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Seeded, art-directed particle motion",
+   "fallback": "Use a few hand-placed sprites, or drop the effect"
+  },
+  {
+   "number": 16,
+   "name": "volumetric-effects",
+   "command": "/volumetric-effects",
+   "repository": "https://github.com/cbevss/claude-volumetric-effects",
+   "category": "3d-production",
+   "purpose": "Adds fog, haze and light shafts in Blender or Three.js",
+   "delivers": [
+    "volume setups",
+    "height fog",
+    "OpenVDB files",
+    "noise and time benchmarks"
+   ],
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Add fog, haze, mist, light shafts and god rays in Blender or Three.js: Principled Volume density and anisotropy, height fog, noise, OpenVDB, raymarching, and volume noise and render time. Use for flat depth, invisible beams, milky or noisy fog, a sun that vanishes, or slow volume renders. Not for simulated smoke or fire (fluid-simulation), light rigs (cinematic-lighting) or dust particles (particle-simulation).",
+   "compatibility": "Blender scripts tested on 5.3.1; Python 3.13 tested for the calculator (NumPy and Pillow for image tools); the web example needs Node, Chrome and three 0.188.0.",
+   "scripts": [
+    "scripts/atmosphere_calc.py",
+    "scripts/blender_atmosphere.py",
+    "scripts/blender_make_vdb.py",
+    "scripts/blender_volume_bench.py",
+    "scripts/blender_volume_checks.py",
+    "scripts/compare_images.py",
+    "scripts/contact_sheet.py",
+    "scripts/vdb_noise.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    18,
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "video-compositing",
+     "artefact": "volume pass",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Volume settings with known noise and render cost",
+   "fallback": "Use a soft gradient plate or a mist pass in the composite"
+  },
+  {
+   "number": 17,
+   "name": "shader-development",
+   "command": "/shader-development",
+   "repository": "https://github.com/cbevss/claude-shader-development",
+   "category": "3d-production",
+   "purpose": "Writes and debugs shaders for Three.js and Blender nodes",
+   "delivers": [
+    "shader materials",
+    "node trees from Python",
+    "headless compile and render checks"
+   ],
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Writes, wires and debugs shaders for Three.js (ShaderMaterial, onBeforeCompile, TSL) and Blender node trees from Python, with headless GLSL compile and render checks. Use for black or pink materials, compile errors, washed-out or too-dark colour, NaN sparkles, rim or gradient-map effects, scrolling UVs. Not for raymarching or multi-pass work (advanced-glsl-shaders) or PBR setup (photorealistic-materials).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+ with moderngl, numpy and pillow and an OpenGL 3.3 driver; Node.js with playwright-core and Chrome or Edge for the browser checks; three r188 and Blender 5.3 were the tested versions.",
+   "scripts": [
+    "scripts/blender_nodes.py",
+    "scripts/browser_lib.mjs",
+    "scripts/colour_math.py",
+    "scripts/glsl_harness.py",
+    "scripts/glsl_source.py",
+    "scripts/probe_blender_nodes.py",
+    "scripts/render_three.mjs",
+    "scripts/webgl_check.mjs"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    17,
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "advanced-glsl-shaders",
+     "artefact": "shader harness conventions",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Headless compile checks and colour-space rules",
+   "fallback": "Use built-in materials and textures"
+  },
+  {
+   "number": 18,
+   "name": "seamless-transitions",
+   "command": "/seamless-transitions",
+   "repository": "https://github.com/cbevss/claude-seamless-transitions",
+   "category": "transitions-and-demos",
+   "purpose": "Designs and builds shot transitions in Remotion, GLSL and FFmpeg",
+   "delivers": [
+    "transition choice",
+    "xfade commands with offsets",
+    "GL transition renders",
+    "transition QC"
+   ],
+   "capabilities": [
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Design and build shot transitions: hard cut, whip pan, zoom-through, shape, luma and object wipes, morphs, light leaks, in Remotion, GLSL (gl-transitions) and FFmpeg xfade with exact offsets and audio crossfades. Use for stitching clips, transitions that feel decorative or jumpy, or broken xfade timing. Not for match cuts (match-cut-transitions), retiming (speed-ramping) or UI state changes (ui-motion-design).",
+   "compatibility": "Python 3.11+ with NumPy and Pillow, FFmpeg 7+ for the builder and checks; ModernGL and OpenGL 3.3 for shader rendering; OpenCV for morphs; Node.js 22+, Chrome and Remotion 4 for the React components.",
+   "scripts": [
+    "scripts/flow_morph.py",
+    "scripts/gl_render.py",
+    "scripts/make_test_clips.py",
+    "scripts/motion_probe.py",
+    "scripts/pick_transition.py",
+    "scripts/transition_math.py",
+    "scripts/transition_qc.py",
+    "scripts/xfade_build.py",
+    "scripts/xfade_sheet.py"
+   ],
+   "python_packages": [
+    "moderngl",
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    24
+   ],
+   "primary_steps": [
+    24
+   ],
+   "hands_to": [
+    {
+     "skill": "visual-quality-assurance",
+     "artefact": "joined video",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Correct xfade offsets and motion-matched transitions",
+   "fallback": "Use straight cuts on beats"
+  },
+  {
+   "number": 19,
+   "name": "ui-motion-design",
+   "command": "/ui-motion-design",
+   "repository": "https://github.com/cbevss/claude-ui-motion-design",
+   "category": "transitions-and-demos",
+   "purpose": "Animates product interfaces for video",
+   "delivers": [
+    "cursor paths",
+    "typing schedules",
+    "zoom keyframes",
+    "Remotion components"
+   ],
+   "capabilities": [
+    "2d"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Animates product interfaces for video: cursor paths, click feedback, typing, panel and loading states, scroll and zoom-to-feature moves, frame-exact in Remotion and React. Use for product UI demo shots, a robotic or jumpy cursor, soft or shaky zooms, or flickering renders. Not for whole demo videos (software-demo-production), general motion graphics (motion-graphics) or easing maths (advanced-animation-easing).",
+   "compatibility": "Planner scripts need Python 3.10+ (standard library). Components and examples need Node.js 22+, Remotion 4 and React; FFmpeg and Pillow are optional for the bitmap example.",
+   "scripts": [
+    "scripts/cursor_path.py",
+    "scripts/motion_core.py",
+    "scripts/motion_tokens.py",
+    "scripts/typing_schedule.py",
+    "scripts/zoom_keyframes.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    22,
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "motion-graphics",
+     "artefact": "UI shot compositions",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Believable cursor and zoom motion",
+   "fallback": "Show static screens with one highlight per step"
+  },
+  {
+   "number": 20,
+   "name": "software-demo-production",
+   "command": "/software-demo-production",
+   "repository": "https://github.com/cbevss/claude-software-demo-production",
+   "category": "transitions-and-demos",
+   "purpose": "Produces software demo videos from script to rendered capture",
+   "delivers": [
+    "demo script checks",
+    "scripted browser capture",
+    "auto-zoom render",
+    "captions"
+   ],
+   "capabilities": [
+    "2d",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "node": "required",
+    "browser": "required"
+   },
+   "version": "1.0.0",
+   "description": "Produce software demo videos end to end: demo script with timing, seed data, scripted Playwright capture with a click log, automatic zooms, callouts, captions and narration timing, FFmpeg screen capture and crops. Use for walkthroughs, screen recordings that look soft, jittery, slow or hard to follow. Not for animating a rebuilt UI (ui-motion-design), delivery encoding (ffmpeg-production) or writing the narration (commercial-copywriting).",
+   "compatibility": "Scripts need Python 3.10+, FFmpeg, and for recording Node.js 22+, playwright-core 1.66.1 and Google Chrome. Rendering needs Pillow 10.1+; the sync check needs numpy.",
+   "scripts": [
+    "scripts/capture_cmd.py",
+    "scripts/check_script.py",
+    "scripts/demo_core.py",
+    "scripts/preflight.py",
+    "scripts/record.mjs",
+    "scripts/render.py",
+    "scripts/sync_check.py",
+    "scripts/zoom.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    2,
+    9,
+    11,
+    13,
+    22
+   ],
+   "primary_steps": [
+    22
+   ],
+   "hands_to": [
+    {
+     "skill": "social-media-retention",
+     "artefact": "SRT captions",
+     "kind": "file"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Scripted capture with a click log and automatic zooms",
+   "fallback": "Record the screen by hand with the operating system recorder and trim it"
+  },
+  {
+   "number": 21,
+   "name": "music-supervision",
+   "command": "/music-supervision",
+   "repository": "https://github.com/cbevss/claude-music-supervision",
+   "category": "music-and-audio",
+   "purpose": "Chooses and clears music",
+   "delivers": [
+    "ranked candidates",
+    "licence ledger",
+    "cue sheet",
+    "credits"
+   ],
+   "capabilities": [
+    "audio",
+    "planning"
+   ],
+   "tools": {},
+   "version": "1.0.0",
+   "description": "Choose and clear music for adverts: brief to tempo and mood, ranking, CC0, CC BY, royalty-free and sync licences, licence ledger, cue sheet, credits. Use for picking a track, asking can we use this song, replacing a temp track, trending sounds on brand posts, Content ID claims. Not for cutting music to length (commercial-music-editing), beat timestamps (audio-beat-analysis), sound effects (cinematic-sound-design) or loudness (audio-mastering).",
+   "compatibility": "Python 3.10+. Licence, cue sheet and credit scripts use the standard library only. Track profiling needs numpy and librosa (tested with 1.1.0); PNG reports need matplotlib.",
+   "scripts": [
+    "scripts/attribution.py",
+    "scripts/cue_sheet.py",
+    "scripts/ledger.py",
+    "scripts/licences.py",
+    "scripts/make_test_tracks.py",
+    "scripts/profile_track.py",
+    "scripts/rank_candidates.py",
+    "scripts/render_report.py"
+   ],
+   "python_packages": [
+    "librosa",
+    "matplotlib",
+    "numpy"
+   ],
+   "steps": [
+    12,
+    14
+   ],
+   "primary_steps": [
+    12,
+    14
+   ],
+   "hands_to": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "the chosen audio file",
+     "kind": "media"
+    },
+    {
+     "skill": "commercial-music-editing",
+     "artefact": "licensed track and edit permissions",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "The licence gate and cue sheet",
+   "fallback": "Record source, licence, territory, term and proof for every track in a table"
+  },
+  {
+   "number": 22,
+   "name": "audio-beat-analysis",
+   "command": "/audio-beat-analysis",
+   "repository": "https://github.com/cbevss/claude-audio-beat-analysis",
+   "category": "music-and-audio",
+   "purpose": "Turns a track into a frame-accurate beat timeline",
+   "delivers": [
+    "beat-timeline JSON",
+    "editor and Blender markers",
+    "timeline plot"
+   ],
+   "capabilities": [
+    "audio",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Analyses a music track into a frame-accurate timeline: tempo, beats, downbeats, onsets, sections, band levels, plus markers for Resolve EDL, CMX3600, Remotion and Blender. Use to cut or animate to the beat, find BPM or bar 1, or when markers drift, sit late or double-time. Not for driving parameters from audio (audio-reactive-animation), editing the music (commercial-music-editing) or choosing it (music-supervision).",
+   "compatibility": "Scripts need Python 3.13 with numpy, scipy, librosa 1.1 and soundfile; matplotlib for plots. Frame, timecode and marker export use the standard library only. Blender 5.x and FFmpeg are optional.",
+   "scripts": [
+    "scripts/analyse_audio.py",
+    "scripts/blender_markers.py",
+    "scripts/evaluate_timeline.py",
+    "scripts/export_markers.py",
+    "scripts/make_test_audio.py",
+    "scripts/rhythm.py",
+    "scripts/timebase.py",
+    "scripts/visualise_timeline.py"
+   ],
+   "python_packages": [
+    "librosa",
+    "matplotlib",
+    "numpy",
+    "soundfile"
+   ],
+   "steps": [
+    15
+   ],
+   "primary_steps": [
+    15
+   ],
+   "hands_to": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "beat-timeline/1 JSON",
+     "kind": "file"
+    },
+    {
+     "skill": "cinematic-trailer-editing",
+     "artefact": "beat-timeline/1 JSON",
+     "kind": "file"
+    },
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "downbeat labels as Audacity text",
+     "kind": "file"
+    },
+    {
+     "skill": "audio-reactive-animation",
+     "artefact": "the same audio file",
+     "kind": "media"
+    },
+    {
+     "skill": "kinetic-typography",
+     "artefact": "beat times",
+     "kind": "manual"
+    },
+    {
+     "skill": "commercial-music-editing",
+     "artefact": "tempo and downbeats",
+     "kind": "manual"
+    },
+    {
+     "skill": "speed-ramping",
+     "artefact": "beat times",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "music-supervision",
+     "artefact": "the chosen audio file",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Measured beats, downbeats and sections",
+   "fallback": "Count bars from the stated tempo and check by ear"
+  },
+  {
+   "number": 23,
+   "name": "cinematic-sound-design",
+   "command": "/cinematic-sound-design",
+   "repository": "https://github.com/cbevss/claude-cinematic-sound-design",
+   "category": "music-and-audio",
+   "purpose": "Spots, layers and places sound effects against picture",
+   "delivers": [
+    "spotting sheet",
+    "cue sheet",
+    "effects stems",
+    "sync and licence checks"
+   ],
+   "capabilities": [
+    "audio"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Sound design for picture: spot a cut, layer whooshes, impacts, risers, UI sounds and ambience, place them frame-accurately and render an effects stem, check masking, perspective, sync and licences. Use when a video or advert needs sound effects, hits land late, sound thin or muddy, or an SFX stem is due. Not for synthesising effects (procedural-sound-generation), loudness (audio-mastering) or music (music-supervision).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy, SciPy and soundfile; matplotlib and Pillow for preview images; FFmpeg only for delivery verification.",
+   "scripts": [
+    "scripts/demo_sfx.py",
+    "scripts/licence_check.py",
+    "scripts/masking.py",
+    "scripts/mix_layers.py",
+    "scripts/render_previews.py",
+    "scripts/sdlib.py",
+    "scripts/spotting.py",
+    "scripts/sync_offset.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "pillow",
+    "scipy",
+    "soundfile"
+   ],
+   "steps": [
+    12,
+    25
+   ],
+   "primary_steps": [
+    25
+   ],
+   "hands_to": [
+    {
+     "skill": "audio-mastering",
+     "artefact": "effects stem WAV",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "downbeat labels as Audacity text",
+     "kind": "file"
+    },
+    {
+     "skill": "procedural-sound-generation",
+     "artefact": "effect WAV files",
+     "kind": "media"
+    },
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "shot list events",
+     "kind": "manual"
+    },
+    {
+     "skill": "destruction-simulation",
+     "artefact": "impact frames",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-logo-reveals",
+     "artefact": "hit frame",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Frame-accurate effects placement and stem rendering",
+   "fallback": "Place a few effects by hand on the edit timeline"
+  },
+  {
+   "number": 24,
+   "name": "audio-mastering",
+   "command": "/audio-mastering",
+   "repository": "https://github.com/cbevss/claude-audio-mastering",
+   "category": "music-and-audio",
+   "purpose": "Finishes audio to loudness and true-peak targets",
+   "delivers": [
+    "mastered files",
+    "loudness reports",
+    "stem ducking",
+    "delivery QC"
+   ],
+   "capabilities": [
+    "audio",
+    "finish",
+    "qa"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Finishes audio for delivery: LUFS loudness, true peak and LRA measurement, two-pass FFmpeg loudnorm, limiting and compression chains, voice-over-music balance, stems and pass/fail QC. Use for too quiet or too loud exports, clipping after encoding, rejected broadcast or ad specs, or pumping. Not for effects design (cinematic-sound-design), video encoding (ffmpeg-production) or music edits (commercial-music-editing).",
+   "compatibility": "Scripts need Python 3.10+ with numpy, scipy and soundfile, plus FFmpeg for rendering (tested with FFmpeg 9.1 and Python 3.13). matplotlib only for plots; pyloudnorm only for cross-checks.",
+   "scripts": [
+    "scripts/loudness.py",
+    "scripts/make_signals.py",
+    "scripts/master.py",
+    "scripts/normalise.py",
+    "scripts/plot_loudness.py",
+    "scripts/qc.py",
+    "scripts/stems.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "pyloudnorm",
+    "scipy",
+    "soundfile"
+   ],
+   "steps": [
+    33,
+    35
+   ],
+   "primary_steps": [
+    33
+   ],
+   "hands_to": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "mastered WAV",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "commercial-music-editing",
+     "artefact": "edited music WAV",
+     "kind": "media"
+    },
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "effects stem WAV",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Metering, mastering chains and pass/fail loudness checks",
+   "fallback": "Use FFmpeg loudnorm in two passes and check with ebur128"
+  },
+  {
+   "number": 25,
+   "name": "cinematic-colour-grading",
+   "command": "/cinematic-colour-grading",
+   "repository": "https://github.com/cbevss/claude-cinematic-colour-grading",
+   "category": "post-production",
+   "purpose": "Grades with colour management and checks the result",
+   "delivers": [
+    "grade presets",
+    "graded frames",
+    ".cube LUTs",
+    "scopes"
+   ],
+   "capabilities": [
+    "finish"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Colour grading with colour management: balance and match shots, ASC CDL, lift gamma gain, looks, .cube LUTs, scopes, ACES, OpenColorIO, Blender view transforms, FFmpeg lut3d and colour tags. Use for washed-out, flat or shifted colour, clipped highlights, shots that do not match, or a LUT that looks wrong. Not for mattes (video-compositing), palette design (cinematic-art-direction) or encoding (ffmpeg-production).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy; image work needs opencv-python-headless; drift checks need colour-science. FFmpeg for video and EXR; Blender 5.3 and OpenColorIO 2.5+ are optional.",
+   "scripts": [
+    "scripts/apply_grade.py",
+    "scripts/blender_colour.py",
+    "scripts/cdl_xml.py",
+    "scripts/cube_lut.py",
+    "scripts/ffmpeg_colour.py",
+    "scripts/grade_math.py",
+    "scripts/imageio_util.py",
+    "scripts/make_previews.py",
+    "scripts/scopes.py",
+    "scripts/test_scene.py"
+   ],
+   "python_packages": [
+    "colour-science",
+    "numpy",
+    "opencv-python-headless"
+   ],
+   "steps": [
+    27
+   ],
+   "primary_steps": [
+    27
+   ],
+   "hands_to": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "graded PNG frame sequence",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "procedural-vfx",
+     "artefact": "PNG frame sequence",
+     "kind": "media"
+    },
+    {
+     "skill": "cinematic-art-direction",
+     "artefact": "look and contrast intent",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Scene-referred grading, LUT validation and scopes",
+   "fallback": "Keep the render untouched apart from one checked contrast adjustment"
+  },
+  {
+   "number": 26,
+   "name": "video-compositing",
+   "command": "/video-compositing",
+   "repository": "https://github.com/cbevss/claude-video-compositing",
+   "category": "post-production",
+   "purpose": "Composites layers, mattes and render passes correctly",
+   "delivers": [
+    "alpha diagnosis",
+    "layer stacks",
+    "EXR pass recombination",
+    "Cryptomatte mattes"
+   ],
+   "capabilities": [
+    "finish",
+    "vfx"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Composites layers, mattes and render passes correctly: straight/premultiplied alpha, linear light, over and blend modes, EXR passes, Cryptomatte, green screen, light wrap, Blender compositor, FFmpeg overlay. Use for dark or light fringes, halos, edges that look pasted on, passes that do not add up, grey glass, shifted overlay colours. Not for grading (cinematic-colour-grading), making effects (procedural-vfx) or encoding (ffmpeg-production).",
+   "compatibility": "Python 3.10+ with NumPy; OpenCV and the OpenEXR package for image files; FFmpeg for the FFmpeg commands (tested with 9.1 only); Blender 5.x for the Blender scripts (tested with 5.3.1 only).",
+   "scripts": [
+    "scripts/alpha_doctor.py",
+    "scripts/blender_comp_setup.py",
+    "scripts/composite.py",
+    "scripts/compositing.py",
+    "scripts/cryptomatte.py",
+    "scripts/exr_passes.py",
+    "scripts/ffmpeg_composite.py",
+    "scripts/image_io.py"
+   ],
+   "python_packages": [
+    "OpenEXR",
+    "numpy",
+    "opencv-python-headless"
+   ],
+   "steps": [
+    26,
+    27
+   ],
+   "primary_steps": [
+    26
+   ],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-cycles-rendering",
+     "artefact": "multilayer EXR passes",
+     "kind": "media"
+    },
+    {
+     "skill": "particle-simulation",
+     "artefact": "rendered passes",
+     "kind": "manual"
+    },
+    {
+     "skill": "volumetric-effects",
+     "artefact": "volume pass",
+     "kind": "manual"
+    },
+    {
+     "skill": "holographic-effects",
+     "artefact": "additive element",
+     "kind": "manual"
+    },
+    {
+     "skill": "electrical-energy-effects",
+     "artefact": "emissive element",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Linear premultiplied compositing and pass checks",
+   "fallback": "Use FFmpeg overlay with straight alpha and inspect edges on black and white"
+  },
+  {
+   "number": 27,
+   "name": "ffmpeg-production",
+   "command": "/ffmpeg-production",
+   "repository": "https://github.com/cbevss/claude-ffmpeg-production",
+   "category": "post-production",
+   "purpose": "Encodes and verifies delivery files",
+   "delivers": [
+    "preset encodes",
+    "probe reports",
+    "output verification",
+    "thumbnails"
+   ],
+   "capabilities": [
+    "finish",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "FFmpeg and ffprobe delivery: H.264, HEVC, AV1, ProRes and social encodes, inspection, two-pass loudness, scaling, frame rate, colour tags, image sequences, thumbnails, batch and output validation. Use for washed-out or shifted colour, files that will not play, wrong size, fps or duration, truncated or out-of-sync exports. Not for mix decisions (audio-mastering), grading (cinematic-colour-grading) or reframing (multi-aspect-ratio-production).",
+   "compatibility": "Guidance applies to any recent FFmpeg. Scripts need Python 3 (tested 3.13) and ffmpeg plus ffprobe on PATH (tested with FFmpeg 9.1); libx264, libx265 and libsvtav1 are needed for their presets.",
+   "scripts": [
+    "scripts/batch.py",
+    "scripts/encode.py",
+    "scripts/ffutil.py",
+    "scripts/medialib.py",
+    "scripts/probe.py",
+    "scripts/quality_ladder.py",
+    "scripts/thumbs.py",
+    "scripts/verify_output.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    26,
+    28,
+    34,
+    36
+   ],
+   "primary_steps": [
+    34
+   ],
+   "hands_to": [
+    {
+     "skill": "visual-quality-assurance",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "motion-graphics",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "social-media-advertising",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "visual-hook-engineering",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "social-media-retention",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "brand-identity-consistency",
+     "artefact": "encoded video",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "audio-mastering",
+     "artefact": "mastered WAV",
+     "kind": "media"
+    },
+    {
+     "skill": "cinematic-colour-grading",
+     "artefact": "graded PNG frame sequence",
+     "kind": "media"
+    },
+    {
+     "skill": "advanced-glsl-shaders",
+     "artefact": "rendered frames",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-trailer-editing",
+     "artefact": "review render and EDL",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Colour-tagged preset encodes and verification",
+   "fallback": "Encode H.264 yuv420p with faststart and check with ffprobe"
+  },
+  {
+   "number": 28,
+   "name": "social-media-retention",
+   "command": "/social-media-retention",
+   "repository": "https://github.com/cbevss/claude-social-media-retention",
+   "category": "post-production",
+   "purpose": "Edits short-form video to hold attention",
+   "delivers": [
+    "pacing analysis",
+    "caption checks",
+    "retention curve annotation",
+    "checklist score"
+   ],
+   "capabilities": [
+    "edit",
+    "qa"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Edit short-form video for retention: cut cadence, pattern interrupts, pacing analysis, retention-curve drop diagnosis, caption safe zones, payoff placement, loops. Use when viewers swipe away, a retention graph dips, a Reel, Short or TikTok drags, or captions sit under app buttons. Not for the first three seconds (visual-hook-engineering), paid ad specs (social-media-advertising) or vertical reframing (multi-aspect-ratio-production).",
+   "compatibility": "Scripts need Python 3 (tested on 3.13) with numpy and opencv-python-headless; Pillow for overlays, matplotlib for charts, FFmpeg only for the optional scene-detection cross-check.",
+   "scripts": [
+    "scripts/caption_check.py",
+    "scripts/checklist_score.py",
+    "scripts/make_test_clip.py",
+    "scripts/pacing_analyser.py",
+    "scripts/pacing_core.py",
+    "scripts/retention_annotate.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    3,
+    30,
+    31
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "software-demo-production",
+     "artefact": "SRT captions",
+     "kind": "file"
+    },
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Measured cut rate and static stretches",
+   "fallback": "Time the cuts by hand and remove any shot with no new information"
+  },
+  {
+   "number": 29,
+   "name": "visual-quality-assurance",
+   "command": "/visual-quality-assurance",
+   "repository": "https://github.com/cbevss/claude-visual-quality-assurance",
+   "category": "post-production",
+   "purpose": "Runs technical QA on frames and video",
+   "delivers": [
+    "defect scan",
+    "conformity report",
+    "audio and sync checks"
+   ],
+   "capabilities": [
+    "qa"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Technical QA of video and render frames: black, frozen, duplicated and dropped frames, flicker, flashing, banding, fireflies, noise, illegal levels, safe areas, interlacing, delivery-spec conformity, audio presence and sync. Use before sending a master, when a client reports a glitch, or to gate a render pipeline. Not for design critique (premium-design-critique), loudness (audio-mastering) or render settings (blender-cycles-rendering).",
+   "compatibility": "Python 3.10+ with numpy and opencv-python-headless, plus ffmpeg and ffprobe 5.1+ on PATH (tested with 9.1). Pillow is needed only by the examples; CAMBI needs an FFmpeg build with libvmaf.",
+   "scripts": [
+    "scripts/av_check.py",
+    "scripts/conform.py",
+    "scripts/crosscheck.py",
+    "scripts/make_defects.py",
+    "scripts/qa_detectors.py",
+    "scripts/qa_io.py",
+    "scripts/qa_report.py",
+    "scripts/qa_scan.py",
+    "scripts/safe_area.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless"
+   ],
+   "steps": [
+    29,
+    35
+   ],
+   "primary_steps": [
+    29,
+    35
+   ],
+   "hands_to": [
+    {
+     "skill": "render-optimisation",
+     "artefact": "bad frame numbers",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "seamless-transitions",
+     "artefact": "joined video",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Automated detection of black, frozen, dropped and flickering frames",
+   "fallback": "Watch at full size twice and probe the file with ffprobe"
+  },
+  {
+   "number": 30,
+   "name": "premium-design-critique",
+   "command": "/premium-design-critique",
+   "repository": "https://github.com/cbevss/claude-premium-design-critique",
+   "category": "post-production",
+   "purpose": "Critiques frames and motion with measured evidence",
+   "delivers": [
+    "frame measurements",
+    "scored rubric",
+    "revision list",
+    "before and after comparison"
+   ],
+   "capabilities": [
+    "qa",
+    "direction"
+   ],
+   "tools": {},
+   "version": "1.0.0",
+   "description": "Critiques frames, stills, adverts, UI shots and motion like a senior creative: hierarchy, composition, type, contrast, colour, spacing, motion and finish, with measured evidence, a scored rubric and exact revisions. Use for feedback, design review, why something looks cheap or off, or before-and-after checks. Not for technical defects (visual-quality-assurance), brand rules (brand-identity-consistency) or art direction (cinematic-art-direction).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+, numpy and Pillow 10.1+; motion_review.py also needs opencv-python-headless.",
+   "scripts": [
+    "scripts/compare_versions.py",
+    "scripts/critique_core.py",
+    "scripts/critique_report.py",
+    "scripts/demo_scene.py",
+    "scripts/frame_analyse.py",
+    "scripts/motion_review.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    6,
+    29,
+    30,
+    31
+   ],
+   "primary_steps": [
+    30,
+    31
+   ],
+   "hands_to": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "revision list",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Measured contrast, alignment and hierarchy with a rubric",
+   "fallback": "Review stills at phone size against a written checklist"
+  },
+  {
+   "number": 31,
+   "name": "blender-cycles-rendering",
+   "command": "/blender-cycles-rendering",
+   "repository": "https://github.com/cbevss/claude-blender-cycles-rendering",
+   "category": "advanced-blender",
+   "purpose": "Configures and audits Cycles renders",
+   "delivers": [
+    "render presets",
+    "settings audit",
+    "EXR pass setup",
+    "noise benchmarks"
+   ],
+   "capabilities": [
+    "3d",
+    "finish"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Configure and audit Blender Cycles renders: noise threshold, samples, denoising, bounces, clamping, fireflies, view transform, passes and multilayer EXR, render presets, noise benchmarks. Use for noisy, grainy, slow, dark-glass or washed-out Cycles renders, or setting up final output for comp. Not for farm or chunked renders (render-optimisation), lighting design (cinematic-lighting) or bpy basics (blender-python).",
+   "compatibility": "Scripts need Blender 5.x (tested on 5.3.1, CPU). The EXR inspector needs only Python (tested on 3.13); contact sheets need Pillow and charts need matplotlib.",
+   "scripts": [
+    "scripts/apply_preset.py",
+    "scripts/audit_settings.py",
+    "scripts/configure_passes.py",
+    "scripts/contact_sheet.py",
+    "scripts/cycles_bpy.py",
+    "scripts/cycles_core.py",
+    "scripts/exr_info.py",
+    "scripts/exr_pixels.py",
+    "scripts/noise_benchmark.py",
+    "scripts/noise_metrics.py",
+    "scripts/plot_benchmark.py",
+    "scripts/verify_passes.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    28,
+    29,
+    32
+   ],
+   "primary_steps": [
+    32
+   ],
+   "hands_to": [
+    {
+     "skill": "video-compositing",
+     "artefact": "multilayer EXR passes",
+     "kind": "media"
+    },
+    {
+     "skill": "render-optimisation",
+     "artefact": ".blend file and sample timings",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "cinematic-lighting",
+     "artefact": "lit .blend scene",
+     "kind": "manual"
+    },
+    {
+     "skill": "fluid-simulation",
+     "artefact": "baked cache",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Audited sampling, denoising and colour settings",
+   "fallback": "Use adaptive sampling with denoising and render test frames first"
+  },
+  {
+   "number": 32,
+   "name": "blender-geometry-nodes",
+   "command": "/blender-geometry-nodes",
+   "repository": "https://github.com/cbevss/claude-blender-geometry-nodes",
+   "category": "advanced-blender",
+   "purpose": "Writes geometry node trees in Python",
+   "delivers": [
+    "node groups",
+    "instancing and scattering setups",
+    "baked simulations"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Writes Blender geometry node trees in Python: interfaces, fields, instancing, scattering, curve growth, simulation and repeat zones, baking, modifier inputs. Use for procedural motion graphics, or when a node script breaks after a Blender upgrade, sockets are not found, inputs will not set, or a simulation renders wrong. Not for bmesh modelling (blender-procedural-modelling), physics (blender-physics-simulation) or bpy basics (blender-python).",
+   "compatibility": "Scripts need Blender 5.3 (tested on 5.3.1); the modifier-input code path for 4.x is untested. gnmath.py and the tests run on Python 3.10+ without Blender.",
+   "scripts": [
+    "scripts/bake.py",
+    "scripts/gnkit.py",
+    "scripts/gnmath.py",
+    "scripts/make_previews.py",
+    "scripts/probe_nodes.py",
+    "scripts/run_setup.py",
+    "scripts/set_inputs.py",
+    "scripts/setups.py",
+    "scripts/stage.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    16,
+    20
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-python",
+     "artefact": "script conventions",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Verified node and socket names for scripted trees",
+   "fallback": "Duplicate objects with Python loops"
+  },
+  {
+   "number": 33,
+   "name": "blender-procedural-modelling",
+   "command": "/blender-procedural-modelling",
+   "repository": "https://github.com/cbevss/claude-blender-procedural-modelling",
+   "category": "advanced-blender",
+   "purpose": "Models hard-surface products from code",
+   "delivers": [
+    "parametric meshes",
+    "bevel setups",
+    "mesh checks",
+    "turnarounds"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Model hard-surface products in Blender from Python: bmesh, rounded boxes, device shells, bevels for highlights, booleans and cleanup, curves, modifiers, normals, mesh checks. Use for code-built phones, laptops, buttons or dials, faceted or blotchy shading, missing edge highlights, broken booleans. Not for geometry nodes (blender-geometry-nodes) or materials (photorealistic-materials).",
+   "compatibility": "Blender 5.3 (tested on 5.3.1) to build and render; Python 3.10 or newer for the pure geometry and mesh-check scripts, which need no third-party packages.",
+   "scripts": [
+    "scripts/bmesh_utils.py",
+    "scripts/generators.py",
+    "scripts/meshcheck.py",
+    "scripts/procgeo.py",
+    "scripts/studio.py",
+    "scripts/turnaround.py"
+   ],
+   "python_packages": [
+    "numpy"
+   ],
+   "steps": [
+    16
+   ],
+   "primary_steps": [
+    16
+   ],
+   "hands_to": [
+    {
+     "skill": "product-visualisation",
+     "artefact": "glTF/GLB model",
+     "kind": "media"
+    },
+    {
+     "skill": "exploded-view-animation",
+     "artefact": "named parts in a .blend",
+     "kind": "manual"
+    },
+    {
+     "skill": "mechanical-animation",
+     "artefact": "separate parts with correct origins",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Code-built product geometry with mesh checks",
+   "fallback": "Use bevelled primitives or a supplied model"
+  },
+  {
+   "number": 34,
+   "name": "blender-physics-simulation",
+   "command": "/blender-physics-simulation",
+   "repository": "https://github.com/cbevss/claude-blender-physics-simulation",
+   "category": "advanced-blender",
+   "purpose": "Runs rigid body, cloth and soft body physics",
+   "delivers": [
+    "baked scenes",
+    "preflight checks",
+    "cache comparison"
+   ],
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Run Blender rigid body, cloth and soft body physics from Python: drop, stack and domino scenes, drapes, headless baking, repeatable caches. Use for objects that jitter, float, sink, explode, pass through floors, or change between bakes, and for scripted physics shots. Not for liquids or smoke (fluid-simulation), fracturing (destruction-simulation), particles (particle-simulation) or keyframed mechanisms (mechanical-animation).",
+   "compatibility": "Scripts need Blender 5.3 (tested on 5.3.1, run headless) and Python 3.10 or newer for the parts that run without Blender. Pillow is needed only for make_previews.py.",
+   "scripts": [
+    "scripts/bake.py",
+    "scripts/build_scene.py",
+    "scripts/compare_bakes.py",
+    "scripts/make_previews.py",
+    "scripts/physkit.py",
+    "scripts/physmath.py",
+    "scripts/physspec.py",
+    "scripts/preflight.py",
+    "scripts/probe_behaviour.py",
+    "scripts/render.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    20,
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-python",
+     "artefact": "script conventions",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Repeatable bakes and preflight checks",
+   "fallback": "Keyframe the motion by hand"
+  },
+  {
+   "number": 35,
+   "name": "blender-camera-rigging",
+   "command": "/blender-camera-rigging",
+   "repository": "https://github.com/cbevss/claude-blender-camera-rigging",
+   "category": "advanced-blender",
+   "purpose": "Builds camera rigs in Blender",
+   "delivers": [
+    "orbit, dolly, crane and path rigs",
+    "shot checks",
+    "marker cuts"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Builds Blender camera rigs in Python from empties and constraints: orbit, dolly, crane and follow-path rigs, focus targets, lens and sensor setup, noise-modifier shake, camera-to-marker cuts, framing guides and per-frame shot checks. Use when a camera rolls, flips, drifts off subject, will not follow a curve, shake does nothing, or cuts use the wrong camera. Not for choosing moves (cinematic-camera-movement) or depth-of-field design (cinematic-depth-of-field).",
+   "compatibility": "Blender 4.4 or later for the rig scripts (slotted actions); tested on 5.3.1. Python 3.10+ for the calculator and checks outside Blender; Pillow for contact sheets.",
+   "scripts": [
+    "scripts/bind_markers.py",
+    "scripts/contact_sheet.py",
+    "scripts/lens_calc.py",
+    "scripts/rig_build.py",
+    "scripts/rig_check.py",
+    "scripts/riglib.py",
+    "scripts/rigmath.py",
+    "scripts/shake_apply.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    19
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "cinematic-camera-movement",
+     "artefact": "move design",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-depth-of-field",
+     "artefact": "focus targets and aperture",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Rigs with per-frame limits checked",
+   "fallback": "Parent the camera to an empty and keyframe the empty"
+  },
+  {
+   "number": 36,
+   "name": "cinematic-depth-of-field",
+   "command": "/cinematic-depth-of-field",
+   "repository": "https://github.com/cbevss/claude-cinematic-depth-of-field",
+   "category": "advanced-cinematography",
+   "purpose": "Controls focus and bokeh with optical maths",
+   "delivers": [
+    "depth-of-field calculator",
+    "rack focus plans",
+    "defocus from depth"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Control focus and bokeh: depth-of-field and hyperfocal maths, aperture choice, rack focus timing, Blender camera DoF, Three.js DoF, defocus from a depth pass. Use for soft subjects, everything sharp, miniature look, bad bokeh, halos or a focus pull. Not for camera moves (cinematic-camera-movement), rigs (blender-camera-rigging) or motion blur (cinematic-motion-blur).",
+   "compatibility": "Calculator and planner: Python 3.10+. defocus.py: NumPy, SciPy, Pillow; OpenEXR for EXR. Blender scripts: tested on 5.3.1. Three.js example: Node, Chrome, three 0.187.",
+   "scripts": [
+    "scripts/blender_aperture_sheet.py",
+    "scripts/blender_rack_focus.py",
+    "scripts/defocus.py",
+    "scripts/dof_calc.py",
+    "scripts/dof_core.py",
+    "scripts/rack_focus.py",
+    "scripts/sheet.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    19
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "blender-camera-rigging",
+     "artefact": "focus targets and aperture",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Focus distances and limits calculated in advance",
+   "fallback": "Focus on the subject at f/4 to f/8 equivalent and test one frame"
+  },
+  {
+   "number": 37,
+   "name": "mechanical-animation",
+   "command": "/mechanical-animation",
+   "repository": "https://github.com/cbevss/claude-mechanical-animation",
+   "category": "advanced-cinematography",
+   "purpose": "Rigs and animates mechanisms",
+   "delivers": [
+    "gear, linkage and cam solvers",
+    "Blender rigs",
+    "spring motion"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Rig and animate mechanisms: gear and planetary trains, four-bar and slider-crank linkages, cams, springs, buttons, triggers, hinges, pivots, Blender drivers. Use when teeth intersect or turn wrong, a lid rotates about the wrong point, links stretch, a spring squashes, or a press feels weightless. Not for exploded views (exploded-view-animation), physics simulation (blender-physics-simulation) or easing curves alone (advanced-animation-easing).",
+   "compatibility": "Solvers need Python 3.10+ (pivot.py also needs numpy; preview.py needs Pillow). Blender scripts need Blender 5.0+; tested on 5.3.1.",
+   "scripts": [
+    "scripts/actuation.py",
+    "scripts/apply_rig.py",
+    "scripts/blender_parts.py",
+    "scripts/build_mechanism.py",
+    "scripts/cam.py",
+    "scripts/gear_train.py",
+    "scripts/linkage.py",
+    "scripts/pivot.py",
+    "scripts/preview.py",
+    "scripts/spring.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    20
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-procedural-modelling",
+     "artefact": "separate parts with correct origins",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Correct gear ratios, pivots and linkages",
+   "fallback": "Keyframe simple hinges about a checked pivot"
+  },
+  {
+   "number": 38,
+   "name": "exploded-view-animation",
+   "command": "/exploded-view-animation",
+   "repository": "https://github.com/cbevss/claude-exploded-view-animation",
+   "category": "advanced-cinematography",
+   "purpose": "Plans and animates exploded views",
+   "delivers": [
+    "disassembly plan",
+    "collision-checked distances",
+    "keyframed renders"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Exploded view animation in Blender or from part bounds: disassembly order and directions, collision-free travel distances, staggered explode and reassemble keyframes, camera framing that keeps every part readable. Use for teardown or assembly product shots, parts passing through each other, hidden or cropped components. Not for gears or springs (mechanical-animation), camera rigs (blender-camera-rigging) or fracture (destruction-simulation).",
+   "compatibility": "Planning, checking and framing scripts need Python 3.10+ (standard library only). Extraction, keyframing and rendering need Blender 4.2 LTS or later; tested with Blender 5.3.1. The preview assembler needs Pillow.",
+   "scripts": [
+    "scripts/blender_animate.py",
+    "scripts/blender_extract.py",
+    "scripts/check_plan.py",
+    "scripts/explode_core.py",
+    "scripts/explode_framing.py",
+    "scripts/explode_motion.py",
+    "scripts/fit_camera.py",
+    "scripts/plan_explode.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    20
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-procedural-modelling",
+     "artefact": "named parts in a .blend",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Ordered, collision-checked explosion plan",
+   "fallback": "Move parts apart along one axis in assembly order"
+  },
+  {
+   "number": 39,
+   "name": "realistic-reflections",
+   "command": "/realistic-reflections",
+   "repository": "https://github.com/cbevss/claude-realistic-reflections",
+   "category": "advanced-cinematography",
+   "purpose": "Designs reflections on glossy products",
+   "delivers": [
+    "light card plans",
+    "environments",
+    "Blender and Three.js setups"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Designs reflections on glossy products: light cards, strip lights, gradients, flags, HDRI rotation, Fresnel, anisotropy, floor and screen reflections in Blender and Three.js. Use for flat, black, noisy or misplaced highlights, a washed-out screen, or a chrome or glass product that looks fake. Not for material recipes (photorealistic-materials), lighting mood (cinematic-lighting) or sampling (blender-cycles-rendering).",
+   "compatibility": "Python 3.10+ (maths scripts use the standard library; images need NumPy and Pillow). Blender 5.3 for the Blender scripts. Node.js 22+, three 0.188.0, playwright-core and Chrome for the Three.js example.",
+   "scripts": [
+    "scripts/anisotropy.py",
+    "scripts/blender_rig.py",
+    "scripts/blender_sweep.py",
+    "scripts/card_planner.py",
+    "scripts/contact_sheet.py",
+    "scripts/fresnel.py",
+    "scripts/make_env.py",
+    "scripts/measure_stripe.py",
+    "scripts/rig.py",
+    "scripts/rr_bpy.py",
+    "scripts/sweep_report.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    17,
+    18
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "product-visualisation",
+     "artefact": ".blend scene",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Card placement from reflection geometry",
+   "fallback": "Use one large softbox reflection and rotate the environment"
+  },
+  {
+   "number": 40,
+   "name": "cinematic-motion-blur",
+   "command": "/cinematic-motion-blur",
+   "repository": "https://github.com/cbevss/claude-cinematic-motion-blur",
+   "category": "advanced-cinematography",
+   "purpose": "Sets and fixes motion blur",
+   "delivers": [
+    "shutter calculations",
+    "Blender settings",
+    "sub-frame accumulation"
+   ],
+   "capabilities": [
+    "3d",
+    "finish"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Set and fix motion blur: shutter angle, blur length in pixels, Blender motion steps and vector blur, sub-frame accumulation, Remotion, FFmpeg tmix and minterpolate. Use for strobing, judder, stuttery pans, ghosted or kinked blur, wagon-wheel effect, or matching a plate. Not for speed ramps (speed-ramping), camera moves (cinematic-camera-movement) or focus blur (cinematic-depth-of-field).",
+   "compatibility": "Python 3.10+; numpy and Pillow for accumulation; FFmpeg 5.1+ for the command builder (tested 9.1); Blender 5.x for the configurator (tested 5.3.1); Node.js for the optional Remotion example.",
+   "scripts": [
+    "scripts/accumulate.py",
+    "scripts/blender_motion_blur.py",
+    "scripts/ffmpeg_blur.py",
+    "scripts/shutter.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    19,
+    31,
+    32
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "cinematic-camera-movement",
+     "artefact": "screen speed",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Shutter maths and artefact fixes",
+   "fallback": "Render with a 180 degree shutter and no post blur"
+  },
+  {
+   "number": 41,
+   "name": "procedural-texture-generation",
+   "command": "/procedural-texture-generation",
+   "repository": "https://github.com/cbevss/claude-procedural-texture-generation",
+   "category": "advanced-vfx",
+   "purpose": "Generates tileable PBR textures from code",
+   "delivers": [
+    "texture sets",
+    "normal and AO maps",
+    "seam tests"
+   ],
+   "capabilities": [
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Generates tileable PBR texture sets from code: Perlin, simplex, Worley and fBm noise, normal and AO maps from height, 16-bit export, Blender baking, seam tests. Use for seamless textures, visible seams or tiling, inverted or terraced normal maps, or baking a procedural material. Not for material setup (photorealistic-materials), real-time shaders (advanced-glsl-shaders) or animated effects (procedural-vfx).",
+   "compatibility": "Python 3.10+ with NumPy for all texture scripts; Pillow only for preview sheets; Blender 5.3 for baking and renders. Tested with Python 3.13, NumPy 2.5 and Blender 5.3.1 on Windows.",
+   "scripts": [
+    "scripts/blender_bake.py",
+    "scripts/blender_preview.py",
+    "scripts/make_previews.py",
+    "scripts/make_texture_set.py",
+    "scripts/maps.py",
+    "scripts/noise.py",
+    "scripts/png_io.py",
+    "scripts/seam_test.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    17
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "photorealistic-materials",
+     "artefact": "PBR texture maps",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Seamless generated map sets",
+   "fallback": "Use flat material values without maps"
+  },
+  {
+   "number": 42,
+   "name": "advanced-glsl-shaders",
+   "command": "/advanced-glsl-shaders",
+   "repository": "https://github.com/cbevss/claude-advanced-glsl-shaders",
+   "category": "advanced-vfx",
+   "purpose": "Builds raymarched and multi-pass shader work",
+   "delivers": [
+    "SDF scenes",
+    "feedback passes",
+    "headless renders",
+    "Shadertoy ports"
+   ],
+   "capabilities": [
+    "2d",
+    "vfx"
+   ],
+   "tools": {
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Raymarching and signed distance fields, soft shadows, AO, domain repetition and warping, analytic anti-aliasing, multi-pass feedback, GPGPU and Shadertoy to Three.js ports, checked headless. Use for holes or banding in a raymarched scene, shimmering patterns, black feedback buffers, or a Shadertoy failing in WebGL. Not for material wiring (shader-development), texture maps (procedural-texture-generation) or holograms (holographic-effects).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+ with moderngl, numpy and pillow and an OpenGL 3.3 driver; the three.js check needs Node.js, playwright-core, three (tested r188) and Chrome or Edge.",
+   "scripts": [
+    "scripts/check_webgl.mjs",
+    "scripts/compare_images.py",
+    "scripts/glsl_render.py",
+    "scripts/glsl_source.py",
+    "scripts/port_shadertoy.py",
+    "scripts/sdf_audit.py"
+   ],
+   "python_packages": [
+    "moderngl",
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    21,
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "rendered frames",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "shader-development",
+     "artefact": "shader harness conventions",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Raymarching and feedback technique with checks",
+   "fallback": "Use a pre-rendered or 2D substitute"
+  },
+  {
+   "number": 43,
+   "name": "fluid-simulation",
+   "command": "/fluid-simulation",
+   "repository": "https://github.com/cbevss/claude-fluid-simulation",
+   "category": "advanced-vfx",
+   "purpose": "Simulates liquid, smoke and fire",
+   "delivers": [
+    "Mantaflow domains",
+    "baked caches",
+    "2D ink solver"
+   ],
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Simulates liquid, smoke and fire: Blender Mantaflow domains, emitters, viscosity, meshing, noise, headless baking, memory estimates, and a NumPy 2D stable-fluids solver for ink and dye motion graphics. Use for splashes, pours, plumes, flames, fluid reveals, slow or toy-looking liquid, empty or exploding bakes. Not for rigid bodies or cloth (blender-physics-simulation), static fog (volumetric-effects), sparks (particle-simulation).",
+   "compatibility": "Blender 5.3 for the 3D bake scripts (tested on 5.3.1). Python 3.10 or newer with NumPy and Pillow for the 2D solver; the estimator and checkers use the standard library only.",
+   "scripts": [
+    "scripts/bake_blend.py",
+    "scripts/blender_fluid.py",
+    "scripts/calibrate_memory.py",
+    "scripts/check_cache.py",
+    "scripts/fluid_config.py",
+    "scripts/fluid_math.py",
+    "scripts/make_preview.py",
+    "scripts/stable_fluids.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "blender-cycles-rendering",
+     "artefact": "baked cache",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Stable bake settings and memory estimates",
+   "fallback": "Use a 2D dye effect or omit the liquid"
+  },
+  {
+   "number": 44,
+   "name": "destruction-simulation",
+   "command": "/destruction-simulation",
+   "repository": "https://github.com/cbevss/claude-destruction-simulation",
+   "category": "advanced-vfx",
+   "purpose": "Stages breaking shots",
+   "delivers": [
+    "fracture patterns",
+    "constraint rigs",
+    "debris"
+   ],
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "version": "1.0.0",
+   "description": "Stage breaking shots in Blender from Python: Voronoi fracture seeded at the impact, interior faces, breakable constraint thresholds, triggers on a chosen frame, debris, dust, slow motion. Use to shatter a wall, glass or vase, or when pieces explode early, never break, float or look like gravel. Not for general rigid bodies or cloth (blender-physics-simulation), smoke or liquid (fluid-simulation) or clean disassembly (exploded-view-animation).",
+   "compatibility": "Python 3.10+ for planning and analysis scripts (standard library; Pillow for sheets). Blender 5.3 for building, baking and rendering; tested on 5.3.1.",
+   "scripts": [
+    "scripts/bake_driver.py",
+    "scripts/blender_destroy.py",
+    "scripts/budget.py",
+    "scripts/debris.py",
+    "scripts/events.py",
+    "scripts/mesh_fracture.py",
+    "scripts/sheet.py",
+    "scripts/shot.py",
+    "scripts/voronoi.py"
+   ],
+   "python_packages": [
+    "pillow"
+   ],
+   "steps": [
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "impact frames",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Impact-seeded fracture and triggered breaks",
+   "fallback": "Cut away at the impact and use sound to carry it"
+  },
+  {
+   "number": 45,
+   "name": "holographic-effects",
+   "command": "/holographic-effects",
+   "repository": "https://github.com/cbevss/claude-holographic-effects",
+   "category": "advanced-vfx",
+   "purpose": "Builds holograms and HUD projections",
+   "delivers": [
+    "hologram materials",
+    "HUD panels",
+    "flash screening"
+   ],
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Builds holograms and HUD projections in Three.js or Blender: Fresnel rim, scanlines, additive blending and depth, seeded flicker and glitch, chroma split, wireframe, point cloud, projector beam, spec panels. Use for holograms that look like a blue filter, shimmer, vanish in EEVEE, wash out or ignore foreground objects. Not for arcs or energy beams (electrical-energy-effects), shader basics (shader-development) or UI animation (ui-motion-design).",
+   "compatibility": "Scripts need Python 3.10+. Web rendering needs Node.js, three 0.188.0, playwright-core and Chrome or Edge. Blender script tested on 5.3.1. flash_check.py needs numpy and Pillow, plus FFmpeg for video input.",
+   "scripts": [
+    "scripts/blender_hologram.py",
+    "scripts/flash_check.py",
+    "scripts/flicker.py",
+    "scripts/holo_math.py",
+    "scripts/hologram-material.mjs",
+    "scripts/hud-panel.mjs",
+    "scripts/make_preview.py",
+    "scripts/plan_hologram.py",
+    "scripts/render_web.mjs"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "video-compositing",
+     "artefact": "additive element",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Hologram shading rules and seeded flicker",
+   "fallback": "Use additive outlines with scanlines in 2D"
+  },
+  {
+   "number": 46,
+   "name": "electrical-energy-effects",
+   "command": "/electrical-energy-effects",
+   "repository": "https://github.com/cbevss/claude-electrical-energy-effects",
+   "category": "advanced-vfx",
+   "purpose": "Creates lightning, arcs and energy beams",
+   "delivers": [
+    "branching geometry",
+    "restrike timing",
+    "flash screening"
+   ],
+   "capabilities": [
+    "vfx"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Creates lightning, electric arcs, plasma and energy beams: seeded branching geometry, restrike and flicker timing, HDR glow, light cast on the scene, sparks, in Python, Three.js, GLSL or Blender. Use for a bolt that looks like a zigzag or neon tube, flat flicker, glow with no light on the set, or flash-safety screening. Not for holograms (holographic-effects), spark systems (particle-simulation) or general effects (procedural-vfx).",
+   "compatibility": "Scripts need Python 3.10+ with numpy and Pillow (lightning.py and restrike.py need only the standard library). Optional: Blender 5.x, Node.js 22+ with Chrome for the Three.js example, FFmpeg for video checks.",
+   "scripts": [
+    "scripts/assemble.py",
+    "scripts/blender_bolt.py",
+    "scripts/flash_check.py",
+    "scripts/lightning.py",
+    "scripts/render_bolt.py",
+    "scripts/restrike.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    21
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "video-compositing",
+     "artefact": "emissive element",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Seeded bolts with safe flicker timing",
+   "fallback": "Use a short glow flash below three flashes per second"
+  },
+  {
+   "number": 47,
+   "name": "cinematic-logo-reveals",
+   "command": "/cinematic-logo-reveals",
+   "repository": "https://github.com/cbevss/claude-cinematic-logo-reveals",
+   "category": "advanced-vfx",
+   "purpose": "Builds logo reveals and stings from SVG",
+   "delivers": [
+    "stroke draw-on",
+    "light sweep",
+    "hit-timed schedule"
+   ],
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Builds logo reveals and stings from SVG: stroke draw-on, light sweep, assemble, 3D turn, glitch resolve, timed to an audio hit with a held end card (Remotion, Blender, GSAP). Use for logo animation, intro or outro stings, SVG path drawing, strokes drawing all at once, broken SVG import in Blender, or off-brand colour. Not for animated type (kinetic-typography), 3D lettering (3d-typography) or writing brand rules (brand-identity-consistency).",
+   "compatibility": "Python 3.10+ (standard library) for the SVG and timing scripts. Blender 5.3 for the light sweep; Node.js with Remotion 4 or GSAP 3 for the templates; FFmpeg for muxing.",
+   "scripts": [
+    "scripts/blender_logo_reveal.py",
+    "scripts/reveal_timing.py",
+    "scripts/strokegen.py",
+    "scripts/svgpath.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "hit frame",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "SVG analysis and hit-aligned reveal timing",
+   "fallback": "Fade and scale the logo up and hold for two seconds"
+  },
+  {
+   "number": 48,
+   "name": "3d-typography",
+   "command": "/3d-typography",
+   "repository": "https://github.com/cbevss/claude-3d-typography",
+   "category": "advanced-vfx",
+   "purpose": "Builds and animates 3D text",
+   "delivers": [
+    "extruded titles",
+    "per-letter rigs",
+    "legibility checks"
+   ],
+   "capabilities": [
+    "3d",
+    "copy"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Builds and animates 3D text in Blender and Three.js: extrusion and bevel, font kerning, per-letter rigs, TextGeometry, SDF text, legibility and font licences. Use for extruded titles, broken or pinched bevels, uneven spacing, unreadable depth, or letters that shade badly when bent. Not for flat animated type (kinetic-typography), logo reveals (cinematic-logo-reveals) or general modelling (blender-procedural-modelling).",
+   "compatibility": "Blender 5.3 for the build scripts (tested 5.3.1); Python 3.10+ with fontTools for kerning layout, skia-pathops to clean fonts, Pillow for previews; Node 22+, three 0.188 and Chrome for the web example.",
+   "scripts": [
+    "scripts/animate_letters.py",
+    "scripts/bpytype.py",
+    "scripts/build_title.py",
+    "scripts/font_to_typeface.py",
+    "scripts/fontmetrics.py",
+    "scripts/frames_to_preview.py",
+    "scripts/legibility_check.py",
+    "scripts/prepare_font.py",
+    "scripts/typecore.py"
+   ],
+   "python_packages": [
+    "fonttools",
+    "pillow",
+    "skia-pathops"
+   ],
+   "steps": [
+    12,
+    16,
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-lighting",
+     "artefact": "title .blend",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Kerned extrusion and legibility checks",
+   "fallback": "Use flat type composited over the render"
+  },
+  {
+   "number": 49,
+   "name": "match-cut-transitions",
+   "command": "/match-cut-transitions",
+   "repository": "https://github.com/cbevss/claude-match-cut-transitions",
+   "category": "advanced-editing",
+   "purpose": "Plans, aligns and verifies match cuts",
+   "delivers": [
+    "alignment transform",
+    "cut frame choice",
+    "onion skins",
+    "rendered cut"
+   ],
+   "capabilities": [
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Plan, align and verify match cuts: graphic, movement, action, position and colour matches. Solves scale, rotation and position between two shots, scores frame pairs, checks motion with optical flow, picks the cut frames, draws onion skins. Use when a match cut jumps, the subject shifts or changes size across a cut, or two shots must line up. Not for wipes or whips (seamless-transitions) or retiming (speed-ramping).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy and OpenCV; rendering video needs FFmpeg with libx264. Tested with Python 3.13, NumPy 2.5.5, OpenCV 5.1.0 and FFmpeg 9.1.",
+   "scripts": [
+    "scripts/align.py",
+    "scripts/find_cut.py",
+    "scripts/make_test_shots.py",
+    "scripts/matchlib.py",
+    "scripts/motion.py",
+    "scripts/onion.py",
+    "scripts/plan_sheet.py",
+    "scripts/render_cut.py",
+    "scripts/score.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless"
+   ],
+   "steps": [
+    9,
+    24,
+    31
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-trailer-editing",
+     "artefact": "cut frames",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Solved alignment and frame choice",
+   "fallback": "Align by eye with a 50 per cent overlay"
+  },
+  {
+   "number": 50,
+   "name": "speed-ramping",
+   "command": "/speed-ramping",
+   "repository": "https://github.com/cbevss/claude-speed-ramping",
+   "category": "advanced-editing",
+   "purpose": "Retimes footage and animation with speed curves",
+   "delivers": [
+    "source-frame maps",
+    "FFmpeg graphs",
+    "beat-locked ramps"
+   ],
+   "capabilities": [
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Speed ramps and time remapping: solve speed curves into exact source-frame maps, ramp with FFmpeg setpts and minterpolate, Remotion playbackRate or Blender, land hits on beats, keep audio in sync. Use for slow motion, speed ramps, time remap, stutter, warped interpolated frames or drifting sound after retiming. Not for motion blur (cinematic-motion-blur), easing properties (advanced-animation-easing) or beat detection (audio-beat-analysis).",
+   "compatibility": "Python 3.10+ with NumPy; FFmpeg 7+ for rendering; soundfile for audio, Pillow and OpenCV optional. Remotion 4.0.551+ and Blender 5.3 for those routes.",
+   "scripts": [
+    "scripts/beat_ramp.py",
+    "scripts/blender_ramp.py",
+    "scripts/compare_interpolation.py",
+    "scripts/ffmpeg_ramp.py",
+    "scripts/plot_ramp.py",
+    "scripts/ramp.py",
+    "scripts/ramp_audio.py",
+    "scripts/remotion_ramp.mjs",
+    "scripts/render_ramp.py",
+    "scripts/testclip.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless",
+    "pillow"
+   ],
+   "steps": [
+    24,
+    31
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "beat times",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Drift-free ramps that land on beats",
+   "fallback": "Keep constant speed and cut on the action"
+  },
+  {
+   "number": 51,
+   "name": "audio-reactive-animation",
+   "command": "/audio-reactive-animation",
+   "repository": "https://github.com/cbevss/claude-audio-reactive-animation",
+   "category": "advanced-editing",
+   "purpose": "Drives animation from audio",
+   "delivers": [
+    "band envelopes",
+    "onset triggers",
+    "Blender and Remotion data",
+    "sync check"
+   ],
+   "capabilities": [
+    "2d",
+    "3d",
+    "audio"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Animate from audio: band envelopes with attack and release, onset-triggered hits, mapping curves, frame-exact data for Remotion, Blender or any renderer, live Web Audio AnalyserNode, sync checks. Use when visuals should react to music, pulse on kicks, show a spectrum, or look jittery or late. Not for beat or section timestamps (audio-beat-analysis), making sound (procedural-sound-generation) or motion design in general (motion-graphics).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy. FFmpeg for non-WAV input and sync checks. Optional: Blender 4.4+ (tested 5.3.1), Node.js with Remotion 4, a Web Audio browser.",
+   "scripts": [
+    "scripts/analyser_node.py",
+    "scripts/blender_import.py",
+    "scripts/extract_envelopes.py",
+    "scripts/make_test_track.py",
+    "scripts/reactive.py",
+    "scripts/smooth.py",
+    "scripts/verify_sync.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "soundfile"
+   ],
+   "steps": [
+    20,
+    23
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "the same audio file",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Frame-exact envelope data",
+   "fallback": "Keyframe accents on the beat markers"
+  },
+  {
+   "number": 52,
+   "name": "procedural-sound-generation",
+   "command": "/procedural-sound-generation",
+   "repository": "https://github.com/cbevss/claude-procedural-sound-generation",
+   "category": "advanced-editing",
+   "purpose": "Synthesises sound effects from code",
+   "delivers": [
+    "seeded whooshes, impacts and risers",
+    "UI sound set",
+    "checks"
+   ],
+   "capabilities": [
+    "audio"
+   ],
+   "tools": {
+    "node": "optional",
+    "browser": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Synthesise sound effects from code: whooshes, impacts, risers, downlifters, sub drops, chimes and UI sounds, with envelopes, filter sweeps, FM and layering, seeded NumPy renders and matching Web Audio. Use when a video, app or game needs original effects, or synthesis clicks, aliases or sounds thin or flat. Not for placing sounds against picture (cinematic-sound-design), loudness (audio-mastering) or music (music-supervision).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy and SciPy (matplotlib for spectrograms, soundfile for OGG). The Web Audio module needs a browser; its headless check needs Node.js 18+, playwright-core and Chrome or Edge.",
+   "scripts": [
+    "scripts/check_audio.py",
+    "scripts/make_previews.py",
+    "scripts/sfx.py",
+    "scripts/spectrogram.py",
+    "scripts/synth.py",
+    "scripts/uispec.py",
+    "scripts/webaudio/ui-sounds.mjs"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "soundfile"
+   ],
+   "steps": [
+    14,
+    25
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-sound-design",
+     "artefact": "effect WAV files",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Original effects with no licence dependency",
+   "fallback": "Use effects from a library whose licence you have recorded"
+  },
+  {
+   "number": 53,
+   "name": "commercial-music-editing",
+   "command": "/commercial-music-editing",
+   "repository": "https://github.com/cbevss/claude-commercial-music-editing",
+   "category": "advanced-editing",
+   "purpose": "Cuts music to advert lengths",
+   "delivers": [
+    "bar-accurate cutdowns",
+    "crossfades",
+    "button endings",
+    "ducking"
+   ],
+   "capabilities": [
+    "audio",
+    "edit"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Cuts music for adverts: 15, 30, 60 s cutdowns on bars and phrases, exact duration, click-free crossfades, button endings, final hit on the logo, stems, FFmpeg ducking under voice-over. Use for a track too long or short, an edit that bumps, clicks or drifts, a fade-out that needs an ending, or music burying speech. Not for choosing music (music-supervision), beat data (audio-beat-analysis) or loudness (audio-mastering).",
+   "compatibility": "Scripts need Python 3.10+ with NumPy and soundfile; analyse also needs librosa, ducking needs FFmpeg and pyloudnorm, waveform figures need matplotlib.",
+   "scripts": [
+    "scripts/cutdown.py",
+    "scripts/duck.py",
+    "scripts/editlib.py",
+    "scripts/splice.py",
+    "scripts/waveform.py"
+   ],
+   "python_packages": [
+    "librosa",
+    "matplotlib",
+    "numpy",
+    "pyloudnorm",
+    "soundfile"
+   ],
+   "steps": [
+    14,
+    15,
+    33
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "audio-mastering",
+     "artefact": "edited music WAV",
+     "kind": "media"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "tempo and downbeats",
+     "kind": "manual"
+    },
+    {
+     "skill": "music-supervision",
+     "artefact": "licensed track and edit permissions",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Exact-length edits that end on a final hit",
+   "fallback": "Cut on downbeats by hand and fade out over the last bar"
+  },
+  {
+   "number": 54,
+   "name": "cinematic-trailer-editing",
+   "command": "/cinematic-trailer-editing",
+   "repository": "https://github.com/cbevss/claude-cinematic-trailer-editing",
+   "category": "advanced-editing",
+   "purpose": "Cuts trailers and teasers",
+   "delivers": [
+    "trailer beat sheets",
+    "cut lists",
+    "CMX3600 EDL",
+    "review renders"
+   ],
+   "capabilities": [
+    "edit",
+    "planning"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Cuts trailers and teasers: beat sheets, cold open, rise and release, stop-downs, micro-montage, title cards, button, cut lists to CMX3600 EDL and FFmpeg assembly. Use for a trailer or trailer-style advert that is flat, a feature list or peaks early, or to turn a cut list into a render. Not for product commercial structure (premium-product-commercials), music cutdowns (commercial-music-editing) or short-form retention (social-media-retention).",
+   "compatibility": "Scripts need Python 3.13; FFmpeg and ffprobe for rendering (tested with 9.1 only); NumPy for test media; Pillow for title cards and contact sheets; matplotlib for plots.",
+   "scripts": [
+    "scripts/beatsheet.py",
+    "scripts/contact_sheet.py",
+    "scripts/cutlist.py",
+    "scripts/draft_cutlist.py",
+    "scripts/make_concat.py",
+    "scripts/make_edl.py",
+    "scripts/make_test_media.py",
+    "scripts/render_assembly.py",
+    "scripts/tension.py",
+    "scripts/timecode.py"
+   ],
+   "python_packages": [
+    "matplotlib",
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    5,
+    9,
+    24
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "review render and EDL",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "audio-beat-analysis",
+     "artefact": "beat-timeline/1 JSON",
+     "kind": "file"
+    },
+    {
+     "skill": "match-cut-transitions",
+     "artefact": "cut frames",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Trailer structure and EDL export",
+   "fallback": "Use cold open, build, silence, climax, title and cut in the editor"
+  },
+  {
+   "number": 55,
+   "name": "brand-identity-consistency",
+   "command": "/brand-identity-consistency",
+   "repository": "https://github.com/cbevss/claude-brand-identity-consistency",
+   "category": "marketing-and-branding",
+   "purpose": "Enforces a brand across video work",
+   "delivers": [
+    "brand tokens",
+    "palette and logo checks",
+    "campaign report"
+   ],
+   "capabilities": [
+    "copy",
+    "qa"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Enforces a brand across video: design tokens for colour, type, logo and motion; CIEDE2000 palette checks on frames; logo clear space and minimum size; CSS, Remotion and Blender export; campaign reports. Use for off-brand or shifted colours, wrong logo size or placement, inconsistent cuts and aspect ratios. Not for inventing a look (cinematic-art-direction), critique (premium-design-critique) or logo animation (cinematic-logo-reveals).",
+   "compatibility": "Scripts need Python 3.10 or newer with numpy and Pillow. Video input needs FFmpeg and ffprobe. Blender 4.2 or newer and Node with Remotion 4 are needed only for those exports.",
+   "scripts": [
+    "scripts/blender_brand.py",
+    "scripts/campaign_report.py",
+    "scripts/colour.py",
+    "scripts/export_tokens.py",
+    "scripts/frames.py",
+    "scripts/logo_check.py",
+    "scripts/motion_tone_check.py",
+    "scripts/palette_check.py",
+    "scripts/tokens.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "pillow"
+   ],
+   "steps": [
+    7,
+    8,
+    12,
+    23,
+    27,
+    35
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "motion-graphics",
+     "artefact": "colour, type and motion tokens",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [
+    {
+     "skill": "cinematic-art-direction",
+     "artefact": "colour design tokens (DTCG)",
+     "kind": "file"
+    },
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    }
+   ],
+   "lost_without": "Measured colour and logo compliance",
+   "fallback": "Sample key colours in an image editor and compare with the guide"
+  },
+  {
+   "number": 56,
+   "name": "visual-storytelling",
+   "command": "/visual-storytelling",
+   "repository": "https://github.com/cbevss/claude-visual-storytelling",
+   "category": "marketing-and-branding",
+   "purpose": "Builds picture-led stories that work muted",
+   "delivers": [
+    "story beat files",
+    "arc plot",
+    "silent-read test"
+   ],
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Build and fix picture-led stories for adverts and shorts: setup, turn and payoff in seconds, show-not-tell, visual metaphor, motif and callback, product as character, screen direction, silent-read testing. Use when a spot feels like a feature list, needs voice-over to make sense, has no turn or stakes, or the point is missed. Not for shot lists (cinematic-storyboarding), trailers (cinematic-trailer-editing) or ad copy (commercial-copywriting).",
+   "compatibility": "The bundled scripts need Python 3.10 or newer and use only the standard library. FFmpeg is optional, for stripping audio from a test cut. Tests need pytest and jsonschema.",
+   "scripts": [
+    "scripts/plot_arc.py",
+    "scripts/silent_read.py",
+    "scripts/story_check.py",
+    "scripts/story_core.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    5,
+    6,
+    9,
+    30
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "story beats",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Story structure checks and a silent-read protocol",
+   "fallback": "Show the muted cut to one person and ask what happened"
+  },
+  {
+   "number": 57,
+   "name": "commercial-copywriting",
+   "command": "/commercial-copywriting",
+   "repository": "https://github.com/cbevss/claude-commercial-copywriting",
+   "category": "marketing-and-branding",
+   "purpose": "Writes and times advert copy",
+   "delivers": [
+    "timed voice-over",
+    "supers checks",
+    "claims register",
+    "variants"
+   ],
+   "capabilities": [
+    "copy"
+   ],
+   "tools": {},
+   "version": "1.0.0",
+   "description": "Writes advert copy for video: voice-over timed to seconds, on-screen supers held long enough to read, taglines, value propositions, CTAs, claim substantiation and test variants. Use when a script overruns, legal text flashes by, a claim needs proof or copy needs variants. Not for animating type (kinetic-typography), platform ad specs (social-media-advertising) or story structure (visual-storytelling).",
+   "compatibility": "Guidance needs nothing. Scripts need Python 3.10+; Pillow 10.1+ for the timing sheet and font measurement; cmudict optional; the scratch voice-over script needs Windows PowerShell 5.1.",
+   "scripts": [
+    "scripts/claims_check.py",
+    "scripts/copy_matrix.py",
+    "scripts/copylib.py",
+    "scripts/scratch_vo.ps1",
+    "scripts/super_check.py",
+    "scripts/timing_sheet.py",
+    "scripts/vo_timing.py"
+   ],
+   "python_packages": [
+    "cmudict",
+    "pillow"
+   ],
+   "steps": [
+    4,
+    8
+   ],
+   "primary_steps": [
+    4,
+    8
+   ],
+   "hands_to": [
+    {
+     "skill": "kinetic-typography",
+     "artefact": "approved lines and timings",
+     "kind": "manual"
+    },
+    {
+     "skill": "cinematic-storyboarding",
+     "artefact": "supers and voice-over",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Timing and reading-speed checks and claim tracking",
+   "fallback": "Read voice-over aloud with a stopwatch at about 2.5 words per second"
+  },
+  {
+   "number": 58,
+   "name": "social-media-advertising",
+   "command": "/social-media-advertising",
+   "repository": "https://github.com/cbevss/claude-social-media-advertising",
+   "category": "marketing-and-branding",
+   "purpose": "Prepares paid social video ads",
+   "delivers": [
+    "placement specs",
+    "safe-zone overlays",
+    "conformity and pre-flight",
+    "test matrix"
+   ],
+   "capabilities": [
+    "finish",
+    "qa",
+    "planning"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "version": "1.0.0",
+   "description": "Paid social video ads: placement specs and safe zones for Meta, TikTok, YouTube, LinkedIn, Snapchat, Pinterest, X; ffprobe conformity checks, sound-off design, creative test matrices, naming, pre-flight. Use when delivering or testing video ads, or for rejected uploads, covered captions or CTAs, or messy variants. Not for organic retention (social-media-retention), reframing (multi-aspect-ratio-production) or encoding depth (ffmpeg-production).",
+   "compatibility": "Scripts need Python 3.10+. Conformity checks and frame grabs need FFmpeg and ffprobe (tested with 9.1). Drawing overlays and the examples need Pillow 10.1+. YAML briefs need PyYAML.",
+   "scripts": [
+    "scripts/abtest.py",
+    "scripts/conform.py",
+    "scripts/preflight.py",
+    "scripts/safezone.py",
+    "scripts/specdb.py",
+    "scripts/variants.py"
+   ],
+   "python_packages": [
+    "pillow",
+    "pyyaml"
+   ],
+   "steps": [
+    3,
+    8,
+    34,
+    35,
+    36
+   ],
+   "primary_steps": [],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "ffmpeg-production",
+     "artefact": "encoded video",
+     "kind": "media"
+    },
+    {
+     "skill": "multi-aspect-ratio-production",
+     "artefact": "per-ratio files",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Dated placement specifications and pre-flight",
+   "fallback": "Read each platform's current ad specification before export"
+  },
+  {
+   "number": 59,
+   "name": "multi-aspect-ratio-production",
+   "command": "/multi-aspect-ratio-production",
+   "repository": "https://github.com/cbevss/claude-multi-aspect-ratio-production",
+   "category": "marketing-and-branding",
+   "purpose": "Delivers several aspect ratios from one production",
+   "delivers": [
+    "safe areas",
+    "tracked reframing",
+    "per-ratio renders and exports"
+   ],
+   "capabilities": [
+    "edit",
+    "finish"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Deliver 16:9, 9:16, 1:1 and 4:5 from one production: safe areas, protected framing, subject-tracked reframing, crop, pad and scale maths, Blender per-ratio cameras, responsive Remotion layouts, batch export. Use when a vertical or square cut loses product, faces or text, a reframe jitters, or output is stretched or soft. Not for platform ad specs (social-media-advertising), codecs (ffmpeg-production) or brand rules (brand-identity-consistency).",
+   "compatibility": "Python 3.10+; FFmpeg and ffprobe for video; NumPy, SciPy and opencv-python-headless for tracking; Pillow for PNG guides. Blender 5.x for per-ratio renders and Node.js with Remotion 4 for layouts, each only if used.",
+   "scripts": [
+    "scripts/blender_ratio_render.py",
+    "scripts/camera_fit.py",
+    "scripts/export_ratios.py",
+    "scripts/media.py",
+    "scripts/reframe.py",
+    "scripts/safe_areas.py",
+    "scripts/track_crop.py"
+   ],
+   "python_packages": [
+    "numpy",
+    "opencv-python-headless",
+    "pillow",
+    "scipy"
+   ],
+   "steps": [
+    10,
+    26,
+    32,
+    34
+   ],
+   "primary_steps": [],
+   "hands_to": [
+    {
+     "skill": "social-media-advertising",
+     "artefact": "per-ratio files",
+     "kind": "manual"
+    }
+   ],
+   "takes_from": [],
+   "lost_without": "Subject-aware reframing and ratio verification",
+   "fallback": "Keep action inside the central 4:5 area and crop by hand"
+  },
+  {
+   "number": 60,
+   "name": "render-optimisation",
+   "command": "/render-optimisation",
+   "repository": "https://github.com/cbevss/claude-render-optimisation",
+   "category": "marketing-and-branding",
+   "purpose": "Cuts and predicts render time",
+   "delivers": [
+    "render estimate",
+    "budget",
+    "chunk plan",
+    "bad-frame finder"
+   ],
+   "capabilities": [
+    "finish",
+    "tools"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "version": "1.0.0",
+   "description": "Cuts and predicts render time: samples frames to estimate the whole job, budgets shots, plans chunks, resumes Blender renders, finds missing or corrupt frames, measures Remotion concurrency and FFmpeg presets. Use when a render is too slow, will miss a deadline, crashed partway or left bad frames. Not for Cycles quality settings (blender-cycles-rendering), encoding presets (ffmpeg-production) or defect inspection (visual-quality-assurance).",
+   "compatibility": "Python 3.10+ for the scripts; Blender 5.x to render (tested on 5.3.1); FFmpeg on PATH for encode benchmarks; Node.js and Remotion 4 only for the Remotion example.",
+   "scripts": [
+    "scripts/budget.py",
+    "scripts/encode_benchmark.py",
+    "scripts/estimate_render.py",
+    "scripts/find_bad_frames.py",
+    "scripts/framecheck.py",
+    "scripts/plan_chunks.py",
+    "scripts/render_sequence.py",
+    "scripts/renderlib.py",
+    "scripts/run_chunks.py"
+   ],
+   "python_packages": [],
+   "steps": [
+    10,
+    13,
+    28,
+    29,
+    32
+   ],
+   "primary_steps": [
+    28
+   ],
+   "hands_to": [],
+   "takes_from": [
+    {
+     "skill": "blender-cycles-rendering",
+     "artefact": ".blend file and sample timings",
+     "kind": "manual"
+    },
+    {
+     "skill": "visual-quality-assurance",
+     "artefact": "bad frame numbers",
+     "kind": "manual"
+    }
+   ],
+   "lost_without": "Measured time estimates and resumable rendering",
+   "fallback": "Time three sample frames and multiply before committing"
+  }
+ ]
+}

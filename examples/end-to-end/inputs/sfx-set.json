@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sounds": [
+    {"id": "whoosh", "recipe": "whoosh", "seed": 3},
+    {"id": "impact", "recipe": "impact", "seed": 5},
+    {"id": "chime", "recipe": "chime", "seed": 2}
+  ]
+}

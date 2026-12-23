@@ -1,0 +1,158 @@
+{
+ "schema": "director-recipes/1",
+ "recipes": [
+  {
+   "id": "app-advert-2d",
+   "name": "2D app advert",
+   "use_when": "15 to 30 seconds, rebuilt interface and type, no 3D",
+   "skills": [
+    "creative-video-director",
+    "cinematic-storyboarding",
+    "motion-graphics",
+    "ui-motion-design",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "visual-quality-assurance",
+    "commercial-copywriting",
+    "music-supervision",
+    "audio-mastering"
+   ]
+  },
+  {
+   "id": "product-commercial-3d",
+   "name": "3D product commercial",
+   "use_when": "a physical product rendered in Blender",
+   "skills": [
+    "cinematic-storyboarding",
+    "product-visualisation",
+    "photorealistic-materials",
+    "cinematic-lighting",
+    "blender-cycles-rendering",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "cinematic-art-direction",
+    "realistic-reflections",
+    "blender-procedural-modelling",
+    "cinematic-camera-movement",
+    "visual-quality-assurance"
+   ]
+  },
+  {
+   "id": "software-demo",
+   "name": "Software demonstration film",
+   "use_when": "a walkthrough of a working build",
+   "skills": [
+    "software-demo-production",
+    "commercial-copywriting",
+    "audio-mastering"
+   ],
+   "add_if_needed": [
+    "ffmpeg-production",
+    "ui-motion-design",
+    "visual-quality-assurance"
+   ]
+  },
+  {
+   "id": "logo-sting",
+   "name": "Logo sting",
+   "use_when": "2 to 6 seconds, one hit, one mark",
+   "skills": [
+    "cinematic-logo-reveals",
+    "procedural-sound-generation",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "audio-mastering",
+    "brand-identity-consistency"
+   ]
+  },
+  {
+   "id": "social-cutdowns",
+   "name": "Social cut-downs",
+   "use_when": "shorter and reframed versions of an existing edit",
+   "skills": [
+    "multi-aspect-ratio-production",
+    "social-media-advertising",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "commercial-music-editing",
+    "social-media-retention",
+    "visual-hook-engineering"
+   ]
+  },
+  {
+   "id": "trailer",
+   "name": "Trailer or teaser",
+   "use_when": "footage or renders already exist and need a shape",
+   "skills": [
+    "cinematic-trailer-editing",
+    "audio-beat-analysis",
+    "cinematic-sound-design",
+    "audio-mastering"
+   ],
+   "add_if_needed": [
+    "commercial-music-editing",
+    "speed-ramping",
+    "ffmpeg-production"
+   ]
+  },
+  {
+   "id": "audio-polish",
+   "name": "Audio-only polish",
+   "use_when": "picture is locked; the sound is not",
+   "skills": [
+    "audio-mastering"
+   ],
+   "add_if_needed": [
+    "cinematic-sound-design",
+    "commercial-music-editing",
+    "ffmpeg-production"
+   ]
+  },
+  {
+   "id": "release-qa",
+   "name": "Pre-release check",
+   "use_when": "files exist and must not be rejected",
+   "skills": [
+    "visual-quality-assurance",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "audio-mastering",
+    "social-media-advertising",
+    "brand-identity-consistency"
+   ]
+  },
+  {
+   "id": "hook-test",
+   "name": "Opening-seconds test",
+   "use_when": "one body, several openings",
+   "skills": [
+    "visual-hook-engineering",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "social-media-advertising",
+    "commercial-copywriting"
+   ]
+  },
+  {
+   "id": "beat-cut-montage",
+   "name": "Beat-cut feature montage",
+   "use_when": "short montage driven by a track",
+   "skills": [
+    "audio-beat-analysis",
+    "cinematic-storyboarding",
+    "motion-graphics",
+    "ffmpeg-production"
+   ],
+   "add_if_needed": [
+    "seamless-transitions",
+    "audio-reactive-animation"
+   ]
+  }
+ ]
+}

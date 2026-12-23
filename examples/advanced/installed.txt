@@ -1,0 +1,14 @@
+# A partial installation: what this fictional workstation happens to have.
+creative-video-director
+cinematic-storyboarding
+commercial-copywriting
+motion-graphics
+kinetic-typography
+product-visualisation
+cinematic-lighting
+blender-cycles-rendering
+music-supervision
+audio-beat-analysis
+audio-mastering
+ffmpeg-production
+visual-quality-assurance

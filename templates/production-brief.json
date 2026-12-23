@@ -1,0 +1,17 @@
+{
+  "schema": "production-brief/1",
+  "project": {"name": "Name of the production", "brand": "Brand", "product": "Product"},
+  "kind": "app-advert",
+  "duration_seconds": 15,
+  "deliverables": [{"name": "master", "aspect": "16:9", "duration_seconds": 15, "platform": "web"}],
+  "product": {"type": "software", "has_3d_model": false},
+  "picture": {"modes": ["2d"]},
+  "audio": {"music": "license", "sfx": "place", "voiceover": false},
+  "copy": {"write": true},
+  "distribution": {"paid_social": false, "organic_social": false},
+  "brand_rules": false,
+  "features": [],
+  "steps_done": [],
+  "include": [],
+  "exclude": []
+}

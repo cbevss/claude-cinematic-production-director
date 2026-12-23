@@ -1,0 +1,202 @@
+{
+ "schema": "director-gates/1",
+ "gates": [
+  {
+   "phase": "strategy",
+   "checks": [
+    {
+     "check": "Brief has one objective, one audience, one approver",
+     "evidence_skill": "creative-video-director",
+     "step": 1
+    },
+    {
+     "check": "Every claimed product feature is verified or marked unverified",
+     "evidence_skill": null,
+     "step": 2
+    },
+    {
+     "check": "Lead selling point has evidence",
+     "evidence_skill": "commercial-copywriting",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "phase": "concept",
+   "checks": [
+    {
+     "check": "A person approved one concept",
+     "evidence_skill": "creative-video-director",
+     "step": 6
+    },
+    {
+     "check": "Shot frame durations sum to the runtime",
+     "evidence_skill": "cinematic-storyboarding",
+     "step": 10
+    },
+    {
+     "check": "Every line of copy fits its time window",
+     "evidence_skill": "commercial-copywriting",
+     "step": 8
+    },
+    {
+     "check": "Look rules are written and checkable",
+     "evidence_skill": "cinematic-art-direction",
+     "step": 7
+    }
+   ]
+  },
+  {
+   "phase": "preproduction",
+   "checks": [
+    {
+     "check": "Every asset has a licence entry",
+     "evidence_skill": "music-supervision",
+     "step": 12
+    },
+    {
+     "check": "doctor reports no missing required tool",
+     "evidence_skill": null,
+     "step": 13,
+     "evidence_command": "collection.py doctor --plan plan/plan.json"
+    },
+    {
+     "check": "One test render succeeds at delivery size",
+     "evidence_skill": null,
+     "step": 13
+    }
+   ]
+  },
+  {
+   "phase": "music",
+   "checks": [
+    {
+     "check": "Track licence covers this use, territory and term",
+     "evidence_skill": "music-supervision",
+     "step": 14
+    },
+    {
+     "check": "Track length equals the runtime",
+     "evidence_skill": "commercial-music-editing",
+     "step": 14
+    },
+    {
+     "check": "Downbeats checked by ear at three places",
+     "evidence_skill": "audio-beat-analysis",
+     "step": 15
+    }
+   ]
+  },
+  {
+   "phase": "assets",
+   "checks": [
+    {
+     "check": "Model scale and mesh checks pass",
+     "evidence_skill": "blender-procedural-modelling",
+     "step": 16
+    },
+    {
+     "check": "Materials match references under neutral light",
+     "evidence_skill": "photorealistic-materials",
+     "step": 17
+    },
+    {
+     "check": "Lighting ratio metered, no unintended clipping",
+     "evidence_skill": "cinematic-lighting",
+     "step": 18
+    }
+   ]
+  },
+  {
+   "phase": "animation",
+   "checks": [
+    {
+     "check": "Arrivals and contacts land on planned frames",
+     "evidence_skill": null,
+     "step": 20
+    },
+    {
+     "check": "Text meets reading time and safe areas",
+     "evidence_skill": "motion-graphics",
+     "step": 23
+    },
+    {
+     "check": "Camera speed within limits",
+     "evidence_skill": "cinematic-camera-movement",
+     "step": 19
+    },
+    {
+     "check": "Demonstrated actions match the real product",
+     "evidence_skill": "software-demo-production",
+     "step": 22
+    }
+   ]
+  },
+  {
+   "phase": "finishing",
+   "checks": [
+    {
+     "check": "Effects sync within one frame",
+     "evidence_skill": "cinematic-sound-design",
+     "step": 25
+    },
+    {
+     "check": "Composite edges clean on black and white",
+     "evidence_skill": "video-compositing",
+     "step": 26
+    },
+    {
+     "check": "Shots match on scopes",
+     "evidence_skill": "cinematic-colour-grading",
+     "step": 27
+    }
+   ]
+  },
+  {
+   "phase": "review",
+   "checks": [
+    {
+     "check": "No unexplained black, frozen, missing or flickering frames",
+     "evidence_skill": "visual-quality-assurance",
+     "step": 29
+    },
+    {
+     "check": "Opening reads with sound off",
+     "evidence_skill": "visual-hook-engineering",
+     "step": 30
+    },
+    {
+     "check": "Every critique item fixed or accepted in writing",
+     "evidence_skill": "premium-design-critique",
+     "step": 31
+    }
+   ]
+  },
+  {
+   "phase": "delivery",
+   "checks": [
+    {
+     "check": "Loudness and true peak within target after encoding",
+     "evidence_skill": "audio-mastering",
+     "step": 33
+    },
+    {
+     "check": "Each file passes its delivery specification",
+     "evidence_skill": "ffmpeg-production",
+     "step": 34
+    },
+    {
+     "check": "A person watched every file from start to end with sound",
+     "evidence_skill": null,
+     "step": 35
+    },
+    {
+     "check": "Delivery manifest verifies",
+     "evidence_skill": null,
+     "step": 36,
+     "evidence_command": "delivery_manifest.py verify"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "production-brief/1",
+  "project": {"name": "Osier desk lamp, 30 seconds", "brand": "Osier", "product": "Osier lamp"},
+  "kind": "product-commercial",
+  "duration_seconds": 30,
+  "deliverables": [{"name": "hero", "aspect": "16:9", "duration_seconds": 30, "platform": "web"}],
+  "product": {"type": "physical", "has_3d_model": false},
+  "picture": {"modes": ["3d"]},
+  "audio": {"music": "license", "sfx": "place", "voiceover": true},
+  "features": ["glossy-product", "depth-of-field", "camera-moves"]
+}

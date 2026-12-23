@@ -1,0 +1,1329 @@
+{
+ "schema": "director-curation/1",
+ "categories": [
+  {
+   "id": "creative-direction",
+   "letter": "A",
+   "name": "Creative Direction"
+  },
+  {
+   "id": "motion-design",
+   "letter": "B",
+   "name": "Motion Design"
+  },
+  {
+   "id": "3d-production",
+   "letter": "C",
+   "name": "3D Production"
+  },
+  {
+   "id": "transitions-and-demos",
+   "letter": "D",
+   "name": "Transitions and Software Demonstrations"
+  },
+  {
+   "id": "music-and-audio",
+   "letter": "E",
+   "name": "Music and Audio"
+  },
+  {
+   "id": "post-production",
+   "letter": "F",
+   "name": "Post-Production"
+  },
+  {
+   "id": "advanced-blender",
+   "letter": "G",
+   "name": "Advanced Blender Development"
+  },
+  {
+   "id": "advanced-cinematography",
+   "letter": "H",
+   "name": "Advanced Cinematography"
+  },
+  {
+   "id": "advanced-vfx",
+   "letter": "I",
+   "name": "Advanced Visual Effects"
+  },
+  {
+   "id": "advanced-editing",
+   "letter": "J",
+   "name": "Advanced Editing"
+  },
+  {
+   "id": "marketing-and-branding",
+   "letter": "K",
+   "name": "Marketing and Branding"
+  }
+ ],
+ "skills": [
+  {
+   "number": 1,
+   "name": "cinematic-art-direction",
+   "category": "creative-direction",
+   "purpose": "Turns a brief into a look bible and a validated art-direction spec",
+   "delivers": [
+    "art-direction spec with palette and lens language",
+    "look bible pages and PDF",
+    "reference analysis"
+   ],
+   "tools": {
+    "blender": "optional"
+   },
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "lost": "A checked look specification with measured contrast and palette coverage",
+   "fallback": "Write one page of palette, light and lens rules by hand and check every shot against it"
+  },
+  {
+   "number": 2,
+   "name": "creative-video-director",
+   "category": "creative-direction",
+   "purpose": "Directs one video from brief to treatment with scored concepts and a frame-exact runtime budget",
+   "delivers": [
+    "validated brief",
+    "scored concepts",
+    "treatment",
+    "runtime budget"
+   ],
+   "tools": {},
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "lost": "Brief validation, weighted concept scoring and frame-exact beat budgets",
+   "fallback": "Fill in the production brief template and compare at least three concepts in a table"
+  },
+  {
+   "number": 3,
+   "name": "premium-product-commercials",
+   "category": "creative-direction",
+   "purpose": "Plans product and software commercials with proven beat structures and hero-shot grammar",
+   "delivers": [
+    "beat sheets for 6 to 60 seconds",
+    "feature-to-shot map",
+    "timing animatic",
+    "premium-cue score"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "lost": "Tested commercial structures and frame-accurate beat sheets",
+   "fallback": "Use hook, problem, reveal, proof, payoff, call to action and time each in frames by hand"
+  },
+  {
+   "number": 4,
+   "name": "cinematic-storyboarding",
+   "category": "creative-direction",
+   "purpose": "Builds shot lists and storyboards with validation, sheet rendering and timecode arithmetic",
+   "delivers": [
+    "shot list JSON and CSV",
+    "storyboard sheets",
+    "beat-snapped cuts",
+    "continuity and feasibility checks"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "planning",
+    "edit"
+   ],
+   "lost": "Validated shot lists, rendered storyboard sheets and cut snapping",
+   "fallback": "Keep a spreadsheet with one row per shot, duration in frames, and sum it before building"
+  },
+  {
+   "number": 5,
+   "name": "visual-hook-engineering",
+   "category": "creative-direction",
+   "purpose": "Designs and measures the first seconds of a video",
+   "delivers": [
+    "hook variants",
+    "opening analysis",
+    "scorecard",
+    "test plan and readout"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "direction",
+    "qa"
+   ],
+   "lost": "Measured salience and motion in the opening, and a test plan",
+   "fallback": "Watch the first two seconds muted on a phone and name what a viewer would see"
+  },
+  {
+   "number": 6,
+   "name": "motion-graphics",
+   "category": "motion-design",
+   "purpose": "Builds 2D motion graphics in code with Remotion or GSAP",
+   "delivers": [
+    "lower thirds, callouts and counters",
+    "stagger schedules",
+    "safe-area layouts",
+    "render checks"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "edit"
+   ],
+   "lost": "Frame-exact 2D graphics templates and render checks",
+   "fallback": "Draw stills with Pillow or HTML and animate with plain keyframes"
+  },
+  {
+   "number": 7,
+   "name": "kinetic-typography",
+   "category": "motion-design",
+   "purpose": "Animates type that stays readable, with reading-time budgets",
+   "delivers": [
+    "word and grapheme splitting",
+    "reading-time checks",
+    "caption frame plans",
+    "animation templates"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "required"
+   },
+   "capabilities": [
+    "2d",
+    "copy"
+   ],
+   "lost": "Safe text splitting and reading-time budgets",
+   "fallback": "Hold each line for at least the word count divided by three, in seconds, plus the entrance"
+  },
+  {
+   "number": 8,
+   "name": "cinematic-camera-movement",
+   "category": "motion-design",
+   "purpose": "Designs camera moves as measurable tracks for Three.js and Blender",
+   "delivers": [
+    "camera-track files",
+    "screen-speed and roll checks",
+    "handheld shake",
+    "move calculators"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "lost": "Camera tracks with speed and judder limits checked",
+   "fallback": "Keyframe a single eased move per shot and review it at full frame rate"
+  },
+  {
+   "number": 9,
+   "name": "advanced-animation-easing",
+   "category": "motion-design",
+   "purpose": "Solves easing and springs as maths and converts them between tools",
+   "delivers": [
+    "cubic-bezier and spring solvers",
+    "CSS, GSAP, Motion, Remotion and F-curve conversion",
+    "curve plots"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "lost": "Exact curve conversion and spring settle times",
+   "fallback": "Use an ease-out for entrances and ease-in for exits and reuse the same values"
+  },
+  {
+   "number": 10,
+   "name": "product-visualisation",
+   "category": "motion-design",
+   "purpose": "Turns a 3D model into product shots in Blender or Three.js",
+   "delivers": [
+    "glTF checks and fixes",
+    "hero stills",
+    "turntables",
+    "device screen mapping"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Model inspection, framing maths and product render setup",
+   "fallback": "Import the model in Blender, normalise scale and origin, and render one hero angle"
+  },
+  {
+   "number": 11,
+   "name": "blender-python",
+   "category": "3d-production",
+   "purpose": "Writes and fixes headless Blender automation",
+   "delivers": [
+    "bpy scripts",
+    "batch renders with logs and exit codes",
+    "API probes",
+    "4.x to 5.x porting"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d",
+    "tools"
+   ],
+   "lost": "Reliable headless scripting patterns and API probing",
+   "fallback": "Run scripts with -b and --python-exit-code 1 and check names against the API docs"
+  },
+  {
+   "number": 12,
+   "name": "photorealistic-materials",
+   "category": "3d-production",
+   "purpose": "Authors physically based materials for Blender, glTF and Three.js",
+   "delivers": [
+    "material library",
+    "texture set checks",
+    "glTF patches",
+    "material ball renders"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Plausible PBR ranges and export mappings",
+   "fallback": "Use Principled BSDF with metallic 0 or 1 only and roughness between 0.1 and 0.8"
+  },
+  {
+   "number": 13,
+   "name": "cinematic-lighting",
+   "category": "3d-production",
+   "purpose": "Lights 3D scenes with measured ratios and product rigs",
+   "delivers": [
+    "light rigs",
+    "metering in stops",
+    "HDRI environments",
+    "light linking"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Rig placement and metering",
+   "fallback": "Key at 45 degrees, fill about 2 stops under, rim from behind"
+  },
+  {
+   "number": 14,
+   "name": "procedural-vfx",
+   "category": "3d-production",
+   "purpose": "Builds procedural effects in NumPy and Three.js",
+   "delivers": [
+    "dissolves, shockwaves, trails and glows",
+    "effect recipes",
+    "alpha-safe passes"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "vfx"
+   ],
+   "lost": "Layered effect recipes rendered without stock footage",
+   "fallback": "Use an opacity or mask wipe and a single glow layer"
+  },
+  {
+   "number": 15,
+   "name": "particle-simulation",
+   "category": "3d-production",
+   "purpose": "Designs deterministic particle systems",
+   "delivers": [
+    "particle presets",
+    "simulated caches",
+    "rendered sequences",
+    "Three.js and Blender code"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "vfx"
+   ],
+   "lost": "Seeded, art-directed particle motion",
+   "fallback": "Use a few hand-placed sprites, or drop the effect"
+  },
+  {
+   "number": 16,
+   "name": "volumetric-effects",
+   "category": "3d-production",
+   "purpose": "Adds fog, haze and light shafts in Blender or Three.js",
+   "delivers": [
+    "volume setups",
+    "height fog",
+    "OpenVDB files",
+    "noise and time benchmarks"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "lost": "Volume settings with known noise and render cost",
+   "fallback": "Use a soft gradient plate or a mist pass in the composite"
+  },
+  {
+   "number": 17,
+   "name": "shader-development",
+   "category": "3d-production",
+   "purpose": "Writes and debugs shaders for Three.js and Blender nodes",
+   "delivers": [
+    "shader materials",
+    "node trees from Python",
+    "headless compile and render checks"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "lost": "Headless compile checks and colour-space rules",
+   "fallback": "Use built-in materials and textures"
+  },
+  {
+   "number": 18,
+   "name": "seamless-transitions",
+   "category": "transitions-and-demos",
+   "purpose": "Designs and builds shot transitions in Remotion, GLSL and FFmpeg",
+   "delivers": [
+    "transition choice",
+    "xfade commands with offsets",
+    "GL transition renders",
+    "transition QC"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "edit"
+   ],
+   "lost": "Correct xfade offsets and motion-matched transitions",
+   "fallback": "Use straight cuts on beats"
+  },
+  {
+   "number": 19,
+   "name": "ui-motion-design",
+   "category": "transitions-and-demos",
+   "purpose": "Animates product interfaces for video",
+   "delivers": [
+    "cursor paths",
+    "typing schedules",
+    "zoom keyframes",
+    "Remotion components"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "node": "required",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d"
+   ],
+   "lost": "Believable cursor and zoom motion",
+   "fallback": "Show static screens with one highlight per step"
+  },
+  {
+   "number": 20,
+   "name": "software-demo-production",
+   "category": "transitions-and-demos",
+   "purpose": "Produces software demo videos from script to rendered capture",
+   "delivers": [
+    "demo script checks",
+    "scripted browser capture",
+    "auto-zoom render",
+    "captions"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "node": "required",
+    "browser": "required"
+   },
+   "capabilities": [
+    "2d",
+    "edit"
+   ],
+   "lost": "Scripted capture with a click log and automatic zooms",
+   "fallback": "Record the screen by hand with the operating system recorder and trim it"
+  },
+  {
+   "number": 21,
+   "name": "music-supervision",
+   "category": "music-and-audio",
+   "purpose": "Chooses and clears music",
+   "delivers": [
+    "ranked candidates",
+    "licence ledger",
+    "cue sheet",
+    "credits"
+   ],
+   "tools": {},
+   "capabilities": [
+    "audio",
+    "planning"
+   ],
+   "lost": "The licence gate and cue sheet",
+   "fallback": "Record source, licence, territory, term and proof for every track in a table"
+  },
+  {
+   "number": 22,
+   "name": "audio-beat-analysis",
+   "category": "music-and-audio",
+   "purpose": "Turns a track into a frame-accurate beat timeline",
+   "delivers": [
+    "beat-timeline JSON",
+    "editor and Blender markers",
+    "timeline plot"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "capabilities": [
+    "audio",
+    "edit"
+   ],
+   "lost": "Measured beats, downbeats and sections",
+   "fallback": "Count bars from the stated tempo and check by ear"
+  },
+  {
+   "number": 23,
+   "name": "cinematic-sound-design",
+   "category": "music-and-audio",
+   "purpose": "Spots, layers and places sound effects against picture",
+   "delivers": [
+    "spotting sheet",
+    "cue sheet",
+    "effects stems",
+    "sync and licence checks"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "audio"
+   ],
+   "lost": "Frame-accurate effects placement and stem rendering",
+   "fallback": "Place a few effects by hand on the edit timeline"
+  },
+  {
+   "number": 24,
+   "name": "audio-mastering",
+   "category": "music-and-audio",
+   "purpose": "Finishes audio to loudness and true-peak targets",
+   "delivers": [
+    "mastered files",
+    "loudness reports",
+    "stem ducking",
+    "delivery QC"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "audio",
+    "finish",
+    "qa"
+   ],
+   "lost": "Metering, mastering chains and pass/fail loudness checks",
+   "fallback": "Use FFmpeg loudnorm in two passes and check with ebur128"
+  },
+  {
+   "number": 25,
+   "name": "cinematic-colour-grading",
+   "category": "post-production",
+   "purpose": "Grades with colour management and checks the result",
+   "delivers": [
+    "grade presets",
+    "graded frames",
+    ".cube LUTs",
+    "scopes"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "capabilities": [
+    "finish"
+   ],
+   "lost": "Scene-referred grading, LUT validation and scopes",
+   "fallback": "Keep the render untouched apart from one checked contrast adjustment"
+  },
+  {
+   "number": 26,
+   "name": "video-compositing",
+   "category": "post-production",
+   "purpose": "Composites layers, mattes and render passes correctly",
+   "delivers": [
+    "alpha diagnosis",
+    "layer stacks",
+    "EXR pass recombination",
+    "Cryptomatte mattes"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional"
+   },
+   "capabilities": [
+    "finish",
+    "vfx"
+   ],
+   "lost": "Linear premultiplied compositing and pass checks",
+   "fallback": "Use FFmpeg overlay with straight alpha and inspect edges on black and white"
+  },
+  {
+   "number": 27,
+   "name": "ffmpeg-production",
+   "category": "post-production",
+   "purpose": "Encodes and verifies delivery files",
+   "delivers": [
+    "preset encodes",
+    "probe reports",
+    "output verification",
+    "thumbnails"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "finish",
+    "edit"
+   ],
+   "lost": "Colour-tagged preset encodes and verification",
+   "fallback": "Encode H.264 yuv420p with faststart and check with ffprobe"
+  },
+  {
+   "number": 28,
+   "name": "social-media-retention",
+   "category": "post-production",
+   "purpose": "Edits short-form video to hold attention",
+   "delivers": [
+    "pacing analysis",
+    "caption checks",
+    "retention curve annotation",
+    "checklist score"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "edit",
+    "qa"
+   ],
+   "lost": "Measured cut rate and static stretches",
+   "fallback": "Time the cuts by hand and remove any shot with no new information"
+  },
+  {
+   "number": 29,
+   "name": "visual-quality-assurance",
+   "category": "post-production",
+   "purpose": "Runs technical QA on frames and video",
+   "delivers": [
+    "defect scan",
+    "conformity report",
+    "audio and sync checks"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "qa"
+   ],
+   "lost": "Automated detection of black, frozen, dropped and flickering frames",
+   "fallback": "Watch at full size twice and probe the file with ffprobe"
+  },
+  {
+   "number": 30,
+   "name": "premium-design-critique",
+   "category": "post-production",
+   "purpose": "Critiques frames and motion with measured evidence",
+   "delivers": [
+    "frame measurements",
+    "scored rubric",
+    "revision list",
+    "before and after comparison"
+   ],
+   "tools": {},
+   "capabilities": [
+    "qa",
+    "direction"
+   ],
+   "lost": "Measured contrast, alignment and hierarchy with a rubric",
+   "fallback": "Review stills at phone size against a written checklist"
+  },
+  {
+   "number": 31,
+   "name": "blender-cycles-rendering",
+   "category": "advanced-blender",
+   "purpose": "Configures and audits Cycles renders",
+   "delivers": [
+    "render presets",
+    "settings audit",
+    "EXR pass setup",
+    "noise benchmarks"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d",
+    "finish"
+   ],
+   "lost": "Audited sampling, denoising and colour settings",
+   "fallback": "Use adaptive sampling with denoising and render test frames first"
+  },
+  {
+   "number": 32,
+   "name": "blender-geometry-nodes",
+   "category": "advanced-blender",
+   "purpose": "Writes geometry node trees in Python",
+   "delivers": [
+    "node groups",
+    "instancing and scattering setups",
+    "baked simulations"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Verified node and socket names for scripted trees",
+   "fallback": "Duplicate objects with Python loops"
+  },
+  {
+   "number": 33,
+   "name": "blender-procedural-modelling",
+   "category": "advanced-blender",
+   "purpose": "Models hard-surface products from code",
+   "delivers": [
+    "parametric meshes",
+    "bevel setups",
+    "mesh checks",
+    "turnarounds"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Code-built product geometry with mesh checks",
+   "fallback": "Use bevelled primitives or a supplied model"
+  },
+  {
+   "number": 34,
+   "name": "blender-physics-simulation",
+   "category": "advanced-blender",
+   "purpose": "Runs rigid body, cloth and soft body physics",
+   "delivers": [
+    "baked scenes",
+    "preflight checks",
+    "cache comparison"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "lost": "Repeatable bakes and preflight checks",
+   "fallback": "Keyframe the motion by hand"
+  },
+  {
+   "number": 35,
+   "name": "blender-camera-rigging",
+   "category": "advanced-blender",
+   "purpose": "Builds camera rigs in Blender",
+   "delivers": [
+    "orbit, dolly, crane and path rigs",
+    "shot checks",
+    "marker cuts"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Rigs with per-frame limits checked",
+   "fallback": "Parent the camera to an empty and keyframe the empty"
+  },
+  {
+   "number": 36,
+   "name": "cinematic-depth-of-field",
+   "category": "advanced-cinematography",
+   "purpose": "Controls focus and bokeh with optical maths",
+   "delivers": [
+    "depth-of-field calculator",
+    "rack focus plans",
+    "defocus from depth"
+   ],
+   "tools": {
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Focus distances and limits calculated in advance",
+   "fallback": "Focus on the subject at f/4 to f/8 equivalent and test one frame"
+  },
+  {
+   "number": 37,
+   "name": "mechanical-animation",
+   "category": "advanced-cinematography",
+   "purpose": "Rigs and animates mechanisms",
+   "delivers": [
+    "gear, linkage and cam solvers",
+    "Blender rigs",
+    "spring motion"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Correct gear ratios, pivots and linkages",
+   "fallback": "Keyframe simple hinges about a checked pivot"
+  },
+  {
+   "number": 38,
+   "name": "exploded-view-animation",
+   "category": "advanced-cinematography",
+   "purpose": "Plans and animates exploded views",
+   "delivers": [
+    "disassembly plan",
+    "collision-checked distances",
+    "keyframed renders"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Ordered, collision-checked explosion plan",
+   "fallback": "Move parts apart along one axis in assembly order"
+  },
+  {
+   "number": 39,
+   "name": "realistic-reflections",
+   "category": "advanced-cinematography",
+   "purpose": "Designs reflections on glossy products",
+   "delivers": [
+    "light card plans",
+    "environments",
+    "Blender and Three.js setups"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Card placement from reflection geometry",
+   "fallback": "Use one large softbox reflection and rotate the environment"
+  },
+  {
+   "number": 40,
+   "name": "cinematic-motion-blur",
+   "category": "advanced-cinematography",
+   "purpose": "Sets and fixes motion blur",
+   "delivers": [
+    "shutter calculations",
+    "Blender settings",
+    "sub-frame accumulation"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional"
+   },
+   "capabilities": [
+    "3d",
+    "finish"
+   ],
+   "lost": "Shutter maths and artefact fixes",
+   "fallback": "Render with a 180 degree shutter and no post blur"
+  },
+  {
+   "number": 41,
+   "name": "procedural-texture-generation",
+   "category": "advanced-vfx",
+   "purpose": "Generates tileable PBR textures from code",
+   "delivers": [
+    "texture sets",
+    "normal and AO maps",
+    "seam tests"
+   ],
+   "tools": {
+    "blender": "optional"
+   },
+   "capabilities": [
+    "3d"
+   ],
+   "lost": "Seamless generated map sets",
+   "fallback": "Use flat material values without maps"
+  },
+  {
+   "number": 42,
+   "name": "advanced-glsl-shaders",
+   "category": "advanced-vfx",
+   "purpose": "Builds raymarched and multi-pass shader work",
+   "delivers": [
+    "SDF scenes",
+    "feedback passes",
+    "headless renders",
+    "Shadertoy ports"
+   ],
+   "tools": {
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "vfx"
+   ],
+   "lost": "Raymarching and feedback technique with checks",
+   "fallback": "Use a pre-rendered or 2D substitute"
+  },
+  {
+   "number": 43,
+   "name": "fluid-simulation",
+   "category": "advanced-vfx",
+   "purpose": "Simulates liquid, smoke and fire",
+   "delivers": [
+    "Mantaflow domains",
+    "baked caches",
+    "2D ink solver"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "lost": "Stable bake settings and memory estimates",
+   "fallback": "Use a 2D dye effect or omit the liquid"
+  },
+  {
+   "number": 44,
+   "name": "destruction-simulation",
+   "category": "advanced-vfx",
+   "purpose": "Stages breaking shots",
+   "delivers": [
+    "fracture patterns",
+    "constraint rigs",
+    "debris"
+   ],
+   "tools": {
+    "blender": "required"
+   },
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "lost": "Impact-seeded fracture and triggered breaks",
+   "fallback": "Cut away at the impact and use sound to carry it"
+  },
+  {
+   "number": 45,
+   "name": "holographic-effects",
+   "category": "advanced-vfx",
+   "purpose": "Builds holograms and HUD projections",
+   "delivers": [
+    "hologram materials",
+    "HUD panels",
+    "flash screening"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d",
+    "vfx"
+   ],
+   "lost": "Hologram shading rules and seeded flicker",
+   "fallback": "Use additive outlines with scanlines in 2D"
+  },
+  {
+   "number": 46,
+   "name": "electrical-energy-effects",
+   "category": "advanced-vfx",
+   "purpose": "Creates lightning, arcs and energy beams",
+   "delivers": [
+    "branching geometry",
+    "restrike timing",
+    "flash screening"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "vfx"
+   ],
+   "lost": "Seeded bolts with safe flicker timing",
+   "fallback": "Use a short glow flash below three flashes per second"
+  },
+  {
+   "number": 47,
+   "name": "cinematic-logo-reveals",
+   "category": "advanced-vfx",
+   "purpose": "Builds logo reveals and stings from SVG",
+   "delivers": [
+    "stroke draw-on",
+    "light sweep",
+    "hit-timed schedule"
+   ],
+   "tools": {
+    "blender": "optional",
+    "ffmpeg": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "3d"
+   ],
+   "lost": "SVG analysis and hit-aligned reveal timing",
+   "fallback": "Fade and scale the logo up and hold for two seconds"
+  },
+  {
+   "number": 48,
+   "name": "3d-typography",
+   "category": "advanced-vfx",
+   "purpose": "Builds and animates 3D text",
+   "delivers": [
+    "extruded titles",
+    "per-letter rigs",
+    "legibility checks"
+   ],
+   "tools": {
+    "blender": "required",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "3d",
+    "copy"
+   ],
+   "lost": "Kerned extrusion and legibility checks",
+   "fallback": "Use flat type composited over the render"
+  },
+  {
+   "number": 49,
+   "name": "match-cut-transitions",
+   "category": "advanced-editing",
+   "purpose": "Plans, aligns and verifies match cuts",
+   "delivers": [
+    "alignment transform",
+    "cut frame choice",
+    "onion skins",
+    "rendered cut"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "edit"
+   ],
+   "lost": "Solved alignment and frame choice",
+   "fallback": "Align by eye with a 50 per cent overlay"
+  },
+  {
+   "number": 50,
+   "name": "speed-ramping",
+   "category": "advanced-editing",
+   "purpose": "Retimes footage and animation with speed curves",
+   "delivers": [
+    "source-frame maps",
+    "FFmpeg graphs",
+    "beat-locked ramps"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "capabilities": [
+    "edit"
+   ],
+   "lost": "Drift-free ramps that land on beats",
+   "fallback": "Keep constant speed and cut on the action"
+  },
+  {
+   "number": 51,
+   "name": "audio-reactive-animation",
+   "category": "advanced-editing",
+   "purpose": "Drives animation from audio",
+   "delivers": [
+    "band envelopes",
+    "onset triggers",
+    "Blender and Remotion data",
+    "sync check"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "2d",
+    "3d",
+    "audio"
+   ],
+   "lost": "Frame-exact envelope data",
+   "fallback": "Keyframe accents on the beat markers"
+  },
+  {
+   "number": 52,
+   "name": "procedural-sound-generation",
+   "category": "advanced-editing",
+   "purpose": "Synthesises sound effects from code",
+   "delivers": [
+    "seeded whooshes, impacts and risers",
+    "UI sound set",
+    "checks"
+   ],
+   "tools": {
+    "node": "optional",
+    "browser": "optional"
+   },
+   "capabilities": [
+    "audio"
+   ],
+   "lost": "Original effects with no licence dependency",
+   "fallback": "Use effects from a library whose licence you have recorded"
+  },
+  {
+   "number": 53,
+   "name": "commercial-music-editing",
+   "category": "advanced-editing",
+   "purpose": "Cuts music to advert lengths",
+   "delivers": [
+    "bar-accurate cutdowns",
+    "crossfades",
+    "button endings",
+    "ducking"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "audio",
+    "edit"
+   ],
+   "lost": "Exact-length edits that end on a final hit",
+   "fallback": "Cut on downbeats by hand and fade out over the last bar"
+  },
+  {
+   "number": 54,
+   "name": "cinematic-trailer-editing",
+   "category": "advanced-editing",
+   "purpose": "Cuts trailers and teasers",
+   "delivers": [
+    "trailer beat sheets",
+    "cut lists",
+    "CMX3600 EDL",
+    "review renders"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "edit",
+    "planning"
+   ],
+   "lost": "Trailer structure and EDL export",
+   "fallback": "Use cold open, build, silence, climax, title and cut in the editor"
+  },
+  {
+   "number": 55,
+   "name": "brand-identity-consistency",
+   "category": "marketing-and-branding",
+   "purpose": "Enforces a brand across video work",
+   "delivers": [
+    "brand tokens",
+    "palette and logo checks",
+    "campaign report"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "capabilities": [
+    "copy",
+    "qa"
+   ],
+   "lost": "Measured colour and logo compliance",
+   "fallback": "Sample key colours in an image editor and compare with the guide"
+  },
+  {
+   "number": 56,
+   "name": "visual-storytelling",
+   "category": "marketing-and-branding",
+   "purpose": "Builds picture-led stories that work muted",
+   "delivers": [
+    "story beat files",
+    "arc plot",
+    "silent-read test"
+   ],
+   "tools": {
+    "ffmpeg": "optional"
+   },
+   "capabilities": [
+    "direction",
+    "planning"
+   ],
+   "lost": "Story structure checks and a silent-read protocol",
+   "fallback": "Show the muted cut to one person and ask what happened"
+  },
+  {
+   "number": 57,
+   "name": "commercial-copywriting",
+   "category": "marketing-and-branding",
+   "purpose": "Writes and times advert copy",
+   "delivers": [
+    "timed voice-over",
+    "supers checks",
+    "claims register",
+    "variants"
+   ],
+   "tools": {},
+   "capabilities": [
+    "copy"
+   ],
+   "lost": "Timing and reading-speed checks and claim tracking",
+   "fallback": "Read voice-over aloud with a stopwatch at about 2.5 words per second"
+  },
+  {
+   "number": 58,
+   "name": "social-media-advertising",
+   "category": "marketing-and-branding",
+   "purpose": "Prepares paid social video ads",
+   "delivers": [
+    "placement specs",
+    "safe-zone overlays",
+    "conformity and pre-flight",
+    "test matrix"
+   ],
+   "tools": {
+    "ffmpeg": "required"
+   },
+   "capabilities": [
+    "finish",
+    "qa",
+    "planning"
+   ],
+   "lost": "Dated placement specifications and pre-flight",
+   "fallback": "Read each platform's current ad specification before export"
+  },
+  {
+   "number": 59,
+   "name": "multi-aspect-ratio-production",
+   "category": "marketing-and-branding",
+   "purpose": "Delivers several aspect ratios from one production",
+   "delivers": [
+    "safe areas",
+    "tracked reframing",
+    "per-ratio renders and exports"
+   ],
+   "tools": {
+    "ffmpeg": "required",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "capabilities": [
+    "edit",
+    "finish"
+   ],
+   "lost": "Subject-aware reframing and ratio verification",
+   "fallback": "Keep action inside the central 4:5 area and crop by hand"
+  },
+  {
+   "number": 60,
+   "name": "render-optimisation",
+   "category": "marketing-and-branding",
+   "purpose": "Cuts and predicts render time",
+   "delivers": [
+    "render estimate",
+    "budget",
+    "chunk plan",
+    "bad-frame finder"
+   ],
+   "tools": {
+    "ffmpeg": "optional",
+    "blender": "optional",
+    "node": "optional"
+   },
+   "capabilities": [
+    "finish",
+    "tools"
+   ],
+   "lost": "Measured time estimates and resumable rendering",
+   "fallback": "Time three sample frames and multiply before committing"
+  }
+ ]
+}

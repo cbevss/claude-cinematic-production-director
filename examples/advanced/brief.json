@@ -1,0 +1,17 @@
+{
+  "schema": "production-brief/1",
+  "project": {"name": "Fennel kettle campaign, 60 seconds and cut-downs", "brand": "Fennel", "product": "Fennel kettle"},
+  "kind": "campaign",
+  "duration_seconds": 60,
+  "deliverables": [
+    {"name": "film", "aspect": "16:9", "duration_seconds": 60, "platform": "web"},
+    {"name": "feed", "aspect": "4:5", "duration_seconds": 15, "platform": "paid social"},
+    {"name": "vertical", "aspect": "9:16", "duration_seconds": 15, "platform": "paid social"}
+  ],
+  "product": {"type": "physical", "has_3d_model": true},
+  "picture": {"modes": ["3d", "2d"]},
+  "audio": {"music": "license", "sfx": "synthesise", "voiceover": true},
+  "distribution": {"paid_social": true},
+  "brand_rules": true,
+  "features": ["glossy-product", "volumetrics", "particles", "kinetic-type", "logo-reveal", "transitions", "narrative", "beat-sync"]
+}

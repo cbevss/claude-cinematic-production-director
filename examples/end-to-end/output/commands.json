@@ -1,0 +1,92 @@
+[
+  {
+    "step": 1,
+    "skill": "creative-video-director",
+    "command": "python <creative-video-director>/scripts/brief_check.py brief.json",
+    "exit_code": 0
+  },
+  {
+    "step": 2,
+    "skill": "creative-video-director",
+    "command": "python <creative-video-director>/scripts/runtime_budget.py --duration 6 --fps 25 --structure single-beat",
+    "exit_code": 0
+  },
+  {
+    "step": 3,
+    "skill": "cinematic-storyboarding",
+    "command": "python <cinematic-storyboarding>/scripts/shotlist.py validate shotlist.json",
+    "exit_code": 0
+  },
+  {
+    "step": 4,
+    "skill": "audio-beat-analysis",
+    "command": "python <audio-beat-analysis>/scripts/make_test_audio.py --kind music --bpm 120 --bars 3 --seed 4 --out audio/music.wav",
+    "exit_code": 0
+  },
+  {
+    "step": 5,
+    "skill": "audio-beat-analysis",
+    "command": "python <audio-beat-analysis>/scripts/analyse_audio.py audio/music.wav --out timeline.json",
+    "exit_code": 0
+  },
+  {
+    "step": 6,
+    "skill": "cinematic-storyboarding",
+    "command": "python <cinematic-storyboarding>/scripts/beat_sync.py snap shotlist.json timeline.json --out shotlist.synced.json",
+    "exit_code": 0
+  },
+  {
+    "step": 7,
+    "skill": "cinematic-storyboarding",
+    "command": "python <cinematic-storyboarding>/scripts/storyboard_sheet.py shotlist.synced.json --out-dir storyboard --name storyboard --format png --width 960",
+    "exit_code": 0
+  },
+  {
+    "step": 8,
+    "skill": "procedural-sound-generation",
+    "command": "python <procedural-sound-generation>/scripts/sfx.py set sfx-set.json --out audio",
+    "exit_code": 0
+  },
+  {
+    "step": 9,
+    "skill": "cinematic-sound-design",
+    "command": "python <cinematic-sound-design>/scripts/mix_layers.py cues.json --out mix",
+    "exit_code": 0
+  },
+  {
+    "step": 10,
+    "skill": "procedural-vfx",
+    "command": "python <procedural-vfx>/scripts/render_recipe.py recipe.json --out render",
+    "exit_code": 0
+  },
+  {
+    "step": 11,
+    "skill": "cinematic-colour-grading",
+    "command": "python <cinematic-colour-grading>/scripts/apply_grade.py apply --preset <cinematic-colour-grading>/templates/looks/commercial_clean.json --input-encoding srgb --output graded render/beauty/frame_*.png",
+    "exit_code": 0
+  },
+  {
+    "step": 12,
+    "skill": "audio-mastering",
+    "command": "python <audio-mastering>/scripts/master.py mix/sfx_stem.wav master.wav --preset online-video --report master.report.json",
+    "exit_code": 0
+  },
+  {
+    "step": 13,
+    "skill": "ffmpeg-production",
+    "command": "python <ffmpeg-production>/scripts/encode.py --preset web-h264 --input graded/frame_%04d.png --input-fps 25 --audio master.wav --output quillon.mp4 --overwrite",
+    "exit_code": 0
+  },
+  {
+    "step": 14,
+    "skill": "visual-quality-assurance",
+    "command": "python <visual-quality-assurance>/scripts/qa_report.py quillon.mp4 --spec delivery-spec.json --config <visual-quality-assurance>/templates/thresholds-commercial.json --outdir qa",
+    "exit_code": 0
+  },
+  {
+    "step": 15,
+    "skill": "motion-graphics",
+    "command": "python <motion-graphics>/scripts/make_preview.py gif quillon.mp4 quillon.gif --width 480 --fps 10",
+    "exit_code": 0
+  }
+]

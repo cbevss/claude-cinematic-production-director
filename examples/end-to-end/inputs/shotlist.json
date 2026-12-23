@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "project": {"title": "Quillon six second spot", "client": "Quillon", "product": "Quillon focus cube", "kind": "advert", "version": "v1",
+    "fps": "25", "aspect_ratio": "16:9", "resolution": "640x360", "start_timecode": "00:00:00:00", "target_duration_frames": 150, "handles_frames": 0},
+  "shots": [
+    {"id": "1", "beat": "problem", "description": "Streaks of light rush across the frame behind one line of type.",
+     "size": "WS", "framing": "graphic", "movement": ["static"], "duration_frames": 50,
+     "text_on_screen": [{"text": "Too many tabs.", "kind": "headline"}],
+     "requirements": {"technique": "motion_graphics", "tools": ["python"], "assets": ["headline_art"], "effort_hours": 0.5}},
+    {"id": "2", "beat": "reveal", "description": "The focus cube dissolves in on the downbeat behind a single pulse.",
+     "size": "MCU", "framing": "product", "movement": ["static"], "duration_frames": 50, "shows_product": true, "sync": "downbeat",
+     "requirements": {"technique": "motion_graphics", "tools": ["python"], "assets": ["cube_art"], "effort_hours": 0.5}},
+    {"id": "3", "beat": "cta", "description": "End card with the name and one instruction.",
+     "size": "MS", "framing": "graphic", "movement": ["static"], "duration_frames": 50, "shows_product": true, "sync": "downbeat",
+     "text_on_screen": [{"text": "Quillon. Start one thing.", "kind": "super"}],
+     "requirements": {"technique": "motion_graphics", "tools": ["python"], "assets": ["end_card_art"], "effort_hours": 0.5}}
+  ]
+}

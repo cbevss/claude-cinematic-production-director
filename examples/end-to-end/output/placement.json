@@ -1,0 +1,72 @@
+{
+  "title": "Quillon six second spot",
+  "fps": "25",
+  "drop_frame": false,
+  "sample_rate": 48000,
+  "frames": 150,
+  "samples": 288000,
+  "stems": [
+    "music",
+    "sfx"
+  ],
+  "trim_applied_db": 0.0,
+  "true_peak_estimate_dbtp": -3.73,
+  "cues": [
+    {
+      "id": "bed",
+      "stem": "music",
+      "file": "music.wav",
+      "frame": 0,
+      "timecode": "00:00:00:00",
+      "anchor_from": "start",
+      "anchor_in_source_samples": 0,
+      "anchor_sample": 0,
+      "start_sample": 0,
+      "offset_from_frame_ms": 0.0,
+      "gain_db": -9.0,
+      "warnings": []
+    },
+    {
+      "id": "whoosh",
+      "stem": "sfx",
+      "file": "whoosh.wav",
+      "frame": 50,
+      "timecode": "00:00:02:00",
+      "anchor_from": "peak",
+      "anchor_in_source_samples": 22903,
+      "anchor_sample": 96000,
+      "start_sample": 73097,
+      "offset_from_frame_ms": 0.0,
+      "gain_db": -8.0,
+      "warnings": []
+    },
+    {
+      "id": "impact",
+      "stem": "sfx",
+      "file": "impact.wav",
+      "frame": 50,
+      "timecode": "00:00:02:00",
+      "anchor_from": "transient",
+      "anchor_in_source_samples": 16,
+      "anchor_sample": 96000,
+      "start_sample": 95984,
+      "offset_from_frame_ms": 0.0,
+      "gain_db": -6.0,
+      "warnings": []
+    },
+    {
+      "id": "chime",
+      "stem": "sfx",
+      "file": "chime.wav",
+      "frame": 100,
+      "timecode": "00:00:04:00",
+      "anchor_from": "onset",
+      "anchor_in_source_samples": 8,
+      "anchor_sample": 192000,
+      "start_sample": 191992,
+      "offset_from_frame_ms": 0.0,
+      "gain_db": -12.0,
+      "warnings": []
+    }
+  ]
+}

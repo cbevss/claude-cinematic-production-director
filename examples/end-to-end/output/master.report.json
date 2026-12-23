@@ -1,0 +1,71 @@
+{
+  "input": "sfx_stem.wav",
+  "output": "master.wav",
+  "target_lufs": -14.0,
+  "ceiling_dbtp": -1.0,
+  "pre_graph": "highpass=f=35:poles=2,equalizer=f=250:t=q:w=1.0:g=-1.5,acompressor=threshold=0.158489:ratio=2.0:attack=15:release=150:knee=4:detection=rms,treble=f=9000:g=1.0",
+  "limiter_graph": "volume=11.650dB:precision=double,aresample=192000,alimiter=limit=0.871967:attack=5:release=50:level=false:latency=true,aresample=48000",
+  "gain_db": 11.65,
+  "peak_reduction_db": 5.53,
+  "before": {
+    "duration_s": 6.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -23.98,
+    "relative_gate_lufs": -33.98,
+    "max_momentary_lufs": -16.82,
+    "max_short_term_lufs": -22.57,
+    "loudness_range_lu": 2.76,
+    "lra_low_lufs": -25.35,
+    "lra_high_lufs": -22.58,
+    "true_peak_dbtp": -3.79,
+    "sample_peak_dbfs": -3.83,
+    "plr_lu": 20.2
+  },
+  "after_pre_stages": {
+    "duration_s": 6.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -25.09,
+    "relative_gate_lufs": -35.09,
+    "max_momentary_lufs": -19.21,
+    "max_short_term_lufs": -23.86,
+    "loudness_range_lu": 1.86,
+    "lra_low_lufs": -25.73,
+    "lra_high_lufs": -23.87,
+    "true_peak_dbtp": -7.28,
+    "sample_peak_dbfs": -7.31,
+    "plr_lu": 17.81
+  },
+  "after": {
+    "duration_s": 6.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -14.08,
+    "relative_gate_lufs": -24.08,
+    "max_momentary_lufs": -9.89,
+    "max_short_term_lufs": -13.11,
+    "loudness_range_lu": 1.22,
+    "lra_low_lufs": -14.35,
+    "lra_high_lufs": -13.13,
+    "true_peak_dbtp": -1.05,
+    "sample_peak_dbfs": -1.05,
+    "plr_lu": 13.04
+  },
+  "passes": [
+    {
+      "gain_db": 11.09,
+      "limit_dbfs": -1.1,
+      "integrated_lufs": -14.56,
+      "true_peak_dbtp": -0.96
+    },
+    {
+      "gain_db": 11.65,
+      "limit_dbfs": -1.19,
+      "integrated_lufs": -14.08,
+      "true_peak_dbtp": -1.05
+    }
+  ],
+  "problems": [],
+  "status": "ok"
+}

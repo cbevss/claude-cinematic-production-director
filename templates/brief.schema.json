@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Production brief read by scripts/plan_production.py",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "project", "kind", "duration_seconds", "deliverables", "product", "picture", "audio"],
+  "properties": {
+    "schema": {"type": "string", "enum": ["production-brief/1"]},
+    "project": {
+      "type": "object", "additionalProperties": false, "required": ["name"],
+      "properties": {"name": {"type": "string"}, "brand": {"type": "string"}, "product": {"type": "string"}}
+    },
+    "kind": {"type": "string", "enum": ["app-advert", "product-commercial", "software-demo", "logo-sting", "social-cutdowns", "trailer", "audio-polish", "brand-film", "explainer", "campaign"]},
+    "duration_seconds": {"type": "number", "exclusiveMinimum": 0, "description": "Longest deliverable"},
+    "deliverables": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "aspect", "duration_seconds"],
+        "properties": {
+          "name": {"type": "string"},
+          "aspect": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?:[0-9]+(\\.[0-9]+)?$"},
+          "duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+          "platform": {"type": "string"}
+        }
+      }
+    },
+    "product": {
+      "type": "object", "additionalProperties": false, "required": ["type"],
+      "properties": {
+        "type": {"type": "string", "enum": ["software", "physical", "service", "none"]},
+        "has_3d_model": {"type": "boolean"}
+      }
+    },
+    "picture": {
+      "type": "object", "additionalProperties": false, "required": ["modes"],
+      "properties": {
+        "modes": {"type": "array", "items": {"type": "string", "enum": ["2d", "3d", "live-footage", "screen-capture", "existing-edit"]}}
+      }
+    },
+    "audio": {
+      "type": "object", "additionalProperties": false, "required": ["music", "sfx", "voiceover"],
+      "properties": {
+        "music": {"type": "string", "enum": ["none", "license", "supplied", "generate"]},
+        "sfx": {"type": "string", "enum": ["none", "place", "synthesise"]},
+        "voiceover": {"type": "boolean"}
+      }
+    },
+    "copy": {"type": "object", "additionalProperties": false, "properties": {"write": {"type": "boolean"}}},
+    "distribution": {
+      "type": "object", "additionalProperties": false,
+      "properties": {"paid_social": {"type": "boolean"}, "organic_social": {"type": "boolean"}}
+    },
+    "brand_rules": {"type": "boolean", "description": "Written brand rules must be enforced"},
+    "features": {
+      "type": "array",
+      "items": {"type": "string", "enum": [
+        "3d-type", "audio-reactive", "beat-sync", "camera-moves", "camera-rig", "captions", "compositing", "custom-easing",
+        "custom-shaders", "depth-of-field", "destruction", "electrical", "exploded-view", "fluid", "geometry-nodes",
+        "glossy-product", "grade", "holographic", "kinetic-type", "logo-reveal", "look-development", "match-cuts",
+        "mechanical", "motion-blur", "motion-graphics", "narrative", "particles", "physics", "premium-structure",
+        "procedural-textures", "procedural-vfx", "raymarching", "render-budget", "speed-ramp", "transitions",
+        "ui-animation", "volumetrics"
+      ]}
+    },
+    "steps_done": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 36}, "description": "Steps already completed and approved"},
+    "include": {"type": "array", "items": {"type": "string"}, "description": "Skills to add regardless of the rules"},
+    "exclude": {"type": "array", "items": {"type": "string"}, "description": "Skills never to load"}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "quillon-six-seconds",
+  "intent": "Restless streaks, one pulse as the cube arrives, a still end card.",
+  "canvas": {"width": 640, "height": 360, "fps": 25, "frames": 150, "seed": 7},
+  "layers": [
+    {"id": "plate", "type": "plate", "params": {"top": "#17213a", "bottom": "#070910"}},
+    {"id": "streaks", "type": "flow_streaks", "blend": "add", "opacity": 0.55, "end": 50, "params": {"count": 90, "drift": [0.32, -0.05], "thickness": 0.008, "intensity": 2.6}},
+    {"id": "headline", "type": "element", "end": 50, "params": {"image": "headline.png", "image_height": 0.24, "image_centre": [0.5, 0.5]}},
+    {"id": "cube", "type": "dissolve", "start": 50, "end": 92, "params": {"image": "cube.png", "image_height": 0.72, "image_centre": [0.5, 0.52], "reveal": true, "field": "linear", "angle": -90}},
+    {"id": "cube_hold", "type": "element", "start": 92, "end": 100, "params": {"image": "cube.png", "image_height": 0.72, "image_centre": [0.5, 0.52]}},
+    {"id": "wave", "type": "shockwave", "blend": "add", "start": 50, "end": 80, "params": {"max_radius": 0.9, "duration": 0.9, "intensity": 1.2, "refraction": 0.015}},
+    {"id": "end_card", "type": "element", "start": 100, "params": {"image": "endcard.png", "image_height": 0.6, "image_centre": [0.5, 0.5]}}
+  ]
+}

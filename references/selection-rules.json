@@ -1,0 +1,439 @@
+{
+ "schema": "director-selection/1",
+ "rules": [
+  {
+   "skill": "cinematic-art-direction",
+   "when": {
+    "any": [
+     "three_d",
+     "kind:brand-film",
+     "kind:product-commercial",
+     "feature:look-development"
+    ]
+   }
+  },
+  {
+   "skill": "creative-video-director",
+   "when": "new_picture"
+  },
+  {
+   "skill": "premium-product-commercials",
+   "when": {
+    "any": [
+     "kind:product-commercial",
+     "feature:premium-structure"
+    ]
+   }
+  },
+  {
+   "skill": "cinematic-storyboarding",
+   "when": {
+    "any": [
+     "new_picture",
+     "recut"
+    ]
+   }
+  },
+  {
+   "skill": "visual-hook-engineering",
+   "when": {
+    "all": [
+     "social",
+     {
+      "any": [
+       "new_picture",
+       "recut"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "skill": "motion-graphics",
+   "when": {
+    "any": [
+     "two_d",
+     "feature:motion-graphics"
+    ]
+   }
+  },
+  {
+   "skill": "kinetic-typography",
+   "when": {
+    "any": [
+     "feature:kinetic-type",
+     "feature:captions"
+    ]
+   }
+  },
+  {
+   "skill": "cinematic-camera-movement",
+   "when": {
+    "any": [
+     "three_d",
+     "feature:camera-moves"
+    ]
+   }
+  },
+  {
+   "skill": "advanced-animation-easing",
+   "when": "feature:custom-easing"
+  },
+  {
+   "skill": "product-visualisation",
+   "when": {
+    "all": [
+     "three_d",
+     {
+      "any": [
+       "physical",
+       "has_model"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "skill": "blender-python",
+   "when": "three_d"
+  },
+  {
+   "skill": "photorealistic-materials",
+   "when": "three_d"
+  },
+  {
+   "skill": "cinematic-lighting",
+   "when": "three_d"
+  },
+  {
+   "skill": "procedural-vfx",
+   "when": "feature:procedural-vfx"
+  },
+  {
+   "skill": "particle-simulation",
+   "when": "feature:particles"
+  },
+  {
+   "skill": "volumetric-effects",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:volumetrics"
+    ]
+   }
+  },
+  {
+   "skill": "shader-development",
+   "when": "feature:custom-shaders"
+  },
+  {
+   "skill": "seamless-transitions",
+   "when": "feature:transitions"
+  },
+  {
+   "skill": "ui-motion-design",
+   "when": {
+    "all": [
+     "software",
+     "new_picture",
+     {
+      "any": [
+       "two_d",
+       "feature:ui-animation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "skill": "software-demo-production",
+   "when": {
+    "all": [
+     "software",
+     "screen_capture"
+    ]
+   }
+  },
+  {
+   "skill": "music-supervision",
+   "when": "music_third_party"
+  },
+  {
+   "skill": "audio-beat-analysis",
+   "when": {
+    "all": [
+     "music",
+     {
+      "any": [
+       "new_picture",
+       "feature:beat-sync"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "skill": "cinematic-sound-design",
+   "when": "sfx"
+  },
+  {
+   "skill": "audio-mastering",
+   "when": "audio"
+  },
+  {
+   "skill": "cinematic-colour-grading",
+   "when": {
+    "any": [
+     "three_d",
+     "live_footage",
+     "feature:grade"
+    ]
+   }
+  },
+  {
+   "skill": "video-compositing",
+   "when": {
+    "any": [
+     "live_footage",
+     "feature:compositing"
+    ]
+   }
+  },
+  {
+   "skill": "ffmpeg-production",
+   "when": "always"
+  },
+  {
+   "skill": "social-media-retention",
+   "when": {
+    "all": [
+     "social",
+     {
+      "not": "paid"
+     }
+    ]
+   }
+  },
+  {
+   "skill": "visual-quality-assurance",
+   "when": {
+    "any": [
+     "new_picture",
+     "existing_edit"
+    ]
+   }
+  },
+  {
+   "skill": "premium-design-critique",
+   "when": {
+    "any": [
+     "new_picture",
+     "recut"
+    ]
+   }
+  },
+  {
+   "skill": "blender-cycles-rendering",
+   "when": "three_d"
+  },
+  {
+   "skill": "blender-geometry-nodes",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:geometry-nodes"
+    ]
+   }
+  },
+  {
+   "skill": "blender-procedural-modelling",
+   "when": {
+    "all": [
+     "three_d",
+     {
+      "not": "has_model"
+     }
+    ]
+   }
+  },
+  {
+   "skill": "blender-physics-simulation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:physics"
+    ]
+   }
+  },
+  {
+   "skill": "blender-camera-rigging",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:camera-rig"
+    ]
+   }
+  },
+  {
+   "skill": "cinematic-depth-of-field",
+   "when": "feature:depth-of-field"
+  },
+  {
+   "skill": "mechanical-animation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:mechanical"
+    ]
+   }
+  },
+  {
+   "skill": "exploded-view-animation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:exploded-view"
+    ]
+   }
+  },
+  {
+   "skill": "realistic-reflections",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:glossy-product"
+    ]
+   }
+  },
+  {
+   "skill": "cinematic-motion-blur",
+   "when": "feature:motion-blur"
+  },
+  {
+   "skill": "procedural-texture-generation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:procedural-textures"
+    ]
+   }
+  },
+  {
+   "skill": "advanced-glsl-shaders",
+   "when": "feature:raymarching"
+  },
+  {
+   "skill": "fluid-simulation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:fluid"
+    ]
+   }
+  },
+  {
+   "skill": "destruction-simulation",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:destruction"
+    ]
+   }
+  },
+  {
+   "skill": "holographic-effects",
+   "when": "feature:holographic"
+  },
+  {
+   "skill": "electrical-energy-effects",
+   "when": "feature:electrical"
+  },
+  {
+   "skill": "cinematic-logo-reveals",
+   "when": {
+    "any": [
+     "feature:logo-reveal",
+     "kind:logo-sting"
+    ]
+   }
+  },
+  {
+   "skill": "3d-typography",
+   "when": {
+    "all": [
+     "three_d",
+     "feature:3d-type"
+    ]
+   }
+  },
+  {
+   "skill": "match-cut-transitions",
+   "when": "feature:match-cuts"
+  },
+  {
+   "skill": "speed-ramping",
+   "when": "feature:speed-ramp"
+  },
+  {
+   "skill": "audio-reactive-animation",
+   "when": {
+    "all": [
+     "music",
+     "feature:audio-reactive"
+    ]
+   }
+  },
+  {
+   "skill": "procedural-sound-generation",
+   "when": "sfx_synthesise"
+  },
+  {
+   "skill": "commercial-music-editing",
+   "when": "music_third_party"
+  },
+  {
+   "skill": "cinematic-trailer-editing",
+   "when": "kind:trailer"
+  },
+  {
+   "skill": "brand-identity-consistency",
+   "when": "brand_rules"
+  },
+  {
+   "skill": "visual-storytelling",
+   "when": {
+    "any": [
+     "feature:narrative",
+     "kind:brand-film"
+    ]
+   }
+  },
+  {
+   "skill": "commercial-copywriting",
+   "when": "copy"
+  },
+  {
+   "skill": "social-media-advertising",
+   "when": "paid"
+  },
+  {
+   "skill": "multi-aspect-ratio-production",
+   "when": "multi_aspect"
+  },
+  {
+   "skill": "render-optimisation",
+   "when": {
+    "all": [
+     "three_d",
+     {
+      "any": [
+       "long_form",
+       "multi_aspect",
+       "feature:render-budget"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

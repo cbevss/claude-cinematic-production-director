@@ -1,0 +1,13 @@
+{
+  "title": "Quillon six second spot",
+  "fps": 25,
+  "sample_rate": 48000,
+  "duration": 150,
+  "library": "audio",
+  "cues": [
+    {"id": "bed", "file": "music.wav", "stem": "music", "at": 0, "anchor": "start", "gain_db": -9, "fade_out_ms": 200, "trim_out_s": 6.0},
+    {"id": "whoosh", "file": "whoosh.wav", "stem": "sfx", "at": 50, "anchor": "peak", "gain_db": -8},
+    {"id": "impact", "file": "impact.wav", "stem": "sfx", "at": 50, "anchor": "transient", "gain_db": -6},
+    {"id": "chime", "file": "chime.wav", "stem": "sfx", "at": 100, "anchor": "onset", "gain_db": -12}
+  ]
+}

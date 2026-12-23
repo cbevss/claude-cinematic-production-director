@@ -1,0 +1,20 @@
+{
+  "project": {"name": "Quillon six second spot", "brand": "Quillon", "product": "Quillon focus cube"},
+  "need": "A fictional desk timer needs a short spot that shows the problem, the object and the name.",
+  "objectives": {"behavioural": "Viewers can say what the cube is for after one silent viewing."},
+  "audience": {
+    "who": "Someone working at a desk with a dozen browser tabs open",
+    "believes_now": "Another app will not help them concentrate",
+    "should_believe": "A physical timer is a simple way to start one task",
+    "viewing_context": "Muted feed on a laptop between tasks"
+  },
+  "proposition": "Turn the cube, start one thing.",
+  "proof": [{"claim": "Turning the cube starts a timer", "evidence": "fictional demonstration object", "status": "demonstrable"}],
+  "brand": {"assets": ["Quillon wordmark drawn by the runner"], "tone": ["calm", "plain"]},
+  "call_to_action": "Start one thing",
+  "deliverables": [{"duration_s": 6, "aspect": "16:9", "platform": "web", "sound": "either", "fps": 25}],
+  "production": {"capabilities": ["motion_graphics"], "deadline": "2030-01-31", "available_assets": ["artwork drawn by the runner"]},
+  "budget": "No spend: everything is generated on one workstation",
+  "approver": "Fictional product lead",
+  "evaluation": ["Silent viewing test with five people"]
+}
